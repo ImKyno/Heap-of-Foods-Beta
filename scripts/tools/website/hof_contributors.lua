@@ -246,6 +246,29 @@ local contributors =
 		name = "LeWasp",
 		icon = "contributor_lewasp.tex",
 		badges = { "developer" },
+		favoritefoods = { "gorge_grilled_cheese", "duckyouglermz", "watercup", "coffee", "nukashine" },
+		puppet = 
+		{
+			prefab = "webber",
+			base_skin = "webber_formal",
+
+			clothing =
+			{
+				body = "body_webber_formal",
+				hand = nil,
+				legs = nil,
+				feet = nil,
+			},
+
+			emotes = 
+			{
+				"emote_sleepy",
+				"emote_yawn",
+				"emoteXL_waving1",
+			},
+
+			portrait = "playerportrait_bg_lanterninsect",
+		},
 	},
 	{
 		name = "LunarShadow",
@@ -277,6 +300,34 @@ local contributors =
 			},
 
 			portrait = "playerportrait_bg_flames",
+		},
+	},
+	{
+		name = "meboosta",
+		icon = "contributor_meboosta.tex",
+		specialbadges = { "supporter" },
+		favoritefoods = { "coffee", "gorge_cheesecake", "gorge_candy", "gorge_pot_roast", "pinkcake" },
+		puppet = 
+		{
+			prefab = "warly",
+			base_skin = "warly_chef",
+
+			clothing =
+			{
+				body = "body_warly_chef",
+				hand = nil,
+				legs = "legs_tweed_knickerbocker_brown_chocolate",
+				feet = "feet_walter_ventriloquist",
+			},
+
+			emotes =
+			{
+				"emote_hat_tip",
+				"emote_loop_toast",
+				"emoteXL_loop_dance6",
+			},
+
+			portrait = "playerportrait_bg_iceboxcrystal",
 		},
 	},
 	{
@@ -421,6 +472,34 @@ local contributors =
 		badges = { "loc_vi" },
 	},
 	{
+		name = "Silver the Absol",
+		icon = "contributor_silver_the_absol.tex",
+		specialbadges = { "supporter" },
+		favoritefoods = { "gorge_crab_ravioli", "gorge_fishburger", "gorge_fishball_skewers", "tea", "cavetubertea" },
+		puppet = 
+		{
+			prefab = "wickerbottom",
+			base_skin = "wickerbottom_yule",
+
+			clothing =
+			{
+				body = "body_wickerbottom_yule",
+				hand = "hand_winona_ice",
+				legs = "legs_webber_ice",
+				feet = "feet_wilson_yule",
+			},
+
+			emotes = 
+			{
+				"emote_swoon",
+				"emoteXL_kiss",
+				"emoteXL_waving1",
+			},
+
+			portrait = "playerportrait_bg_gravestones",
+		},
+	},
+	{
 		name = "Sir Eugene",
 		icon = "contributor_sir_eugene.tex",
 		badges = { "donator" },
@@ -452,11 +531,57 @@ local contributors =
 		name = "Vovanguarde",
 		icon = "contributor_vovanguarde.tex",
 		badges = { "loc_ua" },
+		favoritefoods = { "coffee", "gorge_hamburger", "gorge_breaded_cutlet", "gorge_jelly_sandwich", "banana_pudding" },
+		puppet = 
+		{
+			prefab = "wx78",
+			base_skin = "wx78_ancient",
+
+			clothing =
+			{
+				body = "body_wx78_ancient",
+				hand = "hand_wx78_ancient",
+				legs = nil,
+				feet = "feet_wx78_ancient",
+			},
+
+			emotes = 
+			{
+				"emote_jumpcheer",
+				"emote_slowclap",
+				"emote_shrug",
+			},
+
+			portrait = "playerportrait_bg_messylab",
+		},
 	},
 	{
 		name = "别偷我的小摸包 Lotic",
 		icon = "contributor_lotic.tex",
 		badges = { "donator" },
+		favoritefoods = { "gorge_grilled_cheese", "gorge_caramel_cube", "gorge_candy", "cucumbersalad", "pinacolada" },
+		puppet = 
+		{
+			prefab = "wickerbottom",
+			base_skin = "wickerbottom_ice",
+
+			clothing =
+			{
+				body = "body_wickerbottom_ornate",
+				hand = "hand_wickerbottom_spiderwitch",
+				legs = "hand_wurt_lunar",
+				feet = "feet_wickerbottom_ice1",
+			},
+
+			emotes =
+			{
+				"emote_swoon",
+				"emoteXL_kiss",
+				"emoteXL_waving1",
+			},
+
+			portrait = "playerportrait_bg_researchlab2crystal",
+		},
 	},
 	{
 		name = "糖豆罐里好多颜色",

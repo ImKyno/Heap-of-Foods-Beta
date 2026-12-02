@@ -96,7 +96,6 @@ local function MakeBird(data)
 		Asset("ATLAS_BUILD", "images/inventoryimages/hof_inventoryimages.xml", 256),
 
 		Asset("SOUND", "sound/birds.fsb"),
-
 	}
 
 	local bird_prefabs = {}
@@ -179,8 +178,12 @@ local function MakeBird(data)
 
 		inst.sounds = data.sounds
 		inst.trappedbuild = data.build or data.name.."_build"
+
 		inst.lunar_mutation_chance = TUNING.BIRD_PRERIFT_MUTATION_SPAWN_CHANCE
 		inst.gestalt_possession_chance = TUNING.BIRD_RIFT_POSSESSION_SPAWN_CHANCE
+
+		inst.spawn_lunar_mutated_tuning = "SPAWN_MUTATED_BIRDS"
+		inst.spawn_gestalt_mutated_tuning = "SPAWN_MUTATED_BIRDS_GESTALT"
 
 		inst:AddComponent("occupier")
 

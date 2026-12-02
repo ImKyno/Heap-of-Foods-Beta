@@ -1,5 +1,5 @@
 -- This file is used to store and load stuff that doesn't belong anywhere or doesn't have a proper place.
--- Also any retard and useless stuff I want to add too. :)
+-- Also any stupid and useless stuff I want to add too. :)
 require("prefabutil")
 
 local assets =
@@ -24,7 +24,7 @@ STRINGS.CHARACTERS.GENERIC.DESCRIBE.KYNO_GLOOMYPEACH = "Mod author I drew this p
 -- Blank function to crash the game.
 local function OnEaten(inst, eater)
 	if eater:HasTag("player") then
-		eater:DoTaskInTime(0, CrashThisRetard)
+		eater:DoTaskInTime(0, CrashThisGuy)
 	end
 end
 

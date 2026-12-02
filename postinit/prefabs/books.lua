@@ -11,7 +11,7 @@ local function BookBirdsPostInit(inst)
 		inst.components.book.onread = function(inst, reader, ...)
 			if not _G.TheWorld.state.isnight then
 				if _OnRead ~= nil then
-					_OnRead(inst, reader, ...)
+					return _OnRead(inst, reader, ...)
 				end
 			else
 				local nightbirdspawner = _G.TheWorld.components.nightbirdspawner

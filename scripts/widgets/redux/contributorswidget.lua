@@ -33,6 +33,10 @@ local function AddImage(parent, texture, x, y, atlas, scale_x, scale_y)
 	return image
 end
 
+local function HasBadgeValues(badges)
+	return badges ~= nil and #badges > 0
+end
+
 local ContributorsWidget = Class(Widget, function(self, owner, target)
 	Widget._ctor(self, "ContributorsWidget")
 
@@ -351,11 +355,13 @@ function ContributorsWidget:PopulateContributorDetails(data)
 	self.details_decor_root:KillAllChildren()
 	self.details_root:KillAllChildren()
 
-	local has_special_badges = data.specialbadges ~= nil
+	local has_badges = HasBadgeValues(data.badges)
+	local has_special_badges = HasBadgeValues(data.specialbadges)
+	local has_multiple_badge_types = has_badges and has_special_badges
 
 	AddImage(self.details_decor_root, "line_break", 0,  215, nil, 0.80, 0.80)
 
-	if has_special_badges then
+	if has_multiple_badge_types then
 		AddImage(self.details_decor_root, "line_short", 0,  -25, nil, 0.80, 0.80)
 		AddImage(self.details_decor_root, "line_short", 0, -100, nil, 0.80, 0.80)
 		AddImage(self.details_decor_root, "line_short", 0, -170, nil, 0.80, 0.80)
@@ -378,13 +384,15 @@ end
 function ContributorsWidget:BuildContributorPortrait(data)
 	local config = data.puppet or {}
 
-	local has_special_badges = data.specialbadges ~= nil
+	local has_badges = HasBadgeValues(data.badges)
+	local has_special_badges = HasBadgeValues(data.specialbadges)
+	local has_multiple_badge_types = has_badges and has_special_badges
 
 	self.puppet_root = self.details_root:AddChild(Widget("puppet_root"))
 
 	self.portrait = self.puppet_root:AddChild(PlayerAvatarPortrait())
-	self.portrait:SetScale(has_special_badges and 0.90 or 1.15, has_special_badges and 0.90 or 1.15)
-	self.portrait:SetPosition(0, has_special_badges and 95 or 65)
+	self.portrait:SetScale(has_multiple_badge_types and 0.90 or 1.15, has_multiple_badge_types and 0.90 or 1.15)
+	self.portrait:SetPosition(0, has_multiple_badge_types and 95 or 65)
 
 	self.portrait:HideHoverText()
 	self.portrait:AlwaysHideRankBadge()
@@ -419,11 +427,11 @@ function ContributorsWidget:BuildContributorPortrait(data)
 end
 
 function ContributorsWidget:BuildContributorBadges(data)
-	if data.badges == nil then
+	if not HasBadgeValues(data.badges) then
 		return
 	end
 
-	local has_special_badges = data.specialbadges ~= nil
+	local has_special_badges = HasBadgeValues(data.specialbadges)
 
 	local badge_root = self.details_root:AddChild(Widget("badge_root"))
 	badge_root:SetScale(has_special_badges and 0.70 or 0.80, has_special_badges and 0.70 or 0.80)
@@ -455,17 +463,19 @@ function ContributorsWidget:BuildContributorBadges(data)
 end
 
 function ContributorsWidget:BuildContributorSpecialBadges(data)
-	if data.specialbadges == nil then
+	if not HasBadgeValues(data.specialbadges) then
 		return
 	end
 
+	local has_badges = HasBadgeValues(data.badges)
+
 	local badge_root = self.details_root:AddChild(Widget("special_badge_root"))
-	badge_root:SetScale(0.70, 0.70)
+	badge_root:SetScale(has_badges and 0.70 or 0.80, has_badges and 0.70 or 0.80)
 
 	local badge_name = self.details_root:AddChild(Text(HEADERFONT, 20, STRINGS.CONTRIBUTORS.BADGES.TITLE_SPECIAL, UICOLOURS.BLACK))
-	badge_name:SetPosition(0, -87)
+	badge_name:SetPosition(0, has_badges and -87 or -76)
 
-	local spacing = 55
+	local spacing = has_badges and 55 or 60
 	local count = #data.specialbadges
 	local start_x = -((count - 1) * spacing) / 2
 
@@ -479,8 +489,8 @@ function ContributorsWidget:BuildContributorSpecialBadges(data)
 		if texture ~= nil then
 			local image = badge_root:AddChild(Image(atlas, texture:match("%.tex$") and texture or texture..".tex"))
 
-			image:SetPosition(start_x + (i - 1) * spacing, -177)
-			image:SetScale(0.45, 0.45)
+			image:SetPosition(start_x + (i - 1) * spacing, has_badges and -177 or -150)
+			image:SetScale(has_badges and 0.45 or 0.50, has_badges and 0.45 or 0.50)
 
 			local hover = STRINGS.CONTRIBUTORS.BADGES[string.upper(name)] or name
 			image:SetHoverText(hover)
@@ -493,10 +503,12 @@ function ContributorsWidget:BuildFavoriteFoods(data)
 		return
 	end
 
-	local has_special_badges = data.specialbadges ~= nil
+	local has_badges = HasBadgeValues(data.badges)
+	local has_special_badges = HasBadgeValues(data.specialbadges)
+	local has_multiple_badge_types = has_badges and has_special_badges
 
 	local food_root = self.details_root:AddChild(Widget("food_root"))
-	food_root:SetScale(has_special_badges and 0.80 or 0.80, has_special_badges and 0.80 or 0.80)
+	food_root:SetScale(has_multiple_badge_types and 0.80 or 0.80, has_multiple_badge_types and 0.80 or 0.80)
 
 	local food_name = self.details_root:AddChild(Text(HEADERFONT, 20, STRINGS.CONTRIBUTORS.FAVORITEFOODS, UICOLOURS.BLACK))
 

@@ -90,6 +90,7 @@ local INIT_POSTINIT_PREFABS =
 	"cookiecutter",
 	"cookingrecipecard",
 	"cookpot",
+	"corpses_defs",
 	"crabking",
 	"crabking_mob",
 	"deciduoustree",
