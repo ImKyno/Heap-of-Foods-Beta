@@ -22,7 +22,7 @@ local prefabs =
 	"kyno_saltrack_installer",
 }
 
-local REGROW_TIME = TUNING.KYNO_SALTRACK_REGROW_TIME * 1.5 -- Grows slower than natural salt ponds.
+local REGROW_TIME = TUNING.KYNO_SALTRACK_GROWTIME * 1.5 -- Grows slower than natural salt ponds.
 
 local function OnHit(inst)
 	if inst.components.pickable ~= nil then

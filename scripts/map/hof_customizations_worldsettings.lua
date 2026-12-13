@@ -5,14 +5,16 @@ local customizations_worldsettings =
 {
 	-- GLOBALSETTINGS
 	hofbirthday              = { desc = "extraevent_descriptions", group = "hof_world_r",     order = 0,   masteroption = true, master_controlled = true },
-	oceanhunts_setting       = { desc = "frequency_descriptions",  group = "hof_world_r",     order = 1,   world = { "forest" }},
-	oceanhuntalts_setting    = { desc = "frequency_descriptions",  group = "hof_world_r",     order = 2,   world = { "forest" }},
+	worldgrowth_setting      = { desc = "speed_descriptions",      group = "hof_world_r",     order = 1,   world = { "forest", "cave" }},
+	oceanhunts_setting       = { desc = "frequency_descriptions",  group = "hof_world_r",     order = 2,   world = { "forest" }},
+	oceanhuntalts_setting    = { desc = "frequency_descriptions",  group = "hof_world_r",     order = 3,   world = { "forest" }},
+	ruinedsugartrees_setting = { desc = "yesno_descriptions",      group = "hof_world_r",     order = 4,   world = { "forest" }},
 
 	-- WORLDSETTING
 	aloes_setting            = { desc = "speed_descriptions",      group = "hof_regrow_r",    order = 0,   world = { "forest" }},
 	asparaguses_setting      = { desc = "speed_descriptions",      group = "hof_regrow_r",    order = 1,   world = { "forest", "cave" }},
 	cavetubertrees_setting   = { desc = "speed_descriptions",      group = "hof_regrow_r",    order = 3,   world = { "cave" }},
-	coffeebushes_setting     = { desc = "speed_descriptions",      group = "hof_regrow_r",    order = 4,   world = { "forest", "cave" }},
+	coffeebushes_setting     = { desc = "speed_descriptions",      group = "hof_regrow_r",    order = 4,   world = { "cave" }},
 	fennels_setting          = { desc = "speed_descriptions",      group = "hof_regrow_r",    order = 5,   world = { "cave" }},
 	giantparznips_setting    = { desc = "speed_descriptions",      group = "hof_regrow_r",    order = 6,   world = { "cave" }},
 	mushstumps_setting       = { desc = "speed_descriptions",      group = "hof_regrow_r",    order = 7,   world = { "forest", "cave" }},
@@ -35,13 +37,9 @@ local customizations_worldsettings =
 	weedsea_setting          = { desc = "speed_descriptions",      group = "hof_ocean_r",     order = 6,   world = { "forest" }},
 
 	-- SERENITYSETTING
-	saltponds_setting        = { desc = "speed_descriptions",      group = "hof_serenity_r",  order = 0,   world = { "forest" }},
 	spotbushes_setting       = { desc = "speed_descriptions",      group = "hof_serenity_r",  order = 1,   world = { "forest" }},
 	sugarflowers_setting     = { desc = "speed_descriptions",      group = "hof_serenity_r",  order = 2,   world = { "forest" }},
 	sugartrees_setting       = { desc = "speed_descriptions",      group = "hof_serenity_r",  order = 3,   world = { "forest" }},
-	sapsugartrees_setting    = { desc = "speed_descriptions",      group = "hof_serenity_r",  order = 4,   world = { "forest" }},
-	sap2sugartrees_setting   = { desc = "speed_descriptions",      group = "hof_serenity_r",  order = 5,   world = { "forest" }},
-	ruinedsugartrees_setting = { desc = "yesno_descriptions",      group = "hof_serenity_r",  order = 6,   world = { "forest" }},
 
 	-- MEADOWSETTING
 	islandcrates_setting     = { desc = "speed_descriptions",      group = "hof_meadow_r",    order = 0,   world = { "forest" }},
@@ -133,6 +131,153 @@ WSO.Pre.hofbirthday = function(difficulty)
 	OverrideTuningVariables(tuning_vars[difficulty])
 end
 ]]--
+
+WSO.Pre.worldgrowth_setting = function(difficulty)
+	local tuning_vars =
+	{
+		never =
+		{
+			KYNO_COFFEEBUSH_GROWTIME = NEVER_TIME,
+			KYNO_CAVETUBERTREE_GROWTIME = NEVER_TIME,
+			KYNO_MUSHSTUMP_GROWTIME = NEVER_TIME,
+			KYNO_TRUFFLES_GROWTIME = NEVER_TIME,
+			KYNO_FLIPPABLE_GROWTIME = NEVER_TIME,
+			KYNO_WILDWHEAT_GROWTIME = NEVER_TIME,
+
+			KYNO_BRAINROCK_ROCK_GROWTIME = NEVER_TIME,
+			KYNO_LOTUS_GROWTIME = NEVER_TIME,
+			KYNO_CRATE_GROWTIME = NEVER_TIME,
+			KYNO_OCEAN_WRECK_GROWTIME = NEVER_TIME,
+			KYNO_TAROSEA_GROWTIME = NEVER_TIME,
+			KYNO_WATERYCRESS_GROWTIME = NEVER_TIME,
+			KYNO_WEEDSEA_GROWTIME = NEVER_TIME,
+
+			KYNO_SALTRACK_GROWTIME = NEVER_TIME,
+			KYNO_SPOTBUSH_GROWTIME = NEVER_TIME,
+			KYNO_SAP_GROWTIME = NEVER_TIME,
+			KYNO_SAP_RUINED_GROWTIME = NEVER_TIME,
+
+			KYNO_ISLANDCRATE_GROWTIME = NEVER_TIME,
+			KYNO_LIMPETROCK_GROWTIME = NEVER_TIME,
+			KYNO_PINEAPPLEBUSH_GROWTIME = NEVER_TIME,
+			KYNO_MEADOWISLAND_SAND_GROWTIME = NEVER_TIME,
+		},
+
+		veryslow =
+		{
+			KYNO_COFFEEBUSH_GROWTIME = 3840,
+			KYNO_CAVETUBERTREE_GROWTIME = 3840,
+			KYNO_MUSHSTUMP_GROWTIME = 4800,
+			KYNO_TRUFFLES_GROWTIME = 9600,
+			KYNO_FLIPPABLE_GROWTIME = 4800,
+			KYNO_WILDWHEAT_GROWTIME = 2880,
+
+			KYNO_BRAINROCK_ROCK_GROWTIME = 480 * 20,
+			KYNO_LOTUS_GROWTIME = 2880,
+			KYNO_CRATE_GROWTIME = 6720,
+			KYNO_OCEAN_WRECK_GROWTIME = 2880,
+			KYNO_TAROSEA_GROWTIME = 3840,
+			KYNO_WATERYCRESS_GROWTIME = 4800,
+			KYNO_WEEDSEA_GROWTIME = 2880,
+
+			KYNO_SALTRACK_GROWTIME = 3840,
+			KYNO_SPOTBUSH_GROWTIME = 2880,
+			KYNO_SAP_GROWTIME = 2880,
+			KYNO_SAP_RUINED_GROWTIME = 2880,
+
+			KYNO_ISLANDCRATE_GROWTIME = 6720,
+			KYNO_LIMPETROCK_GROWTIME = 2880,
+			KYNO_PINEAPPLEBUSH_GROWTIME = 5760,
+			KYNO_MEADOWISLAND_SAND_GROWTIME = 5760,
+		},
+
+		slow =
+		{
+			KYNO_COFFEEBUSH_GROWTIME = 2880,
+			KYNO_CAVETUBERTREE_GROWTIME = 2880,
+			KYNO_MUSHSTUMP_GROWTIME = 3600,
+			KYNO_TRUFFLES_GROWTIME = 7200,
+			KYNO_FLIPPABLE_GROWTIME = 3600,
+			KYNO_WILDWHEAT_GROWTIME = 2160,
+
+			KYNO_BRAINROCK_ROCK_GROWTIME = 480 * 15,
+			KYNO_LOTUS_GROWTIME = 2160,
+			KYNO_CRATE_GROWTIME = 5040,
+			KYNO_OCEAN_WRECK_GROWTIME = 2160,
+			KYNO_TAROSEA_GROWTIME = 2880,
+			KYNO_WATERYCRESS_GROWTIME = 3600,
+			KYNO_WEEDSEA_GROWTIME = 2160,
+
+			KYNO_SALTRACK_GROWTIME = 2880,
+			KYNO_SPOTBUSH_GROWTIME = 2160,
+			KYNO_SAP_GROWTIME = 2160,
+			KYNO_SAP_RUINED_GROWTIME = 2160,
+
+			KYNO_ISLANDCRATE_GROWTIME = 5040,
+			KYNO_LIMPETROCK_GROWTIME = 2160,
+			KYNO_PINEAPPLEBUSH_GROWTIME = 4320,
+			KYNO_MEADOWISLAND_SAND_GROWTIME = 4320,
+		},
+
+		fast =
+		{
+			KYNO_COFFEEBUSH_GROWTIME = 1280,
+			KYNO_CAVETUBERTREE_GROWTIME = 1280,
+			KYNO_MUSHSTUMP_GROWTIME = 1600,
+			KYNO_TRUFFLES_GROWTIME = 3200,
+			KYNO_FLIPPABLE_GROWTIME = 1600,
+			KYNO_WILDWHEAT_GROWTIME = 960,
+
+			KYNO_BRAINROCK_ROCK_GROWTIME = 480 * 5,
+			KYNO_LOTUS_GROWTIME = 960,
+			KYNO_CRATE_GROWTIME = 2240,
+			KYNO_OCEAN_WRECK_GROWTIME = 960,
+			KYNO_TAROSEA_GROWTIME = 1280,
+			KYNO_WATERYCRESS_GROWTIME = 1600,
+			KYNO_WEEDSEA_GROWTIME = 960,
+
+			KYNO_SALTRACK_GROWTIME = 1280,
+			KYNO_SPOTBUSH_GROWTIME = 960,
+			KYNO_SAP_GROWTIME = 960,
+			KYNO_SAP_RUINED_GROWTIME = 960,
+
+			KYNO_ISLANDCRATE_GROWTIME = 2240,
+			KYNO_LIMPETROCK_GROWTIME = 960,
+			KYNO_PINEAPPLEBUSH_GROWTIME = 1920,
+			KYNO_MEADOWISLAND_SAND_GROWTIME = 1920,
+		},
+
+		veryfast =
+		{
+			KYNO_COFFEEBUSH_GROWTIME = 480,
+			KYNO_CAVETUBERTREE_GROWTIME = 480,
+			KYNO_MUSHSTUMP_GROWTIME = 960,
+			KYNO_TRUFFLES_GROWTIME = 2400,
+			KYNO_FLIPPABLE_GROWTIME = 960,
+			KYNO_WILDWHEAT_GROWTIME = 480,
+
+			KYNO_BRAINROCK_ROCK_GROWTIME = 480 * 3,
+			KYNO_LOTUS_GROWTIME = 480,
+			KYNO_CRATE_GROWTIME = 1680,
+			KYNO_OCEAN_WRECK_GROWTIME = 480,
+			KYNO_TAROSEA_GROWTIME = 480,
+			KYNO_WATERYCRESS_GROWTIME = 960,
+			KYNO_WEEDSEA_GROWTIME = 480,
+
+			KYNO_SALTRACK_GROWTIME = 480,
+			KYNO_SPOTBUSH_GROWTIME = 480,
+			KYNO_SAP_GROWTIME = 480,
+			KYNO_SAP_RUINED_GROWTIME = 480,
+
+			KYNO_ISLANDCRATE_GROWTIME = 1680,
+			KYNO_LIMPETROCK_GROWTIME = 480,
+			KYNO_PINEAPPLEBUSH_GROWTIME = 960,
+			KYNO_MEADOWISLAND_SAND_GROWTIME = 960,
+		},
+	}
+
+	OverrideTuningVariables(tuning_vars[difficulty])
+end
 
 WSO.Pre.oceanhunts_setting = function(difficulty)
 	local tuning_vars =
@@ -269,27 +414,27 @@ WSO.Pre.coffeebushes_setting = function(difficulty)
 	{
 		never =
 		{
-			KYNO_COFFEEBUSH_GROWTIME = NEVER_TIME,
+			KYNO_COFFEEBUSH_REGROWTH_TIME_MULT = 0,
 		},
 
 		veryslow =
 		{
-			KYNO_COFFEEBUSH_GROWTIME = 3840,
+			KYNO_COFFEEBUSH_REGROWTH_TIME_MULT = .25,
 		},
 
 		slow =
 		{
-			KYNO_COFFEEBUSH_GROWTIME = 2880,
+			KYNO_COFFEEBUSH_REGROWTH_TIME_MULT = .50,
 		},
 
 		fast =
 		{
-			KYNO_COFFEEBUSH_GROWTIME = 1280,
+			KYNO_COFFEEBUSH_REGROWTH_TIME_MULT = 1.5,
 		},
 
 		veryfast =
 		{
-			KYNO_COFFEEBUSH_GROWTIME = 480,
+			KYNO_COFFEEBUSH_REGROWTH_TIME_MULT = 3,
 		},
 	}
 
@@ -301,31 +446,26 @@ WSO.Pre.cavetubertrees_setting = function(difficulty)
 	{
 		never =
 		{
-			KYNO_CAVETUBERTREE_GROWTIME = NEVER_TIME,
 			KYNO_CAVETUBERTREE_REGROWTH_TIME_MULT = 0,
 		},
 
 		veryslow =
 		{
-			KYNO_CAVETUBERTREE_GROWTIME = 3840,
 			KYNO_CAVETUBERTREE_REGROWTH_TIME_MULT = .25,
 		},
 
 		slow =
 		{
-			KYNO_CAVETUBERTREE_GROWTIME = 2880,
 			KYNO_CAVETUBERTREE_REGROWTH_TIME_MULT = .50,
 		},
 
 		fast =
 		{
-			KYNO_CAVETUBERTREE_GROWTIME = 1280,
 			KYNO_CAVETUBERTREE_REGROWTH_TIME_MULT = 1.5,
 		},
 
 		veryfast =
 		{
-			KYNO_CAVETUBERTREE_GROWTIME = 480,
 			KYNO_CAVETUBERTREE_REGROWTH_TIME_MULT = 3,
 		},
 	}
@@ -402,31 +542,26 @@ WSO.Pre.mushstumps_setting = function(difficulty)
 	{
 		never =
 		{
-			KYNO_MUSHSTUMP_GROWTIME = NEVER_TIME,
 			KYNO_MUSHSTUMP_REGROWTH_TIME_MULT = 0,
 		},
 
 		veryslow =
 		{
-			KYNO_MUSHSTUMP_GROWTIME = 4800,
 			KYNO_MUSHSTUMP_REGROWTH_TIME_MULT = .25,
 		},
 
 		slow =
 		{
-			KYNO_MUSHSTUMP_GROWTIME = 3600,
 			KYNO_MUSHSTUMP_REGROWTH_TIME_MULT = .50,
 		},
 
 		fast =
 		{
-			KYNO_MUSHSTUMP_GROWTIME = 1600,
 			KYNO_MUSHSTUMP_REGROWTH_TIME_MULT = 1.5,
 		},
 
 		veryfast =
 		{
-			KYNO_MUSHSTUMP_GROWTIME = 960,
 			KYNO_MUSHSTUMP_REGROWTH_TIME_MULT = 3,
 		},
 	}
@@ -439,31 +574,26 @@ WSO.Pre.truffles_setting = function(difficulty)
 	{
 		never =
 		{
-			KYNO_TRUFFLES_GROWTIME = NEVER_TIME,
 			KYNO_TRUFFLES_REGROWTH_TIME_MULT = 0,
 		},
 
 		veryslow =
 		{
-			KYNO_TRUFFLES_GROWTIME = 9600,
 			KYNO_TRUFFLES_REGROWTH_TIME_MULT = .25,
 		},
 
 		slow =
 		{
-			KYNO_TRUFFLES_GROWTIME = 7200,
 			KYNO_TRUFFLES_REGROWTH_TIME_MULT = .50,
 		},
 
 		fast =
 		{
-			KYNO_TRUFFLES_GROWTIME = 3200,
 			KYNO_TRUFFLES_REGROWTH_TIME_MULT = 1.5,
 		},
 
 		veryfast =
 		{
-			KYNO_TRUFFLES_GROWTIME = 2400,
 			KYNO_TRUFFLES_REGROWTH_TIME_MULT = 3,
 		},
 	}
@@ -540,31 +670,26 @@ WSO.Pre.rockflippables_setting = function(difficulty)
 	{
 		never =
 		{
-			KYNO_FLIPPABLE_ROCK_REPOPULATE_TIME = NEVER_TIME,
 			KYNO_FLIPPABLE_REGROWTH_TIME_MULT = 0,
 		},
 
 		veryslow =
 		{
-			KYNO_FLIPPABLE_ROCK_REPOPULATE_TIME = 4800,
 			KYNO_FLIPPABLE_REGROWTH_TIME_MULT = .25,
 		},
 
 		slow =
 		{
-			KYNO_FLIPPABLE_ROCK_REPOPULATE_TIME = 3600,
 			KYNO_FLIPPABLE_REGROWTH_TIME_MULT = .50,
 		},
 
 		fast =
 		{
-			KYNO_FLIPPABLE_ROCK_REPOPULATE_TIME = 1600,
 			KYNO_FLIPPABLE_REGROWTH_TIME_MULT = 1.5,
 		},
 
 		veryfast =
 		{
-			KYNO_FLIPPABLE_ROCK_REPOPULATE_TIME = 960,
 			KYNO_FLIPPABLE_REGROWTH_TIME_MULT = 3,
 		},
 	}
@@ -641,31 +766,26 @@ WSO.Pre.wildwheats_setting = function(difficulty)
 	{
 		never =
 		{
-			KYNO_WILDWHEAT_GROWTIME = NEVER_TIME,
 			KYNO_WILDWHEAT_REGROWTH_TIME_MULT = 0,
 		},
 
 		veryslow =
 		{
-			KYNO_WILDWHEAT_GROWTIME = 2880,
 			KYNO_WILDWHEAT_REGROWTH_TIME_MULT = .25,
 		},
 
 		slow =
 		{
-			KYNO_WILDWHEAT_GROWTIME = 2160,
 			KYNO_WILDWHEAT_REGROWTH_TIME_MULT = .50,
 		},
 
 		fast =
 		{
-			KYNO_WILDWHEAT_GROWTIME = 960,
 			KYNO_WILDWHEAT_REGROWTH_TIME_MULT = 1.5,
 		},
 
 		veryfast =
 		{
-			KYNO_WILDWHEAT_GROWTIME = 480,
 			KYNO_WILDWHEAT_REGROWTH_TIME_MULT = 3,
 		},
 	}
@@ -879,27 +999,27 @@ WSO.Pre.brainrocks_setting = function(difficulty)
 	{
 		never =
 		{
-			KYNO_BRAINROCK_ROCK_GROWTIME = NEVER_TIME,
+			KYNO_BRAINROCK_ROCK_REGROWTH_TIME_MULT = 0,
 		},
 
 		veryslow =
 		{
-			KYNO_BRAINROCK_ROCK_GROWTIME = 480 * 20,
+			KYNO_BRAINROCK_ROCK_REGROWTH_TIME_MULT = 0.25,
 		},
 
 		slow =
 		{
-			KYNO_BRAINROCK_ROCK_GROWTIME = 480 * 15,
+			KYNO_BRAINROCK_ROCK_REGROWTH_TIME_MULT = .50,
 		},
 
 		fast =
 		{
-			KYNO_BRAINROCK_ROCK_GROWTIME = 480 * 5,
+			KYNO_BRAINROCK_ROCK_REGROWTH_TIME_MULT = 1.5,
 		},
 
 		veryfast =
 		{
-			KYNO_BRAINROCK_ROCK_GROWTIME = 480 * 3,
+			KYNO_BRAINROCK_ROCK_REGROWTH_TIME_MULT = 3,
 		},
 	}
 
@@ -911,27 +1031,27 @@ WSO.Pre.lotusplants_setting = function(difficulty)
 	{
 		never =
 		{
-			KYNO_LOTUS_GROWTIME = NEVER_TIME,
+			KYNO_LOTUS_REGROWTH_TIME_MULT = 0,
 		},
 
 		veryslow =
 		{
-			KYNO_LOTUS_GROWTIME = 2880,
+			KYNO_LOTUS_REGROWTH_TIME_MULT = .25,
 		},
 
 		slow =
 		{
-			KYNO_LOTUS_GROWTIME = 2160,
+			KYNO_LOTUS_REGROWTH_TIME_MULT = .50,
 		},
 
 		fast =
 		{
-			KYNO_LOTUS_GROWTIME = 960,
+			KYNO_LOTUS_REGROWTH_TIME_MULT = 1.5,
 		},
 
 		veryfast =
 		{
-			KYNO_LOTUS_GROWTIME = 480,
+			KYNO_LOTUS_REGROWTH_TIME_MULT = 3,
 		},
 	}
 
@@ -943,31 +1063,26 @@ WSO.Pre.oceancrates_setting = function(difficulty)
 	{
 		never =
 		{
-			KYNO_CRATE_GROWTIME = NEVER_TIME,
 			KYNO_CRATE_REGROWTH_TIME_MULT = 0,
 		},
 
 		veryslow =
 		{
-			KYNO_CRATE_GROWTIME = 6720,
 			KYNO_CRATE_REGROWTH_TIME_MULT = .25,
 		},
 
 		slow =
 		{
-			KYNO_CRATE_GROWTIME = 5040,
 			KYNO_CRATE_REGROWTH_TIME_MULT = .50,
 		},
 
 		fast =
 		{
-			KYNO_CRATE_GROWTIME = 2240,
 			KYNO_CRATE_REGROWTH_TIME_MULT = 1.5,
 		},
 
 		veryfast =
 		{
-			KYNO_CRATE_GROWTIME = 1680,
 			KYNO_CRATE_REGROWTH_TIME_MULT = 3,
 		},
 	}
@@ -980,31 +1095,26 @@ WSO.Pre.oceanwrecks_setting = function(difficulty)
 	{
 		never =
 		{
-			KYNO_OCEAN_WRECK_GROWTIME = NEVER_TIME,
 			KYNO_OCEAN_WRECK_REGROWTH_TIME_MULT = 0,
 		},
 
 		veryslow =
 		{
-			KYNO_OCEAN_WRECK_GROWTIME = 2880,
 			KYNO_OCEAN_WRECK_REGROWTH_TIME_MULT = .25,
 		},
 
 		slow =
 		{
-			KYNO_OCEAN_WRECK_GROWTIME = 2160,
 			KYNO_OCEAN_WRECK_REGROWTH_TIME_MULT = .50,
 		},
 
 		fast =
 		{
-			KYNO_OCEAN_WRECK_GROWTIME = 960,
 			KYNO_OCEAN_WRECK_REGROWTH_TIME_MULT = 1.5,
 		},
 
 		veryfast =
 		{
-			KYNO_OCEAN_WRECK_GROWTIME = 480,
 			KYNO_OCEAN_WRECK_REGROWTH_TIME_MULT = 3,
 		},
 	}
@@ -1049,31 +1159,26 @@ WSO.Pre.taroroots_setting = function(difficulty)
 	{
 		never =
 		{
-			KYNO_TAROSEA_GROWTIME = NEVER_TIME,
 			KYNO_TAROROOT_REGROWTH_TIME_MULT = 0,
 		},
 
 		veryslow =
 		{
-			KYNO_TAROSEA_GROWTIME = 3840,
 			KYNO_TAROROOT_REGROWTH_TIME_MULT = .25,
 		},
 
 		slow =
 		{
-			KYNO_TAROSEA_GROWTIME = 2880,
 			KYNO_TAROROOT_REGROWTH_TIME_MULT = .50,
 		},
 
 		fast =
 		{
-			KYNO_TAROSEA_GROWTIME = 1280,
 			KYNO_TAROROOT_REGROWTH_TIME_MULT = 1.5,
 		},
 
 		veryfast =
 		{
-			KYNO_TAROSEA_GROWTIME = 480,
 			KYNO_TAROROOT_REGROWTH_TIME_MULT = 3,
 		},
 	}
@@ -1086,31 +1191,26 @@ WSO.Pre.waterycresses_setting = function(difficulty)
 	{
 		never =
 		{
-			KYNO_WATERYCRESS_GROWTIME = NEVER_TIME,
 			KYNO_WATERYCRESS_REGROWTH_TIME_MULT = 0,
 		},
 
 		veryslow =
 		{
-			KYNO_WATERYCRESS_GROWTIME = 4800,
 			KYNO_WATERYCRESS_REGROWTH_TIME_MULT = .25,
 		},
 
 		slow =
 		{
-			KYNO_WATERYCRESS_GROWTIME = 3600,
 			KYNO_WATERYCRESS_REGROWTH_TIME_MULT = .50,
 		},
 
 		fast =
 		{
-			KYNO_WATERYCRESS_GROWTIME = 1600,
 			KYNO_WATERYCRESS_REGROWTH_TIME_MULT = 1.5,
 		},
 
 		veryfast =
 		{
-			KYNO_WATERYCRESS_GROWTIME = 960,
 			KYNO_WATERYCRESS_REGROWTH_TIME_MULT = 3,
 		},
 	}
@@ -1123,31 +1223,26 @@ WSO.Pre.weedsea_setting = function(difficulty)
 	{
 		never =
 		{
-			KYNO_WEEDSEA_GROWTIME = NEVER_TIME,
 			KYNO_WEEDSEA_REGROWTH_TIME_MULT = 0,
 		},
 
 		veryslow =
 		{
-			KYNO_WEEDSEA_GROWTIME = 2880,
 			KYNO_WEEDSEA_REGROWTH_TIME_MULT = .25,
 		},
 
 		slow =
 		{
-			KYNO_WEEDSEA_GROWTIME = 2160,
 			KYNO_WEEDSEA_REGROWTH_TIME_MULT = .50,
 		},
 
 		fast =
 		{
-			KYNO_WEEDSEA_GROWTIME = 960,
 			KYNO_WEEDSEA_REGROWTH_TIME_MULT = 1.5,
 		},
 
 		veryfast =
 		{
-			KYNO_WEEDSEA_GROWTIME = 480,
 			KYNO_WEEDSEA_REGROWTH_TIME_MULT = 3,
 		},
 	}
@@ -1215,68 +1310,31 @@ WSO.Pre.pebblecrabs_setting = function(difficulty)
 	OverrideTuningVariables(tuning_vars[difficulty])
 end
 
-WSO.Pre.saltponds_setting = function(difficulty)
-	local tuning_vars =
-	{
-		never =
-		{
-			KYNO_SALTRACK_REGROW_TIME = NEVER_TIME,
-		},
-
-		veryslow =
-		{
-			KYNO_SALTRACK_REGROW_TIME = 3840,
-		},
-
-		slow =
-		{
-			KYNO_SALTRACK_REGROW_TIME = 2880,
-		},
-
-		fast =
-		{
-			KYNO_SALTRACK_REGROW_TIME = 1280,
-		},
-
-		veryfast =
-		{
-			KYNO_SALTRACK_REGROW_TIME = 480,
-		},
-	}
-
-	OverrideTuningVariables(tuning_vars[difficulty])
-end
-
 WSO.Pre.spotbushes_setting = function(difficulty)
 	local tuning_vars =
 	{
 		never =
 		{
-			KYNO_SPOTBUSH_GROWTIME = NEVER_TIME,
 			KYNO_SPOTBUSH_REGROWTH_TIME_MULT = 0,
 		},
 
 		veryslow =
 		{
-			KYNO_SPOTBUSH_GROWTIME = 2880,
 			KYNO_SPOTBUSH_REGROWTH_TIME_MULT = .25,
 		},
 
 		slow =
 		{
-			KYNO_SPOTBUSH_GROWTIME = 2160,
 			KYNO_SPOTBUSH_REGROWTH_TIME_MULT = .50,
 		},
 
 		fast =
 		{
-			KYNO_SPOTBUSH_GROWTIME = 960,
 			KYNO_SPOTBUSH_REGROWTH_TIME_MULT = 1.5,
 		},
 
 		veryfast =
 		{
-			KYNO_SPOTBUSH_GROWTIME = 480,
 			KYNO_SPOTBUSH_REGROWTH_TIME_MULT = 3,
 		},
 	}
@@ -1375,70 +1433,7 @@ WSO.Pre.sugartrees_setting = function(difficulty)
 	OverrideTuningVariables(tuning_vars[difficulty])
 end
 
-WSO.Pre.sapsugartrees_setting = function(difficulty)
-	local tuning_vars =
-	{
-		never =
-		{
-			KYNO_SAP_GROWTIME = NEVER_TIME,
-		},
-
-		veryslow =
-		{
-			KYNO_SAP_GROWTIME = 2880,
-		},
-
-		slow =
-		{
-			KYNO_SAP_GROWTIME = 2160,
-		},
-
-		fast =
-		{
-			KYNO_SAP_GROWTIME = 960,
-		},
-
-		veryfast =
-		{
-			KYNO_SAP_GROWTIME = 480,
-		},
-	}
-
-	OverrideTuningVariables(tuning_vars[difficulty])
-end
-
-WSO.Pre.sap2sugartrees_setting = function(difficulty)
-	local tuning_vars =
-	{
-		never =
-		{
-			KYNO_SAP_RUINED_GROWTIME = NEVER_TIME,
-		},
-
-		veryslow =
-		{
-			KYNO_SAP_RUINED_GROWTIME = 2880,
-		},
-
-		slow =
-		{
-			KYNO_SAP_RUINED_GROWTIME = 2160,
-		},
-
-		fast =
-		{
-			KYNO_SAP_RUINED_GROWTIME = 960,
-		},
-
-		veryfast =
-		{
-			KYNO_SAP_RUINED_GROWTIME = 480,
-		},
-	}
-
-	OverrideTuningVariables(tuning_vars[difficulty])
-end
-
+-- Moved to globalsettings category...
 WSO.Pre.ruinedsugartrees_setting = function(difficulty)
 	local tuning_vars =
 	{
@@ -1506,31 +1501,26 @@ WSO.Pre.islandcrates_setting = function(difficulty)
 	{
 		never =
 		{
-			KYNO_ISLANDCRATE_GROWTIME = NEVER_TIME,
 			KYNO_ISLANDCRATE_REGROWTH_TIME_MULT = 0,
 		},
 
 		veryslow =
 		{
-			KYNO_ISLANDCRATE_GROWTIME = 6720,
 			KYNO_ISLANDCRATE_REGROWTH_TIME_MULT = .25,
 		},
 
 		slow =
 		{
-			KYNO_ISLANDCRATE_GROWTIME = 5040,
 			KYNO_ISLANDCRATE_REGROWTH_TIME_MULT = .50,
 		},
 
 		fast =
 		{
-			KYNO_ISLANDCRATE_GROWTIME = 2240,
 			KYNO_ISLANDCRATE_REGROWTH_TIME_MULT = 1.5,
 		},
 
 		veryfast =
 		{
-			KYNO_ISLANDCRATE_GROWTIME = 1680,
 			KYNO_ISLANDCRATE_REGROWTH_TIME_MULT = 3,
 		},
 	}
@@ -1575,31 +1565,26 @@ WSO.Pre.limpetrocks_setting = function(difficulty)
 	{
 		never =
 		{
-			KYNO_LIMPETROCK_GROWTIME = NEVER_TIME,
 			KYNO_LIMPETROCK_REGROWTH_TIME_MULT = 0,
 		},
 
 		veryslow =
 		{
-			KYNO_LIMPETROCK_GROWTIME = 2880,
 			KYNO_LIMPETROCK_REGROWTH_TIME_MULT = .25,
 		},
 
 		slow =
 		{
-			KYNO_LIMPETROCK_GROWTIME = 2160,
 			KYNO_LIMPETROCK_REGROWTH_TIME_MULT = .50,
 		},
 
 		fast =
 		{
-			KYNO_LIMPETROCK_GROWTIME = 960,
 			KYNO_LIMPETROCK_REGROWTH_TIME_MULT = 1.5,
 		},
 
 		veryfast =
 		{
-			KYNO_LIMPETROCK_GROWTIME = 480,
 			KYNO_LIMPETROCK_REGROWTH_TIME_MULT = 3,
 		},
 	}
@@ -1696,31 +1681,26 @@ WSO.Pre.pineapplebushes_setting = function(difficulty)
 	{
 		never =
 		{
-			KYNO_PINEAPPLEBUSH_GROWTIME = NEVER_TIME,
 			KYNO_PINEAPPLEBUSH_REGROWTH_TIME_MULT = 0,
 		},
 
 		veryslow =
 		{
-			KYNO_PINEAPPLEBUSH_GROWTIME = 5760,
 			KYNO_PINEAPPLEBUSH_REGROWTH_TIME_MULT = .25,
 		},
 
 		slow =
 		{
-			KYNO_PINEAPPLEBUSH_GROWTIME = 4320,
 			KYNO_PINEAPPLEBUSH_REGROWTH_TIME_MULT = .50,
 		},
 
 		fast =
 		{
-			KYNO_PINEAPPLEBUSH_GROWTIME = 1920,
 			KYNO_PINEAPPLEBUSH_REGROWTH_TIME_MULT = 1.5,
 		},
 
 		veryfast =
 		{
-			KYNO_PINEAPPLEBUSH_GROWTIME = 960,
 			KYNO_PINEAPPLEBUSH_REGROWTH_TIME_MULT = 3,
 		},
 	}
@@ -1733,32 +1713,27 @@ WSO.Pre.sandhills_setting = function(difficulty)
 	{
 		never =
 		{
-			KYNO_MEADOWISLAND_SAND_REGROW = NEVER_TIME,
-			KYNO_MEADOWISLAND_SAND_REGROWTH_TIME_MULT = 0,
+			KYNO_MEADOWISLAND_SAND_GROWTIMETH_TIME_MULT = 0,
 		},
 
 		veryslow =
 		{
-			KYNO_MEADOWISLAND_SAND_REGROW = 5760,
-			KYNO_MEADOWISLAND_SAND_REGROWTH_TIME_MULT = .25,
+			KYNO_MEADOWISLAND_SAND_GROWTIMETH_TIME_MULT = .25,
 		},
 
 		slow =
 		{
-			KYNO_MEADOWISLAND_SAND_REGROW = 4320,
-			KYNO_MEADOWISLAND_SAND_REGROWTH_TIME_MULT = .50,
+			KYNO_MEADOWISLAND_SAND_GROWTIMETH_TIME_MULT = .50,
 		},
 
 		fast =
 		{
-			KYNO_MEADOWISLAND_SAND_REGROW = 1920,
-			KYNO_MEADOWISLAND_SAND_REGROWTH_TIME_MULT = 1.5,
+			KYNO_MEADOWISLAND_SAND_GROWTIMETH_TIME_MULT = 1.5,
 		},
 
 		veryfast =
 		{
-			KYNO_MEADOWISLAND_SAND_REGROW = 960,
-			KYNO_MEADOWISLAND_SAND_REGROWTH_TIME_MULT = 3,
+			KYNO_MEADOWISLAND_SAND_GROWTIMETH_TIME_MULT = 3,
 		},
 	}
 

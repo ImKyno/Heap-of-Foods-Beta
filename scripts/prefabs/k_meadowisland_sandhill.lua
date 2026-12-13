@@ -45,7 +45,7 @@ end
 
 StartRegen = function(inst, regentime)
 	if inst.components.workable.workleft < #anims-1 then
-		regentime = regentime or (TUNING.KYNO_MEADOWISLAND_SAND_REGROW + math.random() * TUNING.KYNO_MEADOWISLAND_SAND_REGROW_VARIANCE)
+		regentime = regentime or (TUNING.KYNO_MEADOWISLAND_SAND_GROWTIME + math.random() * TUNING.KYNO_MEADOWISLAND_SAND_GROWTIME_VARIANCE)
 
 		if TheWorld.state.issummer then
 			regentime = regentime / 2

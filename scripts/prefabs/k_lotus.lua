@@ -5,11 +5,11 @@ local assets =
 {
 	Asset("ANIM", "anim/lotus.zip"),
 	Asset("ANIM", "anim/kyno_plant_ocean_seeds.zip"),
-	
+
 	Asset("IMAGE", "images/inventoryimages/hof_inventoryimages.tex"),
 	Asset("ATLAS", "images/inventoryimages/hof_inventoryimages.xml"),
 	Asset("ATLAS_BUILD", "images/inventoryimages/hof_inventoryimages.xml", 256),
-	
+
 	Asset("IMAGE", "images/minimapimages/hof_minimapimages.tex"),
 	Asset("ATLAS", "images/minimapimages/hof_minimapimages.xml"),
 }
@@ -22,20 +22,20 @@ local prefabs =
 }
 
 local function onpickedfn(inst)
-    inst.SoundEmitter:PlaySound("turnoftides/common/together/water/harvest_plant")
-    inst.AnimState:PlayAnimation("picking")
-    inst.AnimState:PushAnimation("picked", true)
+	inst.SoundEmitter:PlaySound("turnoftides/common/together/water/harvest_plant")
+	inst.AnimState:PlayAnimation("picking")
+	inst.AnimState:PushAnimation("picked", true)
 	inst:AddTag("nolotus")
 end
 
 local function onregenfn(inst)
-    inst.AnimState:PlayAnimation("grow")
-    inst.AnimState:PushAnimation("idle_plant", true)
+	inst.AnimState:PlayAnimation("grow")
+	inst.AnimState:PushAnimation("idle_plant", true)
 	inst:RemoveTag("nolotus")
 end
 
 local function makeemptyfn(inst)
-    inst.AnimState:PlayAnimation("picked", true)
+	inst.AnimState:PlayAnimation("picked", true)
 	inst:AddTag("nolotus")
 end
 
@@ -54,39 +54,39 @@ local function Sleep(inst, isdusk)
 end
 
 local function ondeploy(inst, pt, deployer)
-    local plant = SpawnPrefab("kyno_lotus_ocean")
-	
-    if plant ~= nil then
-        plant.Transform:SetPosition(pt:Get())
-        inst.components.stackable:Get():Remove()
+	local plant = SpawnPrefab("kyno_lotus_ocean")
+
+	if plant ~= nil then
+		plant.Transform:SetPosition(pt:Get())
+		inst.components.stackable:Get():Remove()
 		plant.components.pickable:MakeEmpty()
-		
-        if deployer ~= nil and deployer.SoundEmitter ~= nil then
-            deployer.SoundEmitter:PlaySound("dontstarve/common/plant")
-        end
-    end
+
+		if deployer ~= nil and deployer.SoundEmitter ~= nil then
+			deployer.SoundEmitter:PlaySound("dontstarve/common/plant")
+		end
+	end
 end
 
 local function CheckBeached(inst)
-    inst._checkgroundtask = nil
-    local x, y, z = inst.Transform:GetWorldPosition()
-	
-    if inst:GetCurrentPlatform() ~= nil or TheWorld.Map:IsVisualGroundAtPoint(x, y, z) then
-        if inst.components.pickable ~= nil then
-            inst.components.pickable:Pick(TheWorld)
-        end
-		
-        inst:Remove()
+	inst._checkgroundtask = nil
+	local x, y, z = inst.Transform:GetWorldPosition()
+
+	if inst:GetCurrentPlatform() ~= nil or TheWorld.Map:IsVisualGroundAtPoint(x, y, z) then
+		if inst.components.pickable ~= nil then
+			inst.components.pickable:Pick(TheWorld)
+		end
+
+		inst:Remove()
 
 		local beached = SpawnPrefab("kyno_lotus_root")
-        beached.Transform:SetPosition(x, y, z)
-    end
+		beached.Transform:SetPosition(x, y, z)
+	end
 end
 
 local function OnCollide(inst, other)
-    if inst._checkgroundtask == nil then
-        inst._checkgroundtask = inst:DoTaskInTime(1 + math.random(), CheckBeached)
-    end
+	if inst._checkgroundtask == nil then
+		inst._checkgroundtask = inst:DoTaskInTime(1 + math.random(), CheckBeached)
+	end
 end
 
 local function GetStatus(inst, viewer)
@@ -114,85 +114,87 @@ local function OnLoad(inst, data)
 end
 
 local function OnPreLoad(inst, data)
-    WorldSettings_Pickable_PreLoad(inst, data, TUNING.KYNO_LOTUS_GROWTIME)
+	WorldSettings_Pickable_PreLoad(inst, data, TUNING.KYNO_LOTUS_GROWTIME)
 end
 
 local function fn()
-    local inst = CreateEntity()
+	local inst = CreateEntity()
 
-    inst.entity:AddTransform()
-    inst.entity:AddAnimState()
-    inst.entity:AddSoundEmitter()
-    inst.entity:AddNetwork()
+	inst.entity:AddTransform()
+	inst.entity:AddAnimState()
+	inst.entity:AddSoundEmitter()
+	inst.entity:AddNetwork()
 
-    local minimap = inst.entity:AddMiniMapEntity()
+	local minimap = inst.entity:AddMiniMapEntity()
 	minimap:SetIcon("kyno_lotus.tex")
 
-    MakeInventoryPhysics(inst, nil, 0.7)
+	MakeInventoryPhysics(inst, nil, 0.7)
 
-    inst.AnimState:SetBank("lotus")
+	inst.AnimState:SetBank("lotus")
 	inst.AnimState:SetBuild("lotus")
 	inst.AnimState:PlayAnimation("idle_plant", true)
 
 	inst:AddTag("plant")
-    inst:AddTag("blocker")
-    inst:AddTag("lotus")
+	inst:AddTag("blocker")
+	inst:AddTag("lotus")
 	inst:AddTag("plantboostable")
 
-    inst.entity:SetPristine()
+	inst.entity:SetPristine()
 
-    if not TheWorld.ismastersim then
-        return inst
-    end
+	if not TheWorld.ismastersim then
+		return inst
+	end
 
 	inst.AnimState:SetTime(math.random() * 2)
 
-    local color = 0.75 + math.random() * 0.25
-    inst.AnimState:SetMultColour(color, color, color, 1)
+	local color = 0.75 + math.random() * 0.25
+	inst.AnimState:SetMultColour(color, color, color, 1)
 
 	inst._bonus_yield = false
 
 	inst:AddComponent("lootdropper")
 	inst:AddComponent("plantboostable")
-	
+
 	inst:AddComponent("inspectable")
 	inst.components.inspectable.getstatus = GetStatus
 
-    inst:AddComponent("pickable")
-    inst.components.pickable.picksound = "turnoftides/common/together/water/harvest_plant"
+	inst:AddComponent("pickable")
+	inst.components.pickable.picksound = "turnoftides/common/together/water/harvest_plant"
 	WorldSettings_Pickable_RegenTime(inst, TUNING.KYNO_LOTUS_GROWTIME, true)
-    inst.components.pickable:SetUp("kyno_lotus_flower", TUNING.KYNO_LOTUS_GROWTIME)
-    inst.components.pickable.onregenfn = onregenfn
-    inst.components.pickable.onpickedfn = onpickedfn
-    inst.components.pickable.makeemptyfn = makeemptyfn
+	inst.components.pickable:SetUp("kyno_lotus_flower", TUNING.KYNO_LOTUS_GROWTIME)
+	inst.components.pickable.onregenfn = onregenfn
+	inst.components.pickable.onpickedfn = onpickedfn
+	inst.components.pickable.makeemptyfn = makeemptyfn
 
 	inst:AddComponent("hauntable")
-    inst.components.hauntable:SetHauntValue(TUNING.HAUNT_TINY)
+	inst.components.hauntable:SetHauntValue(TUNING.HAUNT_TINY)
 
 	inst.Physics:SetCollisionCallback(OnCollide)
 	inst:DoTaskInTime(1 + math.random(), CheckBeached)
-	
+
 	inst:DoTaskInTime(1/30, function()
 		inst:WatchWorldState("isday", WakeUp)
 		WakeUp(inst, TheWorld.state.isday)
 	end)
-	
+
 	inst:DoTaskInTime(1/30, function()
 		inst:WatchWorldState("isdusk", Sleep)
 		Sleep(inst, TheWorld.state.isdusk)
 	end)
 
 	inst:ListenForEvent("picked", PlantBoosterBonusYield)
-	
+
 	MakeSmallBurnable(inst)
-    MakeSmallPropagator(inst)
-    MakeHauntableIgnite(inst)
-	
+	MakeSmallPropagator(inst)
+
+	MakeHauntableIgnite(inst)
+	AddToRegrowthManager(inst)
+
 	inst.OnSave = OnSave
 	inst.OnLoad = OnLoad
 	inst.OnPreLoad = OnPreLoad
 
-    return inst
+	return inst
 end
 
 local function lotus()
@@ -208,7 +210,7 @@ local function lotus()
 	inst.AnimState:SetBank("lotus")
 	inst.AnimState:SetBuild("lotus")
 	inst.AnimState:PlayAnimation("idle")
-	
+
 	inst:AddTag("veggie")
 	inst:AddTag("cookable")
 
@@ -217,7 +219,7 @@ local function lotus()
 	if not TheWorld.ismastersim then
 		return inst
 	end
-	
+
 	inst:AddComponent("inspectable")
 	inst:AddComponent("inventoryitem")
 	inst:AddComponent("bait")
@@ -260,7 +262,7 @@ local function lotus_cooked()
 	inst.AnimState:SetBank("lotus")
 	inst.AnimState:SetBuild("lotus")
 	inst.AnimState:PlayAnimation("cooked")
-	
+
 	inst:AddTag("veggie")
 
 	inst.entity:SetPristine()
@@ -268,7 +270,7 @@ local function lotus_cooked()
 	if not TheWorld.ismastersim then
 		return inst
 	end
-	
+
 	inst:AddComponent("inspectable")
 	inst:AddComponent("inventoryitem")
 	inst:AddComponent("bait")
@@ -276,15 +278,15 @@ local function lotus_cooked()
 
 	inst:AddComponent("edible")
 	inst.components.edible.healthvalue = TUNING.KYNO_LOTUS_COOKED_HEALTH
-	inst.components.edible.hungervalue = TUNING.KYNO_LOTUS_COOKED_HUNGER 
+	inst.components.edible.hungervalue = TUNING.KYNO_LOTUS_COOKED_HUNGER
 	inst.components.edible.sanityvalue = TUNING.KYNO_LOTUS_COOKED_SANITY
 	inst.components.edible.foodtype = FOODTYPE.VEGGIE
-	
+
 	inst:AddComponent("perishable")
 	inst.components.perishable:SetPerishTime(TUNING.PERISH_MED)
 	inst.components.perishable:StartPerishing()
 	inst.components.perishable.onperishreplacement = "spoiled_food"
-	
+
 	inst:AddComponent("stackable")
 	inst.components.stackable.maxsize = TUNING.STACK_SIZE_SMALLITEM
 
@@ -308,7 +310,7 @@ local function lotus_root()
 	inst.AnimState:SetBank("kyno_plant_ocean_seeds")
 	inst.AnimState:SetBuild("kyno_plant_ocean_seeds")
 	inst.AnimState:PlayAnimation("lotus")
-	
+
 	inst:AddTag("deployedplant")
 
 	inst.entity:SetPristine()
@@ -316,16 +318,16 @@ local function lotus_root()
 	if not TheWorld.ismastersim then
 		return inst
 	end
-	
+
 	inst:AddComponent("inspectable")
 	inst:AddComponent("inventoryitem")
 	inst:AddComponent("bait")
 	inst:AddComponent("tradable")
-	
+
 	inst:AddComponent("deployable")
-    inst.components.deployable.ondeploy = ondeploy
-    inst.components.deployable:SetDeploySpacing(DEPLOYSPACING.MEDIUM)
-    inst.components.deployable:SetDeployMode(DEPLOYMODE.WATER)
+	inst.components.deployable.ondeploy = ondeploy
+	inst.components.deployable:SetDeploySpacing(DEPLOYSPACING.MEDIUM)
+	inst.components.deployable:SetDeployMode(DEPLOYMODE.WATER)
 
 	inst:AddComponent("stackable")
 	inst.components.stackable.maxsize = TUNING.STACK_SIZE_SMALLITEM

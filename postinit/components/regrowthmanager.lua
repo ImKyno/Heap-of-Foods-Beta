@@ -120,7 +120,15 @@ AddComponentPostInit("regrowthmanager", function(self)
 		or (_worldstate.isspring and 2 * TUNING.KYNO_SUGARFLOWER_REGROWTH_TIME_MULT) or TUNING.KYNO_SUGARFLOWER_REGROWTH_TIME_MULT
 	end)
 
+	self:SetRegrowthForType("kyno_coffeebush", TUNING.KYNO_COFFEEBUSH_REGROWTH_TIME, "kyno_coffeebush", function()
+		return TUNING.KYNO_COFFEEBUSH_REGROWTH_TIME_MULT or 0
+	end)
+
 	-- Ocean.
+	self:SetRegrowthForType("kyno_lotus_ocean", TUNING.KYNO_LOTUS_REGROWTH_TIME, "kyno_lotus_ocean", function()
+		return TUNING.KYNO_LOTUS_REGROWTH_TIME_MULT or 0
+	end)
+
 	self:SetRegrowthForType("kyno_cucumber_ground", TUNING.KYNO_CUCUMBER_REGROWTH_TIME, "kyno_cucumber_ground", function()
 		return TUNING.KYNO_CUCUMBER_REGROWTH_TIME_MULT or 0
 	end)

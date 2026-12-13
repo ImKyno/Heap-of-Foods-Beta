@@ -319,8 +319,11 @@ local function CanMorph(inst, dideat)
 			return false, false
 		end
 
-		-- Heavy Fish for Fat Packim and Scorched Sunfish for Fire Packim.
-		canFat = canFat and item ~= nil and item:HasTag("oceanfish") and item.components.weighable ~= nil and item.components.weighable:GetWeight() >= 150
+		-- Any valid fat tags, if it has weighable, must meet the minimum.
+		canFat = canFat and item ~= nil and item:HasAnyTag("oceanfish", "fish", "pondfish", "packimbaggims_fat_valid")
+    	and (item.components.weighable == nil or item.components.weighable:GetWeight() >= TUNING.KYNO_PACKIMBAGGIMS_FISH_WEIGHT)
+
+		-- Valid fire tags or Scorched Sunfish.
 		canFire = canFire and item ~= nil and item:HasTag("packimbaggims_fire_valid") or item.prefab == "oceanfish_small_8_inv"
 		
 		if not (canFire or canFat) then

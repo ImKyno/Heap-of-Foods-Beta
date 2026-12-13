@@ -35,7 +35,7 @@ STRINGS.UI.CRAFTING.NEEDSDECIDUOUSSHOP_TWO = "去寻找那位古怪的商人来�
 STRINGS.UI.CRAFTING.NEEDSHOFBIRTHDAY = "更多料理周年庆期间限量供应！"
 
 STRINGS.UI.CRAFTING.NEEDSSHARKBOI = "Find a sea creature friendly enough to make this trade!"
-STRINGS.UI.CRAFTING.NEEDSFISHING = "Fish enough times to discover more about this!"
+STRINGS.UI.CRAFTING.NEEDSFISHINGPOND = "Fish enough times to discover more about this!"
 
 STRINGS.UI.CRAFTING.RECIPEACTION.MEALGRINDER = "研磨"
 STRINGS.UI.CRAFTING.RECIPEACTION.SERENITYSHOP = "交易"

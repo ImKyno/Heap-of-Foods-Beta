@@ -42,7 +42,7 @@ STRINGS.UI.CRAFTING.RECIPEACTION.DECIDUOUSSHOP = "물물교환"
 STRINGS.UI.SPECIAL_EVENT_NAMES.HOFBIRTHDAY = "풍요로운 음식 기념일"
 
 STRINGS.UI.CRAFTING.NEEDSSHARKBOI = "Find a sea creature friendly enough to make this trade!"
-STRINGS.UI.CRAFTING.NEEDSFISHING = "Fish enough times to discover more about this!"
+STRINGS.UI.CRAFTING.NEEDSFISHINGPOND = "Fish enough times to discover more about this!"
 
 STRINGS.UI.FOOD_TYPES.PREPAREDSOUL = "영혼"
 STRINGS.UI.FOOD_TYPES.PREPAREDPOOP = "끔찍함"

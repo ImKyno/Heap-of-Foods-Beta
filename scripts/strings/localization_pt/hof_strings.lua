@@ -35,7 +35,7 @@ STRINGS.UI.CRAFTING.NEEDSDECIDUOUSSHOP_TWO = "Procure o mercante excêntrico par
 STRINGS.UI.CRAFTING.NEEDSHOFBIRTHDAY = "Disponível durante o Aniversário do Mod Amontoado de Comidas!"
 
 STRINGS.UI.CRAFTING.NEEDSSHARKBOI = "Procure por uma criatura do mar amigável o suficiênte\npara fazer esta troca!"
-STRINGS.UI.CRAFTING.NEEDSFISHING = "Pesque vezes o suficiênte para descobrir mais sobre isto!"
+STRINGS.UI.CRAFTING.NEEDSFISHINGPOND = "Pesque vezes o suficiênte para descobrir mais sobre isto!"
 
 STRINGS.UI.CRAFTING.RECIPEACTION.SERENITYSHOP = "Trocar"
 STRINGS.UI.CRAFTING.RECIPEACTION.MEALGRINDER = "Produzir"

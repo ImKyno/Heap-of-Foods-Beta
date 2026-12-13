@@ -87,10 +87,10 @@ end
 local function OnGetRegenTime(inst)
 	if inst.components.pickable ~= nil then
 		local num_cycles_passed = math.min(inst.components.pickable.max_cycles - inst.components.pickable.cycles_left, 0)
-		return TUNING.KYNO_FLIPPABLE_ROCK_REPOPULATE_TIME + TUNING.KYNO_FLIPPABLE_ROCK_REPOPULATE_INCREASE * num_cycles_passed + math.random()
-		* TUNING.KYNO_FLIPPABLE_ROCK_REPOPULATE_VARIANCE
+		return TUNING.KYNO_FLIPPABLE_GROWTIME + TUNING.KYNO_FLIPPABLE_GROWTIME_VARIANCE * num_cycles_passed + math.random()
+		* TUNING.KYNO_FLIPPABLE_GROWTIME_VARIANCE
 	else
-		return TUNING.KYNO_FLIPPABLE_ROCK_REPOPULATE_TIME
+		return TUNING.KYNO_FLIPPABLE_GROWTIME
 	end
 end
 

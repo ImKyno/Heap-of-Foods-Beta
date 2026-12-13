@@ -35,7 +35,7 @@ STRINGS.UI.CRAFTING.NEEDSDECIDUOUSSHOP_TWO = "Hãy tìm người thương nhân 
 STRINGS.UI.CRAFTING.NEEDSHOFBIRTHDAY = "Có trong Dịp Kỷ Niệm Vua Đầu Bếp!"
 
 STRINGS.UI.CRAFTING.NEEDSSHARKBOI = "Find a sea creature friendly enough to make this trade!"
-STRINGS.UI.CRAFTING.NEEDSFISHING = "Fish enough times to discover more about this!"
+STRINGS.UI.CRAFTING.NEEDSFISHINGPOND = "Fish enough times to discover more about this!"
 
 STRINGS.UI.CRAFTING.RECIPEACTION.MEALGRINDER = "Nghiền"
 STRINGS.UI.CRAFTING.RECIPEACTION.SERENITYSHOP = "Trao Đổi"

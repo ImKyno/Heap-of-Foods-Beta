@@ -35,7 +35,7 @@ STRINGS.UI.CRAFTING.NEEDSDECIDUOUSSHOP_TWO = "Znajdź ekscentrycznego kupca, aby
 STRINGS.UI.CRAFTING.NEEDSHOFBIRTHDAY = "Dostępne podczas rocznicy Stos jedzenia!"
 
 STRINGS.UI.CRAFTING.NEEDSSHARKBOI = "Find a sea creature friendly enough to make this trade!"
-STRINGS.UI.CRAFTING.NEEDSFISHING = "Fish enough times to discover more about this!"
+STRINGS.UI.CRAFTING.NEEDSFISHINGPOND = "Fish enough times to discover more about this!"
 
 STRINGS.UI.CRAFTING.RECIPEACTION.SERENITYSHOP = "Wymień"
 STRINGS.UI.CRAFTING.RECIPEACTION.MEALGRINDER = "Zmień"

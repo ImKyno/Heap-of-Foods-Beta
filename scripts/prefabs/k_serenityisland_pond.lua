@@ -113,7 +113,7 @@ local function GetStatus(inst, viewer)
 end
 
 local function OnPreLoad(inst, data)
-	WorldSettings_Pickable_PreLoad(inst, data, TUNING.KYNO_SALTRACK_REGROW_TIME)
+	WorldSettings_Pickable_PreLoad(inst, data, TUNING.KYNO_SALTRACK_GROWTIME)
 end
 
 local rack_defs =
@@ -271,8 +271,8 @@ local function rackfn()
 
 	inst:AddComponent("pickable")
 	inst.components.pickable.picksound = "turnoftides/common/together/water/harvest_plant"
-	WorldSettings_Pickable_RegenTime(inst, TUNING.KYNO_SALTRACK_REGROW_TIME, true)
-	inst.components.pickable:SetUp("saltrock", TUNING.KYNO_SALTRACK_REGROW_TIME)
+	WorldSettings_Pickable_RegenTime(inst, TUNING.KYNO_SALTRACK_GROWTIME, true)
+	inst.components.pickable:SetUp("saltrock", TUNING.KYNO_SALTRACK_GROWTIME)
 	inst.components.pickable.onregenfn = OnRegen
 	inst.components.pickable.onpickedfn = OnPicked
 	inst.components.pickable.makeemptyfn = OnMakeEmpty

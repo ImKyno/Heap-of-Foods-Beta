@@ -884,7 +884,7 @@ AddRecipe2("kyno_pond_salt2_construction", {}, TECH.LOST,
 	{
 		placer              = "kyno_pond_salt2_construction_placer",
 		min_spacing         = 3,
-		hint_msg            = "NEEDSFISHING",
+		hint_msg            = "NEEDSFISHINGPOND",
 		testfn              = IsSaltLand,
 		nameoverride        = "kyno_pond_salt2",
 		description         = "kyno_pond_salt2",

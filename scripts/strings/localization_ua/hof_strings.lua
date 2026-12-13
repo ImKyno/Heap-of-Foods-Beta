@@ -35,7 +35,7 @@ STRINGS.UI.CRAFTING.NEEDSDECIDUOUSSHOP_TWO = "Шукайте ексцентри�
 STRINGS.UI.CRAFTING.NEEDSHOFBIRTHDAY = "Доступно під час річниці Heap of Foods!"
 
 STRINGS.UI.CRAFTING.NEEDSSHARKBOI = "Знайдіть морську істоту, достатньо приязну, щоб піти на такий обмін!"
-STRINGS.UI.CRAFTING.NEEDSFISHING = "Знайдіть морську істоту, достатньо приязну, щоб піти на такий обмін!"
+STRINGS.UI.CRAFTING.NEEDSFISHINGPOND = "Знайдіть морську істоту, достатньо приязну, щоб піти на такий обмін!"
 
 STRINGS.UI.CRAFTING.RECIPEACTION.MEALGRINDER = "Подрібнити"
 STRINGS.UI.CRAFTING.RECIPEACTION.SERENITYSHOP = "Обміняти"

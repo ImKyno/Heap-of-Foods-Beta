@@ -408,6 +408,29 @@ local contributors =
 		icon = "contributor_pep.tex",
 		badges = { "donator", "artist" },
 		specialbadges = { "supporter", "secret" },
+		favoritefoods = { "coffee", "gummyworms", "crabkingfeast", "swordfishfeast", "gorge_crab_ravioli" }, -- BRO PUT HIS OWN FOOD
+		puppet =
+		{
+			prefab = "wickerbottom",
+			base_skin = "wickerbottom_rose",
+
+			clothing =
+			{
+				body = "body_wickerbottom_rose",
+				hand = "hand_wickerbottom_spiderwitch",
+				legs = nil,
+				feet = nil,
+			},
+
+			emotes =
+			{	
+				"emote_hat_tip",
+				"emoteXL_loop_dance6",
+				"emote_loop_carol",
+			},
+
+			portrait = "playerportrait_bg_telebasecrystal",
+		},
 	},
 	{
 		name = "Raccoon",

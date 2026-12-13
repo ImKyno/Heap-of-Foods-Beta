@@ -317,6 +317,8 @@ local function fn()
 	MakeNoGrowInWinter(inst)
 	MakeWaxablePlant(inst)
 
+	AddToRegrowthManager(inst)
+
 	inst.OnSave = OnSave
 	inst.OnLoad = OnLoad
 	inst.OnPreLoad = OnPreLoad
