@@ -51,6 +51,7 @@ local ContributorsGlossaryWidget = Class(Widget, function(self, owner, target)
 
 	self:BuildBackground()
 	self:BuildBadgeList()
+	self:BuildCloseButton()
 end)
 
 function ContributorsGlossaryWidget:BuildBackground()
@@ -66,6 +67,21 @@ function ContributorsGlossaryWidget:BuildBackground()
 	AddImage(self.background_root, "line_break", 0,  245, nil,  0.80,  0.80)
 	AddImage(self.background_root, "line_long",  0,  210, nil,  0.90,  0.90)
 	AddImage(self.background_root, "line_long",  0, -210, nil, -0.90, -0.90)
+end
+
+function ContributorsGlossaryWidget:BuildCloseButton()
+	self.close_button = self.root:AddChild(ImageButton(BG_ATLAS, "close.tex"))
+
+	self.close_button:SetPosition(260, 300)
+	self.close_button:SetScale(0.70)
+
+	self.close_button:SetOnClick(function()
+		self:Close()
+	end)
+end
+
+function ContributorsGlossaryWidget:Close()
+	self:Hide()
 end
 
 function ContributorsGlossaryWidget:BuildBadgeList()

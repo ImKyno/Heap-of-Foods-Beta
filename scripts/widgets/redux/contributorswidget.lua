@@ -37,6 +37,25 @@ local function HasBadgeValues(badges)
 	return badges ~= nil and #badges > 0
 end
 
+local function PlayPuppetEmote(puppet, emote)
+	local name = type(emote) == "table" and emote[1] or emote
+	local pre = type(emote) == "table" and emote.pre or nil
+
+	puppet:DoEmote(name, false, true)
+
+	if pre ~= nil then
+		local loops = emote.loops or 3
+
+		puppet.animstate:PlayAnimation(pre)
+
+		for _ = 1, loops do
+			puppet.animstate:PushAnimation(name, false)
+		end
+
+		puppet.animstate:PushAnimation("idle_loop", true)
+	end
+end
+
 local ContributorsWidget = Class(Widget, function(self, owner, target)
 	Widget._ctor(self, "ContributorsWidget")
 
@@ -54,6 +73,7 @@ local ContributorsWidget = Class(Widget, function(self, owner, target)
 	self:BuildBackground()
 	self:BuildContributorList()
 	self:BuildDetailsPanel()
+	self:BuildCloseButton()
 
 	if CONTRIBUTORS[1] ~= nil then
 		self:SelectContributor(CONTRIBUTORS[1], self.contributor_grid.items[1].cell_root)
@@ -416,7 +436,7 @@ function ContributorsWidget:BuildContributorPortrait(data)
 
 	if #self.puppet_emotes > 0 then
 		local emote = self.puppet_emotes[math.random(#self.puppet_emotes)]
-		self.portrait.puppet:DoEmote(emote, false, true)
+		PlayPuppetEmote(self.portrait.puppet, emote)
 
 		self.puppet_emote_timer = math.random(self.puppet_emote_interval[1], self.puppet_emote_interval[2])
 	else
@@ -543,6 +563,21 @@ function ContributorsWidget:BuildFavoriteFoods(data)
 	end
 end
 
+function ContributorsWidget:BuildCloseButton()
+	self.close_button = self.root:AddChild(ImageButton(BG_ATLAS, "close.tex"))
+
+	self.close_button:SetPosition(413, 296)
+	self.close_button:SetScale(0.70)
+
+	self.close_button:SetOnClick(function()
+		self:Close()
+	end)
+end
+
+function ContributorsWidget:Close()
+	TheFrontEnd:PopScreen()
+end
+
 function ContributorsWidget:OnUpdate(dt)
 	if self.portrait == nil or self.portrait.puppet == nil then
 		return
@@ -558,7 +593,7 @@ function ContributorsWidget:OnUpdate(dt)
 		if self.puppet_emote_timer <= 0 then
 			if puppet.animstate:IsCurrentAnimation("idle_loop") then
 				local emote = self.puppet_emotes[math.random(#self.puppet_emotes)]
-				puppet:DoEmote(emote, false, true)
+				PlayPuppetEmote(puppet, emote)
 			end
 
 			self.puppet_emote_timer = math.random(self.puppet_emote_interval[1], self.puppet_emote_interval[2])

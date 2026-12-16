@@ -5,7 +5,7 @@ local require = _G.require
 -- If you want to contribute with your localization please head to "scripts/strings/HOF_LANGUAGE.lua" for more information.
 modimport("scripts/strings/hof_strings_loadingtips")
 
-local INIT_STRINGS = 
+local INIT_STRINGS =
 {
 	"strings",
 	"strings_scrapbook",
@@ -49,7 +49,7 @@ if HOF_LANGUAGE then
 	for _, v in pairs(INIT_STRINGS) do
 		require("strings/localization_"..HOF_LANGUAGE.."/hof_"..v)
 	end
-	
+
 	for _, v in pairs(INIT_STRINGS_CHARACTERS) do
 		require("strings/localization_"..HOF_LANGUAGE.."/characters/hof_speech_"..v)
 	end
@@ -68,7 +68,7 @@ modimport("postinit/init_postinit")
 
 -- Testing Mod Options.
 if TUNING.HOF_DEBUG_MODE then
-	local mod_options = 
+	local mod_options =
 	{
 		{ name = "LANGUAGE",         default = false },
 
@@ -101,4 +101,4 @@ if TUNING.HOF_DEBUG_MODE then
 		local value = GetModConfigData(option.name)
 		print(string.format("Heap of Foods Mod - Config: %s = %s", option.name, tostring(value)))
 	end
-end	
+end

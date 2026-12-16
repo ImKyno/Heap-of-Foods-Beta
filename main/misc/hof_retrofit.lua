@@ -99,6 +99,10 @@ require("map/retrofit_savedata").DoRetrofitting = function(savedata, world_map, 
 		end
 		]]--
 
+		if ApplyRetrofit("Contributors Garden", "kyno_contributors_marker", HOF_FOREST_DATA.HofRetrofitting_ContributorsGarden) then
+			table.insert(applied, "Contributors Garden")
+		end
+
 		if HOF_MAPUTIL.RetrofitOceanLayouts() then
 			table.insert(applied, "Ocean Topology Tags")
 		end

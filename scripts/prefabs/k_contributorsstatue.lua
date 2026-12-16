@@ -14,7 +14,7 @@ local function OnActivate(inst, doer)
 end
 
 local function GetVerb()
-	return "DAILYRECIPE" -- "See" verb.
+	return "DAILYRECIPE" -- "See"
 end
 
 local function fn()

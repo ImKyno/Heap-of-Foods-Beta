@@ -2,8 +2,8 @@ return {
   version = "1.1",
   luaversion = "5.1",
   orientation = "orthogonal",
-  width = 28,
-  height = 28,
+  width = 20,
+  height = 20,
   tilewidth = 16,
   tileheight = 16,
   properties = {},
@@ -28,41 +28,33 @@ return {
       name = "BG_TILES",
       x = 0,
       y = 0,
-      width = 28,
-      height = 28,
+      width = 20,
+      height = 20,
       visible = true,
       opacity = 1,
       properties = {},
       encoding = "lua",
       data = {
-        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
-        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
-        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
-        6, 0, 0, 0, 6, 0, 0, 0, 6, 0, 0, 0, 2, 0, 0, 0, 6, 0, 0, 0, 6, 0, 0, 0, 6, 0, 0, 0,
-        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
-        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
-        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
-        6, 0, 0, 0, 6, 0, 0, 0, 6, 0, 0, 0, 2, 0, 0, 0, 6, 0, 0, 0, 6, 0, 0, 0, 6, 0, 0, 0,
-        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
-        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
-        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
-        6, 0, 0, 0, 6, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0, 6, 0, 0, 0, 6, 0, 0, 0,
-        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
-        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
-        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
-        2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0, 6, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0,
-        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
-        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
-        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
-        6, 0, 0, 0, 6, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0, 6, 0, 0, 0, 6, 0, 0, 0,
-        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
-        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
-        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
-        6, 0, 0, 0, 6, 0, 0, 0, 6, 0, 0, 0, 2, 0, 0, 0, 6, 0, 0, 0, 6, 0, 0, 0, 6, 0, 0, 0,
-        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
-        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
-        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
-        6, 0, 0, 0, 6, 0, 0, 0, 6, 0, 0, 0, 2, 0, 0, 0, 6, 0, 0, 0, 6, 0, 0, 0, 6, 0, 0, 0
+        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+        6, 0, 0, 0, 6, 0, 0, 0, 2, 0, 0, 0, 6, 0, 0, 0, 6, 0, 0, 0,
+        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+        6, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0, 6, 0, 0, 0,
+        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+        2, 0, 0, 0, 2, 0, 0, 0, 6, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0,
+        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+        6, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0, 6, 0, 0, 0,
+        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+        6, 0, 0, 0, 6, 0, 0, 0, 2, 0, 0, 0, 6, 0, 0, 0, 6, 0, 0, 0
       }
     },
     {
@@ -74,43 +66,23 @@ return {
       objects = {
         {
           name = "",
-          type = "berrybush2",
+          type = "flower",
           shape = "rectangle",
-          x = 48,
-          y = 160,
+          x = 56,
+          y = 56,
           width = 0,
           height = 0,
           visible = true,
-          properties = {}
+          properties = {
+            ["data.anim"] = "f4"
+          }
         },
         {
           name = "",
           type = "wall_stone",
           shape = "rectangle",
           x = 40,
-          y = 184,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 56,
-          y = 184,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "grass",
-          shape = "rectangle",
-          x = 56,
-          y = 136,
+          y = 104,
           width = 0,
           height = 0,
           visible = true,
@@ -120,77 +92,20 @@ return {
           name = "",
           type = "flower",
           shape = "rectangle",
-          x = 24,
-          y = 248,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {
-            ["data.anim"] = "f2"
-          }
-        },
-        {
-          name = "",
-          type = "flower",
-          shape = "rectangle",
-          x = 24,
-          y = 200,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {
-            ["data.anim"] = "f2"
-          }
-        },
-        {
-          name = "",
-          type = "berrybush2",
-          shape = "rectangle",
-          x = 48,
-          y = 288,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
           x = 40,
-          y = 264,
+          y = 88,
           width = 0,
           height = 0,
           visible = true,
-          properties = {}
+          properties = {
+            ["data.anim"] = "f6"
+          }
         },
         {
           name = "",
           type = "wall_stone",
           shape = "rectangle",
           x = 56,
-          y = 264,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "grass",
-          shape = "rectangle",
-          x = 56,
-          y = 312,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 104,
           y = 88,
           width = 0,
           height = 0,
@@ -201,8 +116,71 @@ return {
           name = "",
           type = "wall_stone",
           shape = "rectangle",
-          x = 88,
-          y = 104,
+          x = 40,
+          y = 120,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.health.percent"] = "0.3"
+          }
+        },
+        {
+          name = "",
+          type = "wall_stone",
+          shape = "rectangle",
+          x = 56,
+          y = 72,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.health.percent"] = "0.6"
+          }
+        },
+        {
+          name = "",
+          type = "wall_stone",
+          shape = "rectangle",
+          x = 40,
+          y = 216,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {}
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 40,
+          y = 232,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f1"
+          }
+        },
+        {
+          name = "",
+          type = "wall_stone",
+          shape = "rectangle",
+          x = 40,
+          y = 200,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.health.percent"] = "0.3"
+          }
+        },
+        {
+          name = "",
+          type = "wall_stone",
+          shape = "rectangle",
+          x = 56,
+          y = 232,
           width = 0,
           height = 0,
           visible = true,
@@ -212,8 +190,34 @@ return {
           name = "",
           type = "wall_stone",
           shape = "rectangle",
+          x = 56,
+          y = 248,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.health.percent"] = "0.6"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 56,
+          y = 264,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f6"
+          }
+        },
+        {
+          name = "",
+          type = "wall_stone",
+          shape = "rectangle",
           x = 104,
-          y = 104,
+          y = 40,
           width = 0,
           height = 0,
           visible = true,
@@ -221,21 +225,36 @@ return {
         },
         {
           name = "",
-          type = "berrybush",
+          type = "flower",
           shape = "rectangle",
-          x = 80,
-          y = 80,
+          x = 88,
+          y = 40,
           width = 0,
           height = 0,
           visible = true,
-          properties = {}
+          properties = {
+            ["data.anim"] = "f10"
+          }
         },
         {
           name = "",
           type = "wall_stone",
           shape = "rectangle",
           x = 120,
-          y = 88,
+          y = 40,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.health.percent"] = "0.3"
+          }
+        },
+        {
+          name = "",
+          type = "wall_stone",
+          shape = "rectangle",
+          x = 88,
+          y = 56,
           width = 0,
           height = 0,
           visible = true,
@@ -245,24 +264,156 @@ return {
           name = "",
           type = "wall_stone",
           shape = "rectangle",
-          x = 88,
-          y = 120,
+          x = 72,
+          y = 56,
           width = 0,
           height = 0,
           visible = true,
-          properties = {}
+          properties = {
+            ["data.health.percent"] = "0.6"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 88,
+          y = 88,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f5"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 96,
+          y = 80,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f10"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 80,
+          y = 96,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f4"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 88,
+          y = 80,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f1"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 80,
+          y = 88,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f9"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 72,
+          y = 96,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f4"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 96,
+          y = 72,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f10"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 72,
+          y = 104,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f7"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 104,
+          y = 72,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f4"
+          }
         },
         {
           name = "",
           type = "flower",
           shape = "rectangle",
           x = 112,
-          y = 64,
+          y = 72,
           width = 0,
           height = 0,
           visible = true,
           properties = {
-            ["data.anim"] = "f10"
+            ["data.anim"] = "f7"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 72,
+          y = 112,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f2"
           }
         },
         {
@@ -275,279 +426,41 @@ return {
           height = 0,
           visible = true,
           properties = {
-            ["data.anim"] = "f10"
+            ["data.anim"] = "f6"
           }
         },
         {
           name = "",
-          type = "red_mushroom",
+          type = "flower",
           shape = "rectangle",
-          x = 95,
-          y = 168,
+          x = 112,
+          y = 64,
           width = 0,
           height = 0,
           visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "sapling",
-          shape = "rectangle",
-          x = 104,
-          y = 144,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 72,
-          y = 168,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 72,
-          y = 152,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 88,
-          y = 136,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "succulent_plant",
-          shape = "rectangle",
-          x = 123,
-          y = 156,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "marblepillar",
-          shape = "rectangle",
-          x = 119,
-          y = 185,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 72,
-          y = 136,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 72,
-          y = 184,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "red_mushroom",
-          shape = "rectangle",
-          x = 95,
-          y = 280,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "sapling",
-          shape = "rectangle",
-          x = 104,
-          y = 304,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 72,
-          y = 296,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 72,
-          y = 280,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 88,
-          y = 312,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "succulent_plant",
-          shape = "rectangle",
-          x = 122,
-          y = 292,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "marblepillar",
-          shape = "rectangle",
-          x = 120,
-          y = 264,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 72,
-          y = 312,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 72,
-          y = 264,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 88,
-          y = 344,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 104,
-          y = 344,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 104,
-          y = 360,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "berrybush",
-          shape = "rectangle",
-          x = 80,
-          y = 368,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 88,
-          y = 328,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 120,
-          y = 360,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
+          properties = {
+            ["data.anim"] = "f4"
+          }
         },
         {
           name = "",
           type = "flower",
           shape = "rectangle",
           x = 64,
-          y = 336,
+          y = 120,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f7"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 120,
+          y = 64,
           width = 0,
           height = 0,
           visible = true,
@@ -560,7 +473,163 @@ return {
           type = "flower",
           shape = "rectangle",
           x = 112,
-          y = 384,
+          y = 160,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f6"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 112,
+          y = 168,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f5"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 112,
+          y = 152,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f3"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 120,
+          y = 168,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f7"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 120,
+          y = 152,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f2"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 120,
+          y = 176,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f7"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 120,
+          y = 144,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f3"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 120,
+          y = 136,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f5"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 120,
+          y = 184,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f7"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 64,
+          y = 128,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f5"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 88,
+          y = 232,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f1"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 80,
+          y = 224,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f1"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 96,
+          y = 240,
           width = 0,
           height = 0,
           visible = true,
@@ -570,329 +639,153 @@ return {
         },
         {
           name = "",
-          type = "berrybush2",
+          type = "flower",
           shape = "rectangle",
-          x = 160,
-          y = 48,
+          x = 80,
+          y = 232,
           width = 0,
           height = 0,
           visible = true,
-          properties = {}
+          properties = {
+            ["data.anim"] = "f1"
+          }
         },
         {
           name = "",
-          type = "wall_stone",
+          type = "flower",
           shape = "rectangle",
-          x = 184,
-          y = 40,
+          x = 88,
+          y = 240,
           width = 0,
           height = 0,
           visible = true,
-          properties = {}
+          properties = {
+            ["data.anim"] = "f9"
+          }
         },
         {
           name = "",
-          type = "grass",
+          type = "flower",
           shape = "rectangle",
-          x = 136,
-          y = 56,
+          x = 96,
+          y = 248,
           width = 0,
           height = 0,
           visible = true,
-          properties = {}
+          properties = {
+            ["data.anim"] = "f5"
+          }
         },
         {
           name = "",
-          type = "wall_stone",
+          type = "flower",
           shape = "rectangle",
-          x = 184,
-          y = 56,
+          x = 72,
+          y = 224,
           width = 0,
           height = 0,
           visible = true,
-          properties = {}
+          properties = {
+            ["data.anim"] = "f4"
+          }
         },
         {
           name = "",
-          type = "red_mushroom",
+          type = "flower",
           shape = "rectangle",
-          x = 168,
-          y = 94,
+          x = 104,
+          y = 248,
           width = 0,
           height = 0,
           visible = true,
-          properties = {}
+          properties = {
+            ["data.anim"] = "f3"
+          }
         },
         {
           name = "",
-          type = "sapling",
+          type = "flower",
           shape = "rectangle",
-          x = 144,
-          y = 104,
+          x = 72,
+          y = 216,
           width = 0,
           height = 0,
           visible = true,
-          properties = {}
+          properties = {
+            ["data.anim"] = "f5"
+          }
         },
         {
           name = "",
-          type = "succulent_plant",
+          type = "flower",
           shape = "rectangle",
-          x = 156,
-          y = 115,
+          x = 72,
+          y = 208,
           width = 0,
           height = 0,
           visible = true,
-          properties = {}
+          properties = {
+            ["data.anim"] = "f7"
+          }
         },
         {
           name = "",
-          type = "wall_stone",
+          type = "flower",
           shape = "rectangle",
-          x = 152,
-          y = 72,
+          x = 112,
+          y = 248,
           width = 0,
           height = 0,
           visible = true,
-          properties = {}
+          properties = {
+            ["data.anim"] = "f7"
+          }
         },
         {
           name = "",
-          type = "wall_stone",
+          type = "flower",
           shape = "rectangle",
-          x = 136,
-          y = 88,
+          x = 64,
+          y = 208,
           width = 0,
           height = 0,
           visible = true,
-          properties = {}
+          properties = {
+            ["data.anim"] = "f9"
+          }
         },
         {
           name = "",
-          type = "wall_stone",
+          type = "flower",
           shape = "rectangle",
-          x = 168,
-          y = 72,
+          x = 64,
+          y = 200,
           width = 0,
           height = 0,
           visible = true,
-          properties = {}
+          properties = {
+            ["data.anim"] = "f6"
+          }
         },
         {
           name = "",
-          type = "marblepillar",
+          type = "flower",
           shape = "rectangle",
-          x = 184,
-          y = 119,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 136,
-          y = 72,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 184,
-          y = 72,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "kyno_serenityisland_decor",
-          shape = "rectangle",
-          x = 192,
+          x = 64,
           y = 192,
           width = 0,
           height = 0,
           visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "kyno_dummy_berrybush_juicy",
-          shape = "rectangle",
-          x = 128,
-          y = 128,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "kyno_serenityisland_decor",
-          shape = "rectangle",
-          x = 192,
-          y = 257,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "red_mushroom",
-          shape = "rectangle",
-          x = 168,
-          y = 353,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "sapling",
-          shape = "rectangle",
-          x = 144,
-          y = 344,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
+          properties = {
+            ["data.anim"] = "f1"
+          }
         },
         {
           name = "",
           type = "wall_stone",
           shape = "rectangle",
-          x = 152,
-          y = 376,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 136,
-          y = 360,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 168,
-          y = 376,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "succulent_plant",
-          shape = "rectangle",
-          x = 156,
-          y = 324,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "marblepillar",
-          shape = "rectangle",
-          x = 184,
-          y = 328,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 136,
-          y = 376,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 184,
-          y = 376,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "kyno_dummy_berrybush_juicy",
-          shape = "rectangle",
-          x = 128,
-          y = 320,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "berrybush2",
-          shape = "rectangle",
-          x = 160,
-          y = 400,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 184,
-          y = 408,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "grass",
-          shape = "rectangle",
-          x = 136,
-          y = 392,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 184,
-          y = 392,
+          x = 104,
+          y = 280,
           width = 0,
           height = 0,
           visible = true,
@@ -902,8 +795,110 @@ return {
           name = "",
           type = "flower",
           shape = "rectangle",
-          x = 200,
-          y = 24,
+          x = 88,
+          y = 280,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f10"
+          }
+        },
+        {
+          name = "",
+          type = "wall_stone",
+          shape = "rectangle",
+          x = 88,
+          y = 264,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {}
+        },
+        {
+          name = "",
+          type = "wall_stone",
+          shape = "rectangle",
+          x = 120,
+          y = 280,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.health.percent"] = "0.3"
+          }
+        },
+        {
+          name = "",
+          type = "wall_stone",
+          shape = "rectangle",
+          x = 72,
+          y = 264,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.health.percent"] = "0.6"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 112,
+          y = 256,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f6"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 120,
+          y = 256,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f1"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 160,
+          y = 112,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f10"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 152,
+          y = 112,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f1"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 168,
+          y = 112,
           width = 0,
           height = 0,
           visible = true,
@@ -915,21 +910,99 @@ return {
           name = "",
           type = "flower",
           shape = "rectangle",
-          x = 248,
-          y = 24,
+          x = 168,
+          y = 120,
           width = 0,
           height = 0,
           visible = true,
           properties = {
             ["data.anim"] = "f2"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 152,
+          y = 120,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f7"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 144,
+          y = 120,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f10"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 176,
+          y = 120,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f2"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 136,
+          y = 120,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f1"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 184,
+          y = 120,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f3"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 128,
+          y = 64,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f4"
           }
         },
         {
           name = "",
           type = "kyno_contributorsstatue",
           shape = "rectangle",
-          x = 224,
-          y = 224,
+          x = 160,
+          y = 160,
           width = 0,
           height = 0,
           visible = true,
@@ -939,919 +1012,7 @@ return {
           name = "",
           type = "kyno_contributors_marker",
           shape = "rectangle",
-          x = 224,
-          y = 224,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "kyno_serenityisland_decor",
-          shape = "rectangle",
-          x = 193,
-          y = 229,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "kyno_serenityisland_decor",
-          shape = "rectangle",
-          x = 231,
-          y = 193,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "kyno_serenityisland_decor",
-          shape = "rectangle",
-          x = 218,
-          y = 255,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "kyno_serenityisland_decor",
-          shape = "rectangle",
-          x = 218,
-          y = 193,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "kyno_serenityisland_decor",
-          shape = "rectangle",
-          x = 230,
-          y = 255,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "kyno_serenityisland_decor",
-          shape = "rectangle",
-          x = 193,
-          y = 217,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "kyno_serenityisland_decor",
-          shape = "rectangle",
-          x = 256,
-          y = 218,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "kyno_serenityisland_decor",
-          shape = "rectangle",
-          x = 254,
-          y = 206,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "kyno_serenityisland_decor",
-          shape = "rectangle",
-          x = 254,
-          y = 243,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "kyno_serenityisland_decor",
-          shape = "rectangle",
-          x = 193,
-          y = 206,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "kyno_serenityisland_decor",
-          shape = "rectangle",
-          x = 206,
-          y = 193,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "kyno_serenityisland_decor",
-          shape = "rectangle",
-          x = 205,
-          y = 255,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "kyno_serenityisland_decor",
-          shape = "rectangle",
-          x = 193,
-          y = 244,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "kyno_serenityisland_decor",
-          shape = "rectangle",
-          x = 243,
-          y = 192,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "kyno_serenityisland_decor",
-          shape = "rectangle",
-          x = 255,
-          y = 255,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "kyno_serenityisland_decor",
-          shape = "rectangle",
-          x = 255,
-          y = 193,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "kyno_serenityisland_decor",
-          shape = "rectangle",
-          x = 243,
-          y = 256,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "flower",
-          shape = "rectangle",
-          x = 200,
-          y = 424,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {
-            ["data.anim"] = "f2"
-          }
-        },
-        {
-          name = "",
-          type = "flower",
-          shape = "rectangle",
-          x = 248,
-          y = 424,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {
-            ["data.anim"] = "f2"
-          }
-        },
-        {
-          name = "",
-          type = "berrybush2",
-          shape = "rectangle",
-          x = 288,
-          y = 48,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 264,
-          y = 40,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 264,
-          y = 56,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "grass",
-          shape = "rectangle",
-          x = 312,
-          y = 56,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "red_mushroom",
-          shape = "rectangle",
-          x = 280,
-          y = 95,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "sapling",
-          shape = "rectangle",
-          x = 304,
-          y = 104,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 312,
-          y = 88,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 280,
-          y = 72,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 296,
-          y = 72,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "succulent_plant",
-          shape = "rectangle",
-          x = 292,
-          y = 123,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 264,
-          y = 72,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 312,
-          y = 72,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "marblepillar",
-          shape = "rectangle",
-          x = 264,
-          y = 120,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "kyno_serenityisland_decor",
-          shape = "rectangle",
-          x = 257,
-          y = 231,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "red_mushroom",
-          shape = "rectangle",
-          x = 280,
-          y = 354,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "sapling",
-          shape = "rectangle",
-          x = 304,
-          y = 344,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 296,
-          y = 376,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 280,
-          y = 376,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 312,
-          y = 360,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "succulent_plant",
-          shape = "rectangle",
-          x = 291,
-          y = 322,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 312,
-          y = 376,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 264,
-          y = 376,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "marblepillar",
-          shape = "rectangle",
-          x = 264,
-          y = 328,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "berrybush2",
-          shape = "rectangle",
-          x = 288,
-          y = 400,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 264,
-          y = 408,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 264,
-          y = 392,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "grass",
-          shape = "rectangle",
-          x = 312,
-          y = 392,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 344,
-          y = 88,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 344,
-          y = 104,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 360,
-          y = 104,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "berrybush",
-          shape = "rectangle",
-          x = 368,
-          y = 80,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 328,
-          y = 88,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 360,
-          y = 120,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "flower",
-          shape = "rectangle",
-          x = 336,
-          y = 64,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {
-            ["data.anim"] = "f10"
-          }
-        },
-        {
-          name = "",
-          type = "red_mushroom",
-          shape = "rectangle",
-          x = 352,
-          y = 168,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "sapling",
-          shape = "rectangle",
-          x = 344,
-          y = 144,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 360,
-          y = 136,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 376,
-          y = 168,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 376,
-          y = 152,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "succulent_plant",
-          shape = "rectangle",
-          x = 325,
-          y = 156,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "marblepillar",
-          shape = "rectangle",
-          x = 330,
-          y = 184,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 376,
-          y = 184,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 376,
-          y = 136,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "kyno_dummy_berrybush_juicy",
-          shape = "rectangle",
-          x = 320,
-          y = 128,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "red_mushroom",
-          shape = "rectangle",
-          x = 352,
-          y = 280,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "sapling",
-          shape = "rectangle",
-          x = 344,
-          y = 304,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 376,
-          y = 280,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 376,
-          y = 296,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 360,
-          y = 312,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "succulent_plant",
-          shape = "rectangle",
-          x = 326,
-          y = 291,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 376,
-          y = 312,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 376,
-          y = 264,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "marblepillar",
-          shape = "rectangle",
-          x = 325,
-          y = 264,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 360,
-          y = 344,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 344,
-          y = 344,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 344,
-          y = 360,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "berrybush",
-          shape = "rectangle",
-          x = 368,
-          y = 368,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 360,
-          y = 328,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 328,
-          y = 360,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "kyno_dummy_berrybush_juicy",
-          shape = "rectangle",
-          x = 320,
-          y = 320,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "flower",
-          shape = "rectangle",
-          x = 336,
-          y = 384,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {
-            ["data.anim"] = "f10"
-          }
-        },
-        {
-          name = "",
-          type = "flower",
-          shape = "rectangle",
-          x = 384,
-          y = 112,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {
-            ["data.anim"] = "f10"
-          }
-        },
-        {
-          name = "",
-          type = "berrybush2",
-          shape = "rectangle",
-          x = 400,
+          x = 160,
           y = 160,
           width = 0,
           height = 0,
@@ -1860,32 +1021,244 @@ return {
         },
         {
           name = "",
-          type = "wall_stone",
+          type = "flower",
           shape = "rectangle",
-          x = 408,
-          y = 184,
+          x = 136,
+          y = 128,
           width = 0,
           height = 0,
           visible = true,
-          properties = {}
+          properties = {
+            ["data.anim"] = "f5"
+          }
         },
         {
           name = "",
-          type = "wall_stone",
+          type = "flower",
           shape = "rectangle",
-          x = 392,
-          y = 184,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "grass",
-          shape = "rectangle",
-          x = 392,
+          x = 128,
           y = 136,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f6"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 128,
+          y = 184,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f4"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 184,
+          y = 128,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f1"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 128,
+          y = 128,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f2"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 160,
+          y = 208,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f6"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 168,
+          y = 208,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f2"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 152,
+          y = 208,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f2"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 168,
+          y = 200,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f3"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 152,
+          y = 200,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f6"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 176,
+          y = 200,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f10"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 144,
+          y = 200,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f10"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 184,
+          y = 200,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f1"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 136,
+          y = 200,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f5"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 136,
+          y = 192,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f7"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 184,
+          y = 192,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f3"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 128,
+          y = 192,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f10"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 128,
+          y = 256,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f10"
+          }
+        },
+        {
+          name = "",
+          type = "wall_stone",
+          shape = "rectangle",
+          x = 216,
+          y = 40,
           width = 0,
           height = 0,
           visible = true,
@@ -1895,7 +1268,838 @@ return {
           name = "",
           type = "flower",
           shape = "rectangle",
-          x = 424,
+          x = 232,
+          y = 40,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f5"
+          }
+        },
+        {
+          name = "",
+          type = "wall_stone",
+          shape = "rectangle",
+          x = 232,
+          y = 56,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {}
+        },
+        {
+          name = "",
+          type = "wall_stone",
+          shape = "rectangle",
+          x = 200,
+          y = 40,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.health.percent"] = "0.3"
+          }
+        },
+        {
+          name = "",
+          type = "wall_stone",
+          shape = "rectangle",
+          x = 248,
+          y = 56,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.health.percent"] = "0.6"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 232,
+          y = 88,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f6"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 240,
+          y = 96,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f10"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 224,
+          y = 80,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f6"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 240,
+          y = 88,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f9"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 232,
+          y = 80,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f6"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 224,
+          y = 72,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f9"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 248,
+          y = 96,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f9"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 248,
+          y = 104,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f9"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 216,
+          y = 72,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f9"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 248,
+          y = 112,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f7"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 208,
+          y = 72,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f1"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 208,
+          y = 64,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f7"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 200,
+          y = 64,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f3"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 192,
+          y = 64,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f7"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 208,
+          y = 160,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f1"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 208,
+          y = 168,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f9"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 208,
+          y = 152,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f7"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 200,
+          y = 152,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f6"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 200,
+          y = 168,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f10"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 200,
+          y = 144,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f7"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 200,
+          y = 176,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f9"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 200,
+          y = 136,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f1"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 200,
+          y = 184,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f4"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 192,
+          y = 136,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f7"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 192,
+          y = 184,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f4"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 192,
+          y = 128,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f5"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 232,
+          y = 232,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f4"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 224,
+          y = 240,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f10"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 240,
+          y = 224,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f4"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 232,
+          y = 240,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f10"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 240,
+          y = 232,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f10"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 248,
+          y = 224,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f9"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 224,
+          y = 248,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f9"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 248,
+          y = 216,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f4"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 216,
+          y = 248,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f10"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 208,
+          y = 248,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f4"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 248,
+          y = 208,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f3"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 192,
+          y = 192,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f3"
+          }
+        },
+        {
+          name = "",
+          type = "wall_stone",
+          shape = "rectangle",
+          x = 216,
+          y = 280,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {}
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 232,
+          y = 280,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f5"
+          }
+        },
+        {
+          name = "",
+          type = "wall_stone",
+          shape = "rectangle",
+          x = 200,
+          y = 280,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.health.percent"] = "0.3"
+          }
+        },
+        {
+          name = "",
+          type = "wall_stone",
+          shape = "rectangle",
+          x = 232,
+          y = 264,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {}
+        },
+        {
+          name = "",
+          type = "wall_stone",
+          shape = "rectangle",
+          x = 248,
+          y = 264,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.health.percent"] = "0.6"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 208,
+          y = 256,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f3"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 200,
+          y = 256,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f10"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 192,
+          y = 256,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f7"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 264,
+          y = 56,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f3"
+          }
+        },
+        {
+          name = "",
+          type = "wall_stone",
+          shape = "rectangle",
+          x = 280,
+          y = 104,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {}
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 280,
+          y = 88,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f5"
+          }
+        },
+        {
+          name = "",
+          type = "wall_stone",
+          shape = "rectangle",
+          x = 264,
+          y = 88,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {}
+        },
+        {
+          name = "",
+          type = "wall_stone",
+          shape = "rectangle",
+          x = 280,
+          y = 120,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.health.percent"] = "0.3"
+          }
+        },
+        {
+          name = "",
+          type = "wall_stone",
+          shape = "rectangle",
+          x = 264,
+          y = 72,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.health.percent"] = "0.6"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 256,
+          y = 112,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f2"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 256,
+          y = 120,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f2"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 256,
+          y = 128,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f6"
+          }
+        },
+        {
+          name = "",
+          type = "wall_stone",
+          shape = "rectangle",
+          x = 280,
+          y = 216,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {}
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 280,
+          y = 232,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f6"
+          }
+        },
+        {
+          name = "",
+          type = "wall_stone",
+          shape = "rectangle",
+          x = 264,
+          y = 232,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {}
+        },
+        {
+          name = "",
+          type = "wall_stone",
+          shape = "rectangle",
+          x = 280,
+          y = 200,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.health.percent"] = "0.3"
+          }
+        },
+        {
+          name = "",
+          type = "wall_stone",
+          shape = "rectangle",
+          x = 264,
+          y = 248,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.health.percent"] = "0.6"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 256,
+          y = 208,
+          width = 0,
+          height = 0,
+          visible = true,
+          properties = {
+            ["data.anim"] = "f2"
+          }
+        },
+        {
+          name = "",
+          type = "flower",
+          shape = "rectangle",
+          x = 256,
           y = 200,
           width = 0,
           height = 0,
@@ -1908,70 +2112,26 @@ return {
           name = "",
           type = "flower",
           shape = "rectangle",
-          x = 424,
-          y = 248,
+          x = 256,
+          y = 192,
           width = 0,
           height = 0,
           visible = true,
           properties = {
-            ["data.anim"] = "f2"
+            ["data.anim"] = "f5"
           }
-        },
-        {
-          name = "",
-          type = "berrybush2",
-          shape = "rectangle",
-          x = 400,
-          y = 288,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 408,
-          y = 264,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "wall_stone",
-          shape = "rectangle",
-          x = 392,
-          y = 264,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
-        },
-        {
-          name = "",
-          type = "grass",
-          shape = "rectangle",
-          x = 392,
-          y = 312,
-          width = 0,
-          height = 0,
-          visible = true,
-          properties = {}
         },
         {
           name = "",
           type = "flower",
           shape = "rectangle",
-          x = 384,
-          y = 336,
+          x = 264,
+          y = 264,
           width = 0,
           height = 0,
           visible = true,
           properties = {
-            ["data.anim"] = "f10"
+            ["data.anim"] = "f4"
           }
         }
       }

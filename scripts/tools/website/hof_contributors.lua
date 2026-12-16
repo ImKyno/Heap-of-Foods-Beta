@@ -103,7 +103,7 @@ local contributors =
 			{
 				"emote_yawn",
 				"emote_sleepy",
-				"emoteXL_loop_dance7",
+				{ "emoteXL_loop_dance7", pre = "emoteXL_pre_dance7" },
 			},
 
 			portrait = "playerportrait_bg_researchlab3crystal",
@@ -113,27 +113,125 @@ local contributors =
 		name = "CookieV",
 		icon = "contributor_cookiev.tex",
 		badges = { "contentcreator" },
+		favoritefoods = { "coffee", "rainparfait", "gorge_mushroomburger", "gorge_candy", "gorge_breaded_cutlet" },
+		puppet = 
+		{
+			prefab = "wolfgang",
+			base_skin = "wolfgang_victorian",
+
+			skinmode =
+			{
+				type = "mighty_skin",
+				play_emotes = true,
+			},
+
+			clothing =
+			{
+				body = "body_wolfgang_nature",
+				hand = nil,
+				legs = nil,
+				feet = "feet_willow_spring",
+			},
+
+			emotes = 
+			{
+				"emote_flex",
+				"emote_swoon",
+				"emoteXL_bonesaw",
+			},
+
+			portrait = "playerportrait_bg_beeboxcrystal",
+		},
 	},
 	{
 		name = "DemonRebuilt",
 		icon = "contributor_demon_rebuilt.tex",
 		badges = { "contentcreator" },
+		favoritefoods = { "gorge_shooter_sandwich", "gorge_shooter_sandwich", "gorge_shooter_sandwich", "gorge_shooter_sandwich", "gorge_shooter_sandwich"  },
+		puppet = 
+		{
+			prefab = "wx78",
+			base_skin = "wx78_victorian",
+
+			clothing =
+			{
+				body = "body_wx78_victorian",
+				hand = "hand_wx78_victorian",
+				legs = "legs_wx78_victorian",
+				feet = nil,
+			},
+
+			emotes = 
+			{
+				{ "emote_loop_carol",    pre = "emote_pre_carol"    },
+				{ "emoteXL_loop_dance6", pre = "emoteXL_pre_dance6" },
+				{ "emoteXL_loop_dance8", pre = "emoteXL_pre_dance8" },
+			},
+
+			portrait = "playerportrait_bg_lightningrodnautical",
+		},
 	},
 	{
 		name = "Dmitry Grach",
 		icon = "contributor_dmitry.tex",
 		badges = { "guidecreator" },
 		specialbadges = { "supporter", "secret" },
+		favoritefoods = { "completebreakfast", "spooky_burgerzilla", "bowlofgears", "longpigmeal", "teagreen" },
+		puppet = 
+		{
+			prefab = "webber",
+			base_skin = "webber_boy",
+
+			clothing =
+			{
+				body = "body_warly_chef",
+				hand = "hand_winona_victorian",
+				legs = "legs_oni",
+				feet = nil,
+			},
+
+			emotes = 
+			{
+				"research",
+				"emoteXL_bonesaw",
+				"emoteXL_waving2",
+			},
+
+			portrait = "playerportrait_bg_camp",
+		},
 	},
 	{
 		name = "Dr_Brzeszczot",
 		icon = "contributor_dr_brzeszczot.tex",
 		badges = { "loc_pl" },
+		favoritefoods = { "gorge_bacon_wrapped", "mandrakebaobuns", "bbqribs", "festive_panettone", "spooky_pumpkincream" },
+		puppet = 
+		{
+			prefab = "wilson",
+			base_skin = "wilson_barber",
+
+			clothing =
+			{
+				body = "body_wilson_barber",
+				hand = "hand_wilson_masquerade",
+				legs = "legs_wilson_pirate",
+				feet = nil,
+			},
+
+			emotes = 
+			{
+				"emote_yawn",
+				"emoteXL_annoyed",
+				"emoteXL_waving2",
+			},
+
+			portrait = "playerportrait_bg_lanterncrystal",
+		},
 	},
 	{
 		name = "Eventide",
 		icon = "contributor_eventide.tex",
-		badges = { "donator", "betatester", "wikiwriter", "loc_pt" },
+		badges = { "donator", "betatester", "loc_pt" },
 		specialbadges = { "supporter", "secret" },
 		favoritefoods = { "jawsbreaker", "gorge_bacon_wrapped", "onigiris", "sugarbombs", "nukacola_quantum" },
 		puppet = 
@@ -174,16 +272,85 @@ local contributors =
 		name = "Glooms",
 		icon = "contributor_glooms.tex",
 		badges = { "donator", "artist", "betatester" },
+		favoritefoods = { "feijoada", "chickenwings", "mandrakepie", "frenchonionsoup", "lunarsoup" },
+		puppet = 
+		{
+			prefab = "waxwell",
+			base_skin = "waxwell_pirate",
+
+			clothing =
+			{
+				body = "body_wes_formal",
+				hand = "hand_willow_haunteddoll",
+				legs = "legs_wortox_rose",
+				feet = "feet_willow_haunteddoll",
+			},
+
+			emotes = 
+			{
+				"emote_hat_tip",
+				"emote_slowclap",
+				"emoteXL_annoyed",
+			},
+
+			portrait = "playerportrait_bg_panflutean",
+		},
 	},
 	{
 		name = "HEMOGRO",
 		icon = "contributor_hemogro.tex",
 		badges = { "loc_kr" },
+		favoritefoods = { "gorge_carrot_cake", "gorge_bread_pudding", "milkshake_prismatic", "spooky_popsicle", "beer" },
+		puppet = 
+		{
+			prefab = "walter",
+			base_skin = "walter_yule",
+
+			clothing =
+			{
+				body = "body_walter_pirate",
+				hand = "hand_walter_ancient",
+				legs = "legs_walter_rose",
+				feet = "feet_workboot_brown_chocolate",
+			},
+
+			emotes = 
+			{
+				"emote_flex",
+				{ "emoteXL_loop_dance0", pre = "emoteXL_pre_dance0" },
+				"emoteXL_waving1",
+			},
+
+			portrait = "playerportrait_bg_plates",
+		},
 	},
 	{
 		name = "Jazzy Games",
 		icon = "contributor_jazzy_games.tex",
 		badges = { "donator", "contentcreator" },
+		favoritefoods = { "nukacola_quantum", "gorge_pizza", "jellybean_super", "lotusbowl", "gorge_meatpie" },
+		puppet = 
+		{
+			prefab = "waxwell",
+			base_skin = "waxwell_gladiator",
+
+			clothing =
+			{
+				body = "body_waxwell_gladiator",
+				hand = "hand_waxwell_gladiator",
+				legs = "legs_waxwell_gladiator",
+				feet = "feet_waxwell_gladiator",
+			},
+
+			emotes = 
+			{
+				"emote_hat_tip",
+				"emote_impatient",
+				"emoteXL_angry",
+			},
+
+			portrait = "playerportrait_bg_pottedfernrose",
+		},
 	},
 	{
 		name = "Jelly Sapinho",
@@ -205,7 +372,7 @@ local contributors =
 
 			emotes = 
 			{
-				"emote_loop_carol",
+				{ "emote_loop_carol", pre = "emote_pre_carol" },
 				"emoteXL_waving2",
 				"emoteXL_waving3",
 			},
@@ -274,6 +441,35 @@ local contributors =
 		name = "LunarShadow",
 		icon = "contributor_lunarshadow.tex",
 		badges = { "donator" },
+		favoritefoods = { "icedtea", "kyno_syrup", "nachos", "jelly_pineapple", "jelly_banana" },
+		puppet =
+		{
+			prefab = "wormwood",
+			base_skin = "wormwood_rose",
+
+			skinmode =
+			{
+				type = "stage_4",
+				play_emotes = true,
+			},
+
+			clothing =
+			{
+				body = "body_walter_nature",
+				hand = nil,
+				legs = "legs_wortox_nature",
+				feet = "feet_warly_nature",
+			},
+
+			emotes =
+			{
+				"emote_slowclap",
+				{ "emote_loop_carol",    pre = "emote_pre_carol"     },
+				{ "emoteXL_loop_dance8", pre = "emoteXL_pre_dance8"  },
+			},
+
+			portrait = "playerportrait_bg_dragonflyfurnacecrystal",
+		},
 	},
 	{
 		name = "Malthy",
@@ -295,6 +491,7 @@ local contributors =
 
 			emotes =
 			{
+				"emote_slowclap",
 				"emoteXL_sad",
 				"emoteXL_annoyed",
 			},
@@ -323,8 +520,8 @@ local contributors =
 			emotes =
 			{
 				"emote_hat_tip",
-				"emote_loop_toast",
-				"emoteXL_loop_dance6",
+				{ "emote_loop_toast",    pre = "emote_pre_toast"    },
+				{ "emoteXL_loop_dance6", pre = "emoteXL_pre_dance6" },
 			},
 
 			portrait = "playerportrait_bg_iceboxcrystal",
@@ -334,6 +531,29 @@ local contributors =
 		name = "Milanjorim7",
 		icon = "contributor_milanjorim7.tex",
 		badges = { "artist" },
+		favoritefoods = { "souljuice", "brigadeiro", "snakebonesoup", "smores", "hothound" },
+		puppet = 
+		{
+			prefab = "wortox",
+			base_skin = "wortox_noeyeddeer_d",
+
+			clothing =
+			{
+				body = "body_wortox_noeyeddeer",
+				hand = nil,
+				legs = nil,
+				feet = nil,
+			},
+
+			emotes = 
+			{
+				"emote_impatient",
+				"emote_fistshake",
+				{ "emoteXL_loop_dance7", pre = "emoteXL_pre_dance7" },
+			},
+
+			portrait = "playerportrait_bg_fancyarch",
+		},
 	},
 	{
 		name = "Mina",
@@ -369,6 +589,29 @@ local contributors =
 		name = "NanaHugs",
 		icon = "contributor_nanahugs.tex",
 		badges = { "donator", "contentcreator" },
+		favoritefoods = { "trufflesgrinder", "fltsandwich", "chickenrotisserie", "midnightfeast", "gorge_fishburger" },
+		puppet = 
+		{
+			prefab = "wathgrithr",
+			base_skin = "wathgrithr_ice",
+
+			clothing =
+			{
+				body = "body_wathgrithr_ice",
+				hand = "hand_wathgrithr_ice",
+				legs = nil,
+				feet = "feet_wathgrithr_ice",
+			},
+
+			emotes = 
+			{
+				"emote_swoon",
+				"emoteXL_kiss",
+				"emoteXL_waving3",
+			},
+
+			portrait = "playerportrait_bg_wardrobecrystal",
+		},
 	},
 	{
 		name = "Nuka-Cherry",
@@ -392,6 +635,7 @@ local contributors =
 			emotes = 
 			{
 				"research",
+				"emote_hat_tip",
 				"emoteXL_waving3",
 			},
 
@@ -402,6 +646,29 @@ local contributors =
 		name = "Pasta Prophet",
 		icon = "contributor_pasta_prophet.tex",
 		badges = { "contentcreator" },
+		favoritefoods = { "wine_cave_banana", "wine_pineapple", "coffee", "festive_pumpkinpie", "gorge_onion_soup" },
+		puppet = 
+		{
+			prefab = "warly",
+			base_skin = "warly_survivor",
+
+			clothing =
+			{
+				body = "body_warly_nature",
+				hand = nil,
+				legs = nil,
+				feet = "feet_warly_lunar",
+			},
+
+			emotes = 
+			{
+				"research",
+				"emoteXL_waving3",
+				"emoteXL_happycheer",
+			},
+
+			portrait = "playerportrait_bg_foods",
+		},
 	},
 	{
 		name = "Pep",
@@ -425,8 +692,8 @@ local contributors =
 			emotes =
 			{	
 				"emote_hat_tip",
-				"emoteXL_loop_dance6",
-				"emote_loop_carol",
+				{ "emoteXL_loop_dance6", pre = "emoteXL_pre_dance6" },
+				{ "emote_loop_carol",    pre = "emote_pre_carol"    },
 			},
 
 			portrait = "playerportrait_bg_telebasecrystal",
@@ -493,6 +760,29 @@ local contributors =
 		name = "Saikuno",
 		icon = "contributor_saikuno.tex",
 		badges = { "loc_vi" },
+		favoritefoods = { "roastedhazelnuts", "pinkcake", "cottoncandy", "toadstoolcola", "coffee_mocha" },
+		puppet = 
+		{
+			prefab = "wendy",
+			base_skin = "wendy_nature",
+
+			clothing =
+			{
+				body = "body_wanda_rose",
+				hand = "hand_winona_20s",
+				legs = nil,
+				feet = "feet_walter_pirate",
+			},
+
+			emotes = 
+			{
+				"emote_swoon",
+				"emoteXL_waving3",
+				"emoteXL_happycheer",
+			},
+
+			portrait = "playerportrait_bg_pottedferncotl",
+		},
 	},
 	{
 		name = "Silver the Absol",
@@ -610,6 +900,29 @@ local contributors =
 		name = "糖豆罐里好多颜色",
 		icon = "contributor_tangdouguanli.tex",
 		badges = { "loc_zh" },
+		favoritefoods = { "avocadotoast", "durianmeated", "lotusbowl", "gummybeargers", "nukacola" },
+		puppet = 
+		{
+			prefab = "winona",
+			base_skin = "winona_pirate",
+
+			clothing =
+			{
+				body = "body_winona_pirate",
+				hand = "hand_winona_pirate",
+				legs = "legs_winona_pirate",
+				feet = "feet_winona_factory",
+			},
+
+			emotes = 
+			{
+				"emote_shrug",
+				"emoteXL_waving3",
+				"emoteXL_kiss",
+			},
+
+			portrait = "playerportrait_bg_beeboxinsect",
+		},
 	},
 }
 
