@@ -205,6 +205,8 @@ STRINGS.SCRAPBOOK.SPECIALINFO.WX78MODULE_GOURMAND = "安装于 WX-78 的 Beta �
 STRINGS.SCRAPBOOK.SPECIALINFO.WX78MODULE_COOKER = "安装于 WX-78 的 Beta 电路板。可从熔岩幼虫或超可爱熔岩幼虫身上扫描获得制作配方。\n\n需要 1 个插槽。会在 WX-78 背包最右侧的栏位安装一个烹饪容器，每 5 秒自动烹饪第一个栏位中的食物。\n\nBeta 电路调校 II 可强化该电路，使其能够放入任何可燃物品。木制相关物品会变成木炭，其他物品则会变成灰烬。"
 STRINGS.SCRAPBOOK.SPECIALINFO.WX78MODULE_DRYER = "安装于 WX-78 的 Beta 电路板。可从饼干切割者身上扫描获得制作配方。\n\n需要 2 个插槽。会在 WX-78 背包最右侧的栏位安装一个拥有 1 个栏位的干燥容器。\n\nBeta 电路调校 II 可强化该电路，为 WX-78 提供 50% 防水能力，并允许生产盐晶。"
 STRINGS.SCRAPBOOK.SPECIALINFO.WX78MODULE_BREWER = "安装于 WX-78 的 Gamma 电路板。可从异食松鼠或橙色异食松鼠身上扫描获得制作配方。\n\n需要 4 个插槽。允许 WX-78 使用安装在体内的木制酒桶和蜜饯罐酿造手工制品。每次酿造会消耗相当于成品饥饿值 50% 的饥饿值。\n\nGamma 电路调校 II 可强化该电路，使酿造时间和酿造过程中消耗的饥饿值减少 25%。"
+STRINGS.SCRAPBOOK.SPECIALINFO.SPATULA = "烹饪与酿造时间缩短 50%。"
+STRINGS.SCRAPBOOK.SPECIALINFO.SPATULA_GOLD = "烹饪与酿造时间缩短 75%。\n\n手持时移动速度提升 30%。"
 
 -- Creatures.
 STRINGS.SCRAPBOOK.SPECIALINFO.CHICKEN = "它们的饮食以种子、小麦或斑点小枝为基础。\n\n在野外发现的鸡在进食后有40%的几率产下鸡蛋。它们产下更大的蛋的几率非常低。\n\n鸡舍里的鸡吃完食后每天都能下蛋，且产出更大的蛋的概率更高。"
@@ -263,3 +265,4 @@ STRINGS.SCRAPBOOK.SPECIALINFO.ANIMALFEEDER = "有些动物会吃掉放在这个�
 STRINGS.SCRAPBOOK.SPECIALINFO.CHICKENHOUSE = "一个能生产禽类产品的鸡舍。"
 STRINGS.SCRAPBOOK.SPECIALINFO.DAILYRECIPE_SIGN = "用于记录每日食谱，并允许快速查看。\n\n可使用羽毛笔将其转换为食谱板。\n\n食谱板是装饰性版本，允许幸存者绘制任意已制作的料理，不会影响每日食谱。"
 STRINGS.SCRAPBOOK.SPECIALINFO.CAVETUBERTREE = "需要一把结实的斧头才能砍倒。如果树桩被保留下来，几天后它会重新长出来，并产出更多块茎。\n\n在春季期间，它会开始开花并成熟。"
+STRINGS.SCRAPBOOK.SPECIALINFO.CONTRIBUTORS = "一座旨在纪念所有为更多料理模组做出过卓越贡献的人们的纪念碑。"

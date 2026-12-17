@@ -141,7 +141,9 @@ local LOADINGTIPS   =
 	CRITDAMAGE      = "The Shimmer Whipped Cream allows your attacks to critical strike for a whopping total of 150% bonus damage!",
 	RANDOMBUFF      = "The Shimmer Lollipop grants a random Side Effect when eaten. Are you feeling lucky today?",
 	OPALAPPLE       = "Enchanted Shimmer Apples are rare items that can be obtained by defeating powerful bosses. They grant invincibility for a limited duration.",
-	WOODCUTTER      = "The Living Sandwich increases the chopping efficiency, making trees drop more logs when chopped down. Woodie gets to enjoy this for even longer than other survivors."
+	WOODCUTTER      = "The Living Sandwich increases the chopping efficiency, making trees drop more logs when chopped down. Woodie gets to enjoy this for even longer than other survivors.",
+	SPATULA1        = "Spatulas can only be unlocked by filling the Cookbook and Brewbook.",
+	SPATULA2        = "Spatulas decreases the cooking and brewing time of recipes by simply holding them when the proccess starts.",
 }
 
 for k, v in pairs(LOADINGTIPS) do

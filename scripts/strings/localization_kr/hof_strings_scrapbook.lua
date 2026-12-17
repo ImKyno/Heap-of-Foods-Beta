@@ -205,6 +205,8 @@ STRINGS.SCRAPBOOK.SPECIALINFO.WX78MODULE_GOURMAND = "WX-78의 베타 회로 기�
 STRINGS.SCRAPBOOK.SPECIALINFO.WX78MODULE_COOKER = "WX-78의 베타 회로 기판에 장착됩니다. 제작법은 용암 유충 또는 아주 귀여운 용암 유충을 스캔하여 습득할 수 있습니다.\n\n소켓 1개가 필요합니다. WX-78의 가장 오른쪽 인벤토리 슬롯에 조리 용기를 장착하며, 첫 번째 슬롯의 음식을 5초마다 자동으로 조리합니다.\n\n베타 회로 정비 II로 강화하면 모든 가연성 아이템을 넣을 수 있게 됩니다. 나무와 관련된 아이템은 숯으로 변하고, 다른 아이템은 재로 변합니다."
 STRINGS.SCRAPBOOK.SPECIALINFO.WX78MODULE_DRYER = "WX-78의 베타 회로 기판에 장착합니다. 제작법은 쿠키 커터 또는 짠맛의 개를 통해 스캔됩니다.\n\n2개의 소켓이 필요하며 WX-78의 가장 오른쪽 인벤토리 칸에 건조 용기를 배치합니다.\n\n베타 회로 조정 II를 활성화하면 이 회로가 강화되어 WX-78에게 50%의 방수 효과를 제공하고 소금 결정체를 생산할 수 있게 합니다."
 STRINGS.SCRAPBOOK.SPECIALINFO.WX78MODULE_BREWER = "WX-78의 감마 회로 기판에 장착됩니다. 제작법은 피코 또는 주황 피코를 스캔하여 습득할 수 있습니다.\n\n소켓 4개가 필요합니다. WX-78의 몸속에 있는 나무 술통과 보존병을 사용해 수제 식품을 양조할 수 있습니다. 양조 시 완성된 음료의 허기 수치에 해당하는 양의 50%만큼 허기를 소모합니다.\n\n감마 회로 정비 II로 강화하면 양조 시간과 양조에 필요한 허기 소모량이 25% 감소합니다."
+STRINGS.SCRAPBOOK.SPECIALINFO.SPATULA = "요리 및 양조 시간을 50% 단축합니다."
+STRINGS.SCRAPBOOK.SPECIALINFO.SPATULA_GOLD = "요리 및 양조 시간을 75% 단축합니다.\n\n들고 있을 때 이동 속도가 30% 증가합니다."
 
 -- Creatures.
 STRINGS.SCRAPBOOK.SPECIALINFO.CHICKEN = "기본적으로 씨앗, 밀 또는 향신료 가지를 먹고 삽니다.\n\n야생에서 발견된 닭은 먹이를 먹은 후 40%의 확률로 달걀을 낳습니다. 낮은 확률로 거대한 알을 낳기도 합니다.\n\n닭장 안에서 사는 닭은 먹이를 먹은 후 매일 달걀을 낳을 수 있습니다. 또한 거대한 알을 낳을 확률이 더 높습니다."
@@ -263,3 +265,4 @@ STRINGS.SCRAPBOOK.SPECIALINFO.ANIMALFEEDER = "일부 동물들이 이 구유에 
 STRINGS.SCRAPBOOK.SPECIALINFO.CHICKENHOUSE = "가금류 제품을 생산할 수 있는 닭들의 피난처입니다."
 STRINGS.SCRAPBOOK.SPECIALINFO.DAILYRECIPE_SIGN = "일일 레시피를 기록하고 간략하게 검토할 수 있게 해줍니다.\n\n깃털 펜을 사용해 레시피 게시판으로 전환할 수 있습니다.\n\n레시피 게시판은 생존자가 준비된 요리를 자유롭게 그릴 수 있는 장식용 파생형입니다. 일일 레시피에는 영향을 주지 않습니다."
 STRINGS.SCRAPBOOK.SPECIALINFO.CAVETUBERTREE = "베어내려면 튼튼한 도끼가 필요합니다. 그루터기를 남겨두면 며칠 후에 다시 자라나 더 많은 덩이줄기를 생산합니다.\n\n봄 동안에는 꽃을 피우며 수확하기 좋게 익어갑니다."
+STRINGS.SCRAPBOOK.SPECIALINFO.CONTRIBUTORS = "풍족한 요리 모드에 기여한 모든 특별한 사람들을 기리는 기념비."

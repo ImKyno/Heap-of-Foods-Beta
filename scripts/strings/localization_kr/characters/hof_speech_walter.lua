@@ -1407,3 +1407,8 @@ WALTER.DESCRIBE.CATFISHSTICK = "A fish on a stick! Classic camp food."
 WALTER.DESCRIBE.OPALPRECIOUSLOLLIPOP = "It's like a surprise adventure, but edible!"
 
 WALTER.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "Whoa! Does this make me invincible?"
+
+WALTER.DESCRIBE.KYNO_CONTRIBUTORSSTATUE = "A great adventure is never the work of just one person!"
+
+WALTER.DESCRIBE.KYNO_SPATULA = "A good scout knows his way around a campfire kitchen!"
+WALTER.DESCRIBE.KYNO_SPATULA_GOLD = "First-class piece of camping equipment!"

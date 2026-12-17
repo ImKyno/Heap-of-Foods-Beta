@@ -182,7 +182,7 @@ STRINGS.SCRAPBOOK.SPECIALINFO.OCEANTRAP = "Uma vez colocado no oceano, será ati
 STRINGS.SCRAPBOOK.SPECIALINFO.DRYAGAIN = "Deixar secar por períodos mais longos melhorará ainda mais a sua qualidade."
 STRINGS.SCRAPBOOK.SPECIALINFO.HOFBIRTHDAY_CANDLE = "Use para acender o Bolo de Aniversário e começar a festa!"
 STRINGS.SCRAPBOOK.SPECIALINFO.HOFBIRTHDAY_HAT5 = "Permite conseguir Espirito de Aniversário.\n\nComemorando o 5º Aniversário do Amontoado de Comidas!"
-    STRINGS.SCRAPBOOK.SPECIALINFO.HOFBIRTHDAY_HAT6 = "Permite conseguir Espirito de Aniversário.\n\nComemorando o 6º Aniversário do Amontoado de Comidas!"
+STRINGS.SCRAPBOOK.SPECIALINFO.HOFBIRTHDAY_HAT6 = "Permite conseguir Espirito de Aniversário.\n\nComemorando o 6º Aniversário do Amontoado de Comidas!"
 STRINGS.SCRAPBOOK.SPECIALINFO.HOFBIRTHDAY_SAMMYHAT = "Chapéu de aniversário especial do Sammy.\nPermite conseguir Espirito de Aniversário.\n\nComemorando o 5º Aniversário do Amontoado de Comidas!"
 STRINGS.SCRAPBOOK.SPECIALINFO.HOFBIRTHDAY_PARTITIOHAT = "Chapéu de aniversário especial do Partitio.\nPermite conseguir Espirito de Aniversário.\n\nComemorando o 5º Aniversário do Amontoado de Comidas!"
 STRINGS.SCRAPBOOK.SPECIALINFO.FISHREGISTRYHAT = "Pesquisar peixes e ovas os adiciona ao Registro de Peixes."
@@ -205,6 +205,8 @@ STRINGS.SCRAPBOOK.SPECIALINFO.WX78MODULE_GOURMAND = "Conecta-se à placa de circ
 STRINGS.SCRAPBOOK.SPECIALINFO.WX78MODULE_COOKER = "Conecta-se à placa de circuito Beta do WX-78. A receita de criação é escaneada de uma Larva ou Larva Extrafofa.\n\nRequer 1 soquete e coloca um recipiente de cozimento no último slot à direita do inventário de WX-78, que cozinha automaticamente o alimento no primeiro slot a cada 5 segundos.\n\nExperimentação com Circuitos Beta II aprimora este circuito, permitindo colocar qualquer item inflamável dentro dele. Itens relacionados à madeira se transformarão em Carvão, enquanto os outros itens se transformarão em Cinzas."
 STRINGS.SCRAPBOOK.SPECIALINFO.WX78MODULE_DRYER = "Conecta-se à placa de circuito Beta do WX-78. A receita de criação é escaneada de um Cortador de Biscoitos ou Cachorro Salgado.\n\nRequer 2 soquetes e coloca um recipiente de secagem no último slot à direita do inventário de WX-78.\n\nExperimentação com Circuitos Beta II aprimora este circuito, concedendo 50% de resistência à água ao WX-78 e permitindo a produção de Cristais de Sal."
 STRINGS.SCRAPBOOK.SPECIALINFO.WX78MODULE_BREWER = "Conecta-se à placa de circuito Gamma do WX-78. A receita de criação é escaneada de um Esquilo ou Esquilo Laranja.\n\nRequer 4 soquetes e permite que WX-78 prepare Artisan Goods usando o Wooden Keg e o Preserves Jar dentro de seu corpo, ao custo de 50% da fome equivalente ao valor de fome do produto produzido.\n\nExperimentação com Circuitos Gamma II aprimora este circuito, reduzindo o tempo de preparo e o consumo de fome do preparo em 25%."
+STRINGS.SCRAPBOOK.SPECIALINFO.SPATULA = "Reduz o tempo de preparo de alimentos e bebidas em 50%."
+STRINGS.SCRAPBOOK.SPECIALINFO.SPATULA_GOLD = "Reduz o tempo de preparo de alimentos e bebidas em 75%.\n\nAumenta a velocidade de movimento em 30% quando segurada."
 
 -- Creatures.
 STRINGS.SCRAPBOOK.SPECIALINFO.CHICKEN = "A dieta delas consiste basicamente em Sementes, Trigo ou Rebento Folhoso.\n\nGalinhas Selvagens têm 40% de chance de botar ovos após se alimentarem. Elas têm uma pequena chance de botar um Ovo Grande.\n\nGalinhas criadas no Galinheiro podem botar ovos todos os dias após se alimentarem. Elas têm uma chance maior de colocar um Ovo Grande."
@@ -263,3 +265,4 @@ STRINGS.SCRAPBOOK.SPECIALINFO.ANIMALFEEDER = "Alguns animais se alimentarão da 
 STRINGS.SCRAPBOOK.SPECIALINFO.CHICKENHOUSE = "Um abrigo para Galinhas produzirem seus produtos."
 STRINGS.SCRAPBOOK.SPECIALINFO.DAILYRECIPE_SIGN = "Registra Receitas Diárias e permite uma breve visualização das mesmas.\n\nPode ser convertido em Quadro de Receitas usando uma Feather Pencil.\n\nO Quadro de Receitas é uma variante decorativa que permite ao sobrevivente desenhar qualquer prato preparado. Não afeta as Receitas Diárias."
 STRINGS.SCRAPBOOK.SPECIALINFO.CAVETUBERTREE = "Requer um machado resistente para ser derrubada. Se o toco for deixado para trás, ela crescerá novamente após alguns dias, produzindo mais Tubérculos.\n\nDurante a Primavera ela começa a florescer e amadurece."
+STRINGS.SCRAPBOOK.SPECIALINFO.CONTRIBUTORS = "Um monumento que celebra todas as pessoas extraordinárias que contribuíram para o Mod Amontoado de Comidas."

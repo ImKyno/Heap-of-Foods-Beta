@@ -1406,3 +1406,8 @@ WAXWELL.DESCRIBE.CATFISHSTICK = "Uma maneira bem rústica de preparar um bagre."
 WAXWELL.DESCRIBE.OPALPRECIOUSLOLLIPOP = "Um doce com propriedades mágicas questionáveis."
 
 WAXWELL.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "Um poder como este sempre cobra um preço."
+
+WAXWELL.DESCRIBE.KYNO_CONTRIBUTORSSTATUE = "O reconhecimento é um privilégio que poucos realmente merecem."
+
+WAXWELL.DESCRIBE.KYNO_SPATULA = "Um utensílio de cozinha bastante banal."
+WAXWELL.DESCRIBE.KYNO_SPATULA_GOLD = "Finalmente, um utensílio de cozinha com alguma classe."

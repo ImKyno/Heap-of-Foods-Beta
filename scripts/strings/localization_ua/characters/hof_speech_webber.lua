@@ -1406,3 +1406,8 @@ WEBBER.DESCRIBE.CATFISHSTICK = "It's a whole fish on a stick!"
 WEBBER.DESCRIBE.OPALPRECIOUSLOLLIPOP = "Ooh! It's so pretty! Hope we get something good!"
 
 WEBBER.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "It's so sparkly and bright!"
+
+WEBBER.DESCRIBE.KYNO_CONTRIBUTORSSTATUE = "It's nice to see people being appreciated!"
+
+WEBBER.DESCRIBE.KYNO_SPATULA = "We can both help flip the pancakes!"
+WEBBER.DESCRIBE.KYNO_SPATULA_GOLD = "Wow! It's almost too pretty to cook with!"

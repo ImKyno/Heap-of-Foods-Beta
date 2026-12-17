@@ -107,6 +107,21 @@ function Brewer:GetRecipeForProduct()
 	return self.product ~= nil and brewing.GetBrewing(self.inst.prefab, self.product) or nil
 end
 
+local function GetToolCookTimeMult(doer)
+	local inventory = doer ~= nil and doer.components.inventory or nil
+	local item = inventory ~= nil and inventory:GetEquippedItem(_G.EQUIPSLOTS.HANDS) or nil
+
+	if item ~= nil and item:HasTag("spatula") then
+		if item.components.finiteuses ~= nil then
+			item.components.finiteuses:Use(5)
+		end
+
+		return item.spatula_cooktime_mult or 1
+	end
+
+	return 1
+end
+
 function Brewer:StartCooking(doer)
 	if self.targettime == nil and self.inst.components.container ~= nil then
 		self.chef_id = (doer ~= nil and doer.player_classified ~= nil) and doer.userid
@@ -125,7 +140,7 @@ function Brewer:StartCooking(doer)
 		local cooktime = 1
 		self.product, cooktime = brewing.CalculateBrewing(self.inst.prefab, self.ingredient_prefabs)
 
-		cooktime = TUNING.BASE_COOK_TIME * cooktime * self.brewtimemult
+		cooktime = TUNING.BASE_COOK_TIME * cooktime * self.brewtimemult * GetToolCookTimeMult(doer)
 
 		self.targettime = GetTime() + cooktime
 		if self.task ~= nil then

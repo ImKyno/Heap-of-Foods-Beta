@@ -184,6 +184,7 @@ local INIT_POSTINIT_PREFABS =
 	"weeds",
 	"wobster",
 	"woby_rack_swap_fx",
+	"world",
 	"worm",
 	"worm_boss_segment",
 	"wortox_soul_common",
@@ -207,6 +208,7 @@ local INIT_POSTINIT_STATEGRAPHS =
 local INIT_POSTINIT_WIDGETS =
 {
 	"brewbookpage",
+	"controls",
 	"cookbookpage_crockpot",
 	"craftingmenu_ingredients",
 	"invslot",

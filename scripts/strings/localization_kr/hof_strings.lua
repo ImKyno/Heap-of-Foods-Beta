@@ -34,6 +34,13 @@ STRINGS.UI.CRAFTING.NEEDSDECIDUOUSSHOP_TWO = "이것을 거래해줄 괴짜 상�
 
 STRINGS.UI.CRAFTING.NEEDSHOFBIRTHDAY = "풍요로운 음식(HOF) 기념일 동안에만 이용할 수 있습니다!"
 
+STRINGS.UI.CRAFTING.NEEDSSHARKBOI = "Find a sea creature friendly enough to make this trade!"
+STRINGS.UI.CRAFTING.NEEDSFISHINGPOND = "Fish enough times to discover more about this!"
+
+STRINGS.UI.CRAFTING.NEEDSCOOKINGRECIPE = "Master the art of cooking to unlock this recipe!"
+STRINGS.UI.CRAFTING.NEEDSCOOKINGRECIPE_ONE = "Master the art of cooking to unlock this recipe!"
+STRINGS.UI.CRAFTING.NEEDSCOOKINGRECIPE_TWO = "Become the ultimate Sous-Chef to unlock this recipe!"
+
 STRINGS.UI.CRAFTING.RECIPEACTION.MEALGRINDER = "갈기"
 STRINGS.UI.CRAFTING.RECIPEACTION.SERENITYSHOP = "거래하기"
 STRINGS.UI.CRAFTING.RECIPEACTION.MEADOWSHOP = "물물교환"
@@ -2556,3 +2563,12 @@ STRINGS.NAMES.KYNO_OPALPRECIOUSAPPLE = "Enchanted Shimmer Apple"
 STRINGS.RECIPE_DESC.KYNO_OPALPRECIOUSAPPLE_M = "It overflows with a mystic and unparalleled power."
 
 STRINGS.NAMES.NUKACOLA_BRAMBLE = "Nuka-Cola Bramble"
+
+STRINGS.NAMES.KYNO_CONTRIBUTORSSTATUE = "Contributors Monument"
+STRINGS.RECIPE_DESC.KYNO_CONTRIBUTORSSTATUE = "A lasting tribute to those who made a difference."
+
+STRINGS.NAMES.KYNO_SPATULA = "Spatula"
+STRINGS.RECIPE_DESC.KYNO_SPATULA = "Cook faster and with efficiency."
+
+STRINGS.NAMES.KYNO_SPATULA_GOLD = "Gilded Spatula"
+STRINGS.RECIPE_DESC.KYNO_SPATULA_GOLD = "A chef needs to be always on the run."

@@ -1406,3 +1406,8 @@ WANDA.DESCRIBE.CATFISHSTICK = "Recém-pescado, recém-grelhado. Uma vida tão cu
 WANDA.DESCRIBE.OPALPRECIOUSLOLLIPOP = "Espero que essa pequena aposta dê certo."
 
 WANDA.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "Alguns segundos de liberdade da realidade... Eu aceito."
+
+WANDA.DESCRIBE.KYNO_CONTRIBUTORSSTATUE = "O tempo pode passar, mas um legado significativo permanece."
+
+WANDA.DESCRIBE.KYNO_SPATULA = "Uma ferramenta útil. Nada de perder tempo virando coisas com as mãos."
+WANDA.DESCRIBE.KYNO_SPATULA_GOLD = "Um pouco de extravagância nunca fez mal a ninguém."

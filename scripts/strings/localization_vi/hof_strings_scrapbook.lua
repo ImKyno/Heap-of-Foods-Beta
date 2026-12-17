@@ -205,6 +205,8 @@ STRINGS.SCRAPBOOK.SPECIALINFO.WX78MODULE_GOURMAND = "Cắm vào bo mạch Beta c
 STRINGS.SCRAPBOOK.SPECIALINFO.WX78MODULE_COOKER = "Cắm vào bo mạch Beta của WX-78. Công thức chế tạo được quét từ Ấu trùng hoặc Những ấu trùng siêu đáng yêu.\n\nYêu cầu 1 socket và đặt một hộp nấu ăn vào ô hành trang ngoài cùng bên phải của WX-78, tự động nấu thức ăn trong ô đầu tiên sau mỗi 5 giây.\n\nThử nghiệm Mạch điện II nâng cấp mạch này, cho phép đặt bất kỳ vật phẩm dễ cháy nào vào bên trong. Các vật phẩm liên quan đến gỗ sẽ biến thành Than, trong khi các vật phẩm khác sẽ biến thành Tro tàn."
 STRINGS.SCRAPBOOK.SPECIALINFO.WX78MODULE_DRYER = "Cắm vào bảng mạch beta của WX-78. Công thức chế tạo được quét từ Kẻ Cắt Bánh hoặc Chó Mặn.\n\nCần 2 ô cắm và đặt một vật chứa sấy khô vào ô hành trang ngoài cùng bên phải của WX-78.\n\nTinh Chỉnh Mạch Beta II cường hóa mạch này, cung cấp cho WX-78 50% khả năng chống nước và cho phép sản xuất Tinh Thể Muối."
 STRINGS.SCRAPBOOK.SPECIALINFO.WX78MODULE_BREWER = "Cắm vào bo mạch Gamma của WX-78. Công thức chế tạo được quét từ Sóc Piko hoặc Sóc Piko Cam.\n\nYêu cầu 4 socket và cho phép WX-78 ủ Artisan Goods từ Wooden Keg và Preserves Jar bên trong cơ thể, với chi phí bằng 50% giá trị sự đói của thức uống được tạo ra.\n\nThử nghiệm Mạch Gamma II nâng cấp mạch này, giảm 25% thời gian ủ và lượng sự đói tiêu hao khi ủ."
+STRINGS.SCRAPBOOK.SPECIALINFO.SPATULA = "Giảm 50% thời gian nấu nướng và pha chế."
+STRINGS.SCRAPBOOK.SPECIALINFO.SPATULA_GOLD = "Giảm 75% thời gian nấu nướng và pha chế.\n\nTăng 30% tốc độ di chuyển khi cầm trên tay."
 
 -- Creatures.
 STRINGS.SCRAPBOOK.SPECIALINFO.CHICKEN = "Khẩu phần của chúng chủ yếu gồm Hạt Giống, Lúa Mì hoặc Nhánh Đốm.\n\nGà tìm thấy ngoài hoang dã có 40% cơ hội đẻ Trứng sau khi ăn. Chúng có một cơ hội nhỏ đẻ Trứng Lớn.\n\nGà sống trong Chuồng có thể đẻ Trứng mỗi ngày sau khi ăn. Chúng có cơ hội đẻ Trứng Lớn cao hơn."
@@ -263,3 +265,4 @@ STRINGS.SCRAPBOOK.SPECIALINFO.ANIMALFEEDER = "Một số động vật sẽ ăn 
 STRINGS.SCRAPBOOK.SPECIALINFO.CHICKENHOUSE = "Một nơi trú ẩn cho Gà, có thể tạo ra các sản phẩm gia cầm."
 STRINGS.SCRAPBOOK.SPECIALINFO.DAILYRECIPE_SIGN = "Theo dõi các Công Thức Hằng Ngày và cho phép xem nhanh chúng.\n\nCó thể chuyển đổi thành Bảng Công Thức bằng Bút Lông.\n\nBảng Công Thức là phiên bản trang trí cho phép người sống sót vẽ bất kỳ món ăn đã chế biến nào. Không ảnh hưởng đến Công Thức Hằng Ngày."
 STRINGS.SCRAPBOOK.SPECIALINFO.CAVETUBERTREE = "Cần một chiếc rìu chắc chắn để chặt hạ. Nếu gốc cây được giữ lại, nó sẽ mọc lại sau vài ngày và tạo ra thêm nhiều củ.\n\nTrong mùa Xuân, nó sẽ bắt đầu nở hoa và chín."
+STRINGS.SCRAPBOOK.SPECIALINFO.CONTRIBUTORS = "Một công trình tưởng niệm nhằm tôn vinh tất cả những cá nhân xuất sắc đã đóng góp cho bản mod Vua Đầu Bếp."

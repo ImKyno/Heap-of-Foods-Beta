@@ -1406,3 +1406,8 @@ WATHGRITHR.DESCRIBE.CATFISHSTICK = "Uma bela pescaria, assada sobre as chamas!"
 WATHGRITHR.DESCRIBE.OPALPRECIOUSLOLLIPOP = "Um doce misterioso! Que dádiva os deuses me concederão?"
 
 WATHGRITHR.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "Uma fruta abençoada pelos deuses!"
+
+WATHGRITHR.DESCRIBE.KYNO_CONTRIBUTORSSTATUE = "Seus feitos ecoarão através dos tempos!"
+
+WATHGRITHR.DESCRIBE.KYNO_SPATULA = "Uma arma estranha para combater o café da manhã!"
+WATHGRITHR.DESCRIBE.KYNO_SPATULA_GOLD = "Uma arma dourada para os mais grandiosos banquetes!"

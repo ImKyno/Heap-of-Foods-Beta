@@ -1406,3 +1406,8 @@ WILSON.DESCRIBE.CATFISHSTICK = "Um bagre negro grelhado no espeto."
 WILSON.DESCRIBE.OPALPRECIOUSLOLLIPOP = "Um doce com consequências imprevisíveis."
 
 WILSON.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "A ciência ainda não explicou esse brilho cintilante."
+
+WILSON.DESCRIBE.KYNO_CONTRIBUTORSSTATUE = "Um monumento àqueles cujas contribuições fizeram a diferença."
+
+WILSON.DESCRIBE.KYNO_SPATULA = "Um ótimo instrumento para experimentos culinários."
+WILSON.DESCRIBE.KYNO_SPATULA_GOLD = "Uma peça verdadeiramente requintada de equipamento culinário!"

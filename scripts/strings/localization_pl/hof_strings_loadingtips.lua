@@ -143,6 +143,8 @@ local LOADINGTIPS   =
 	RANDOMBUFF      = "Lizak Shimmer Lollipop po zjedzeniu wywołuje losowy efekt uboczny. Czujesz się dziś szczęśliwy?",
 	OPALAPPLE       = "Zaczarowane Lśniące Jabłka to rzadkie przedmioty, które można zdobyć, pokonując potężnych bossów. Zapewniają nieśmiertelność na ograniczony czas.",
 	WOODCUTTER      = "Żywa Kanapka zwiększa wydajność ścinania, sprawiając, że z powalonych drzew wypada więcej kłód. Woodie może korzystać z tej zalety dłużej niż pozostali ocaleni.",
+	SPATULA1        = "Łopatki można odblokować tylko poprzez skompletowanie Księgi kucharskiej oraz Księgi eliksirów.",
+	SPATULA2        = "Łopatki skracają czas przygotowywania potraw i eliksirów – wystarczy trzymać je w dłoni w momencie rozpoczynania procesu.",
 }
 
 for k, v in pairs(LOADINGTIPS) do

@@ -37,6 +37,10 @@ STRINGS.UI.CRAFTING.NEEDSHOFBIRTHDAY = "更多料理周年庆期间限量供应�
 STRINGS.UI.CRAFTING.NEEDSSHARKBOI = "Find a sea creature friendly enough to make this trade!"
 STRINGS.UI.CRAFTING.NEEDSFISHINGPOND = "Fish enough times to discover more about this!"
 
+STRINGS.UI.CRAFTING.NEEDSCOOKINGRECIPE = "Master the art of cooking to unlock this recipe!"
+STRINGS.UI.CRAFTING.NEEDSCOOKINGRECIPE_ONE = "Master the art of cooking to unlock this recipe!"
+STRINGS.UI.CRAFTING.NEEDSCOOKINGRECIPE_TWO = "Become the ultimate Sous-Chef to unlock this recipe!"
+
 STRINGS.UI.CRAFTING.RECIPEACTION.MEALGRINDER = "研磨"
 STRINGS.UI.CRAFTING.RECIPEACTION.SERENITYSHOP = "交易"
 STRINGS.UI.CRAFTING.RECIPEACTION.MEADOWSHOP = "兑换"
@@ -2556,3 +2560,12 @@ STRINGS.NAMES.KYNO_OPALPRECIOUSAPPLE = "Enchanted Shimmer Apple"
 STRINGS.RECIPE_DESC.KYNO_OPALPRECIOUSAPPLE_M = "It overflows with a mystic and unparalleled power."
 
 STRINGS.NAMES.NUKACOLA_BRAMBLE = "Nuka-Cola Bramble"
+
+STRINGS.NAMES.KYNO_CONTRIBUTORSSTATUE = "Contributors Monument"
+STRINGS.RECIPE_DESC.KYNO_CONTRIBUTORSSTATUE = "A lasting tribute to those who made a difference."
+
+STRINGS.NAMES.KYNO_SPATULA = "Spatula"
+STRINGS.RECIPE_DESC.KYNO_SPATULA = "Cook faster and with efficiency."
+
+STRINGS.NAMES.KYNO_SPATULA_GOLD = "Gilded Spatula"
+STRINGS.RECIPE_DESC.KYNO_SPATULA_GOLD = "A chef needs to be always on the run."

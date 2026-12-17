@@ -226,6 +226,7 @@ PrefabFiles =
 	"k_sharkfin",
 	"k_skinprefabs",
 	"k_smokecloud",
+	"k_spatulas",
 	"k_spoiled_fish_large",
 	"k_sporecaps",
 	"k_spotbush",

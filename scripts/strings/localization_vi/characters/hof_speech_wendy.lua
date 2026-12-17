@@ -1406,3 +1406,8 @@ WENDY.DESCRIBE.CATFISHSTICK = "Even the river's creatures end up on the grill."
 WENDY.DESCRIBE.OPALPRECIOUSLOLLIPOP = "A beautiful sweetness hiding an uncertain fate."
 
 WENDY.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "It shields me with a radiant light capable of fending off every enemy."
+
+WENDY.DESCRIBE.KYNO_CONTRIBUTORSSTATUE = "Some leave footprints in the world. Others leave something that time cannot take away."
+
+WENDY.DESCRIBE.KYNO_SPATULA = "A tool for turning things over. If only life were so simple."
+WENDY.DESCRIBE.KYNO_SPATULA_GOLD = "Even the finest tools cannot turn back time."

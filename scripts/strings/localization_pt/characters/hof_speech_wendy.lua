@@ -1406,3 +1406,8 @@ WENDY.DESCRIBE.CATFISHSTICK = "Até as criaturas do rio acabam na grelha."
 WENDY.DESCRIBE.OPALPRECIOUSLOLLIPOP = "Uma doçura encantadora que esconde um destino incerto."
 
 WENDY.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "Ela me protege com uma luz radiante, capaz de afastar qualquer inimigo."
+
+WENDY.DESCRIBE.KYNO_CONTRIBUTORSSTATUE = "Alguns deixam pegadas pelo mundo. Outros deixam algo que nem o tempo pode levar."
+
+WENDY.DESCRIBE.KYNO_SPATULA = "Uma ferramenta para virar as coisas. Se ao menos a vida fosse tão simples."
+WENDY.DESCRIBE.KYNO_SPATULA_GOLD = "Nem mesmo as ferramentas mais refinadas podem voltar no tempo."

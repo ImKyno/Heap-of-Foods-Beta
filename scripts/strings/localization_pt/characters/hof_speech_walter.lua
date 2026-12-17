@@ -1406,3 +1406,8 @@ WALTER.DESCRIBE.CATFISHSTICK = "Um peixe no espeto! Comida clássica de acampame
 WALTER.DESCRIBE.OPALPRECIOUSLOLLIPOP = "É como uma aventura surpresa, só que comestível!"
 
 WALTER.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "Uau! Isso me deixa invencível?"
+
+WALTER.DESCRIBE.KYNO_CONTRIBUTORSSTATUE = "Uma grande aventura nunca é obra de uma pessoa só!"
+
+WALTER.DESCRIBE.KYNO_SPATULA = "Um bom escoteiro sabe se virar na cozinha ao redor da fogueira!"
+WALTER.DESCRIBE.KYNO_SPATULA_GOLD = "Equipamento de acampamento de primeira classe!"

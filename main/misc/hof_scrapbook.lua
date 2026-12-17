@@ -1997,6 +1997,41 @@ local HOF_SCRAPBOOK_ITEMS =
 		deps           = {"scandata", "beer"},
 		specialinfo    = "WX78MODULE_BREWER",
 	},
+
+	kyno_spatula       =
+	{
+		name           = "kyno_spatula",
+		type           = "item",
+		subcat         = "tool",
+		tex            = "kyno_spatula.tex",
+		prefab         = "kyno_spatula",
+		finiteuses     = 150,
+		weapondamage   = 17,
+		bank           = "kyno_spatulas",
+		build          = "kyno_spatulas",
+		anim           = "idle",
+		animoffsety    = 45,
+		animoffsetbgy  = -100,
+		deps           = {"flint", "twigs"},
+		specialinfo    = "SPATULA",
+	},
+
+	kyno_spatula_gold  =
+	{
+		name           = "kyno_spatula_gold",
+		type           = "item",
+		subcat         = "tool",
+		tex            = "kyno_spatula_gold.tex",
+		prefab         = "kyno_spatula_gold",
+		weapondamage   = 21,
+		bank           = "kyno_spatulas",
+		build          = "kyno_spatulas",
+		anim           = "idle_gold",
+		animoffsety    = 45,
+		animoffsetbgy  = -100,
+		deps           = {"goldnugget", "walrus_tusk", "twigs"},
+		specialinfo    = "SPATULA_GOLD",
+	},
 }
 
 local HOF_SCRAPBOOK_FOODS =
@@ -18246,6 +18281,22 @@ local HOF_SCRAPBOOK_THINGS =
 		build          = "kyno_eldermandrakehouse",
 		anim           = "idle",
 		deps           = {"kyno_eldermandrake", "boards", "cutreeds", "mandrake"},
+	},
+
+	kyno_contributorsstatue =
+	{
+		name           = "kyno_contributorsstatue",
+		type           = "thing",
+		subcat         = "structure",
+		tex            = "kyno_contributorsstatue.tex",
+		prefab         = "kyno_contributorsstatue",
+		workable       = "MINE",
+		bank           = "kyno_contributorsstatue",
+		build          = "kyno_contributorsstatue",
+		overridesymbol = {"statue_body", "kyno_contributorsstatue", "statue_body_spatula"},
+		anim           = "full_A",
+		deps           = {"cutstone", "marble", "researchlab2"},
+		specialinfo    = "CONTRIBUTORS",
 	},
 }
 

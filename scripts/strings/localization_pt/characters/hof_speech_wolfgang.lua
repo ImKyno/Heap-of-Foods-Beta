@@ -1406,3 +1406,8 @@ WOLFGANG.DESCRIBE.CATFISHSTICK = "Peixe grande vira lanche grande!"
 WOLFGANG.DESCRIBE.OPALPRECIOUSLOLLIPOP = "Doces bonitos podem deixar Wolfgang forte!"
 
 WOLFGANG.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "A maçã mágica deixa Wolfgang forte e seguro!"
+
+WOLFGANG.DESCRIBE.KYNO_CONTRIBUTORSSTATUE = "Poderosas pessoas! Merecem uma grande homenagem!"
+
+WOLFGANG.DESCRIBE.KYNO_SPATULA = "É boa para deixar a barriga do Wolfgang feliz!"
+WOLFGANG.DESCRIBE.KYNO_SPATULA_GOLD = "Espátula chique para fazer comida chique para Wolfgang!"

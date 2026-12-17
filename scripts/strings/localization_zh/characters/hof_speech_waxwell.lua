@@ -1406,3 +1406,8 @@ WAXWELL.DESCRIBE.CATFISHSTICK = "A rather rustic way to prepare a catfish."
 WAXWELL.DESCRIBE.OPALPRECIOUSLOLLIPOP = "A confection of questionable magical properties."
 
 WAXWELL.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "Power like this always comes with a price."
+
+WAXWELL.DESCRIBE.KYNO_CONTRIBUTORSSTATUE = "Recognition is a luxury few truly earn."
+
+WAXWELL.DESCRIBE.KYNO_SPATULA = "A rather mundane kitchen utensil."
+WAXWELL.DESCRIBE.KYNO_SPATULA_GOLD = "Finally, a kitchen utensil with some class."

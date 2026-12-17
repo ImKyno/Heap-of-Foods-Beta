@@ -1406,3 +1406,8 @@ WINONA.DESCRIBE.CATFISHSTICK = "Not fancy, but it'll fill you up."
 WINONA.DESCRIBE.OPALPRECIOUSLOLLIPOP = "Shiny candy with unpredictable results. Sounds about right."
 
 WINONA.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "That's an unusual kind of apple."
+
+WINONA.DESCRIBE.KYNO_CONTRIBUTORSSTATUE = "A little recognition goes a long way."
+
+WINONA.DESCRIBE.KYNO_SPATULA = "Simple, sturdy, and gets the job done."
+WINONA.DESCRIBE.KYNO_SPATULA_GOLD = "Now that's some fancy craftsmanship!"

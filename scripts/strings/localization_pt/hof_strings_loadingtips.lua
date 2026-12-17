@@ -142,6 +142,8 @@ local LOADINGTIPS   =
 	RANDOMBUFF      = "O Pirulito Cintilante concede um efeito aleatório ao ser comido. Está se sentindo com sorte hoje?",
 	OPALAPPLE       = "Maçãs Cintilantes Encantadas são itens raros que podem ser obtidos ao derrotar chefes poderosos. Concedem invencibilidade por um período limitado.",
 	WOODCUTTER      = "O Sanduíche Vivo aumenta a eficiência de cortar árvores, fazendo com que elas deixem cair mais troncos quando derrubadas. Woodie pode aproveitar esse efeito por ainda mais tempo que os outros sobreviventes.",
+	SPATULA1        = "Espátulas só podem ser desbloqueadas ao completar o Livro de Receitas e o Livro de Fermentação.",
+	SPATULA2        = "As espátulas reduzem o tempo de preparo de receitas e bebidas; basta segurá-las no momento em que o processo é iniciado.",
 }
 
 for k, v in pairs(LOADINGTIPS) do

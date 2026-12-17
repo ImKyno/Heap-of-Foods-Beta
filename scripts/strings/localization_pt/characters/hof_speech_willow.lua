@@ -1408,3 +1408,8 @@ WILLOW.DESCRIBE.CATFISHSTICK = "Peixe no espeto. Legal."
 WILLOW.DESCRIBE.OPALPRECIOUSLOLLIPOP = "Ooh, brilhante! Será que ele faz alguma coisa?"
 
 WILLOW.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "Ooh, brilhante! E, pelo visto, impossível de queimar."
+
+WILLOW.DESCRIBE.KYNO_CONTRIBUTORSSTATUE = "Acho que algumas pessoas realmente merecem ser lembradas."
+
+WILLOW.DESCRIBE.KYNO_SPATULA = "Boa para virar coisas. Melhor ainda para jogá-las no fogo."
+WILLOW.DESCRIBE.KYNO_SPATULA_GOLD = "Ooh, brilhante! Será que consegue virar coisas em chamas?"

@@ -1406,3 +1406,8 @@ WOODIE.DESCRIBE.CATFISHSTICK = "Coitado do peixe. Pelo menos está bem cozido."
 WOODIE.DESCRIBE.OPALPRECIOUSLOLLIPOP = "Parece chique. Espero que não faça nada muito estranho."
 
 WOODIE.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "Nunca vi uma maçã como esta."
+
+WOODIE.DESCRIBE.KYNO_CONTRIBUTORSSTATUE = "Pessoas boas deixam sua marca no mundo."
+
+WOODIE.DESCRIBE.KYNO_SPATULA = "Agora isso sim é um utensílio de cozinha bem útil, eh?"
+WOODIE.DESCRIBE.KYNO_SPATULA_GOLD = "Que belezinha! É quase chique demais para usar."

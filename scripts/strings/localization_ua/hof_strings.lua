@@ -37,6 +37,10 @@ STRINGS.UI.CRAFTING.NEEDSHOFBIRTHDAY = "Доступно під час річн�
 STRINGS.UI.CRAFTING.NEEDSSHARKBOI = "Знайдіть морську істоту, достатньо приязну, щоб піти на такий обмін!"
 STRINGS.UI.CRAFTING.NEEDSFISHINGPOND = "Знайдіть морську істоту, достатньо приязну, щоб піти на такий обмін!"
 
+STRINGS.UI.CRAFTING.NEEDSCOOKINGRECIPE = "Master the art of cooking to unlock this recipe!"
+STRINGS.UI.CRAFTING.NEEDSCOOKINGRECIPE_ONE = "Master the art of cooking to unlock this recipe!"
+STRINGS.UI.CRAFTING.NEEDSCOOKINGRECIPE_TWO = "Become the ultimate Sous-Chef to unlock this recipe!"
+
 STRINGS.UI.CRAFTING.RECIPEACTION.MEALGRINDER = "Подрібнити"
 STRINGS.UI.CRAFTING.RECIPEACTION.SERENITYSHOP = "Обміняти"
 STRINGS.UI.CRAFTING.RECIPEACTION.MEADOWSHOP = "Бартер" -- Обмін?
@@ -2553,5 +2557,11 @@ STRINGS.RECIPE_DESC.KYNO_OPALPRECIOUSAPPLE_M = "Воно переповнене 
 
 STRINGS.NAMES.NUKACOLA_BRAMBLE = "Ягідна Ядер-Кола"
 
---От я і зробив свій перший переклад моду, хех. Більшу частину прийшлося робити ручками, хоча ШІ трошки допоміг. Але, все ж таки, це було цікаво. With kind regards: Vovanguard.
---"...Якби ви знали, паничі, що люди роблять уночі..."
+STRINGS.NAMES.KYNO_CONTRIBUTORSSTATUE = "Contributors Monument"
+STRINGS.RECIPE_DESC.KYNO_CONTRIBUTORSSTATUE = "A lasting tribute to those who made a difference."
+
+STRINGS.NAMES.KYNO_SPATULA = "Spatula"
+STRINGS.RECIPE_DESC.KYNO_SPATULA = "Cook faster and with efficiency."
+
+STRINGS.NAMES.KYNO_SPATULA_GOLD = "Gilded Spatula"
+STRINGS.RECIPE_DESC.KYNO_SPATULA_GOLD = "A chef needs to be always on the run."

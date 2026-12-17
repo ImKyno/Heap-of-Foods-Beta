@@ -1409,3 +1409,8 @@ WORTOX.DESCRIBE.CATFISHSTICK = "Um banquete de peixe no espeto! Que coisa delici
 WORTOX.DESCRIBE.OPALPRECIOUSLOLLIPOP = "Um doce brilhante com surpresas na manga!"
 
 WORTOX.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "Uma frutinha brilhante que faz a morte perder o controle!"
+
+WORTOX.DESCRIBE.KYNO_CONTRIBUTORSSTATUE = "Boas ações deixam ecos doces!"
+
+WORTOX.DESCRIBE.KYNO_SPATULA = "Vira pra cá, vira pra lá!"
+WORTOX.DESCRIBE.KYNO_SPATULA_GOLD = "Uma espátula dourada, brilhante e reluzente!"

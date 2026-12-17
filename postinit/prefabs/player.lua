@@ -59,6 +59,14 @@ local function OnHealingSickness(inst)
 	end
 end
 
+local function OnGiveSpatulaTag(inst, recipe)
+	local tag = TUNING.HOF_SPATULA_TAGS[recipe]
+
+	if tag ~= nil then
+		inst:AddTag(tag)
+	end
+end
+
 -- These are popups that should be closed that do not have an automatic close handler elsewhere.
 local function OnClosePopups(inst)
 	inst:ShowPopUp(_G.POPUPS.DAILYRECIPECARD, false)
@@ -170,6 +178,20 @@ local function PlayerPostInit(inst)
 		end
 	end
 
+	local _OnPreLoad = inst.OnPreLoad
+
+	inst.OnPreLoad = function(inst, data, ...)
+		if data ~= nil and data.builder ~= nil and data.builder.recipes ~= nil then
+			for _, recipe in ipairs(data.builder.recipes) do
+				OnGiveSpatulaTag(inst, recipe)
+			end
+		end
+
+		if _OnPreLoad ~= nil then
+			return _OnPreLoad(inst, data, ...)
+		end
+	end
+
 	inst.OnLearnFish = OnLearnFish
 	inst.OnLearnRoe = OnLearnRoe
 
@@ -177,6 +199,10 @@ local function PlayerPostInit(inst)
 	inst:ListenForEvent("learnroe", inst.OnLearnRoe)
 
 	inst:ListenForEvent("ms_closepopups", OnClosePopups)
+
+	inst:ListenForEvent("unlockrecipe", function(inst, data)
+		OnGiveSpatulaTag(inst, data.recipe)
+	end)
 end
 
 AddPlayerPostInit(PlayerPostInit)

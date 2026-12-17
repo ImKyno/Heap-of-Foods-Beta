@@ -1406,3 +1406,8 @@ WICKERBOTTOM.DESCRIBE.CATFISHSTICK = "A black catfish, grilled to a rather appet
 WICKERBOTTOM.DESCRIBE.OPALPRECIOUSLOLLIPOP = "An unusual confection with rather unpredictable effects."
 
 WICKERBOTTOM.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "An extraordinary fruit exhibiting highly unusual thaumaturgical properties."
+
+WICKERBOTTOM.DESCRIBE.KYNO_CONTRIBUTORSSTATUE = "A fitting tribute to those whose efforts helped shape the world."
+
+WICKERBOTTOM.DESCRIBE.KYNO_SPATULA = "An essential utensil for flipping and serving various dishes."
+WICKERBOTTOM.DESCRIBE.KYNO_SPATULA_GOLD = "A rather elegant utensil. Though its material offers little practical advantage."

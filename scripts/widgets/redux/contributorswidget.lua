@@ -393,7 +393,7 @@ function ContributorsWidget:PopulateContributorDetails(data)
 	local name = self.details_root:AddChild(Text(HEADERFONT, 40, data.name, UICOLOURS.BLACK))
 
 	name:SetPosition(0, 245)
-	name:SetScale(1.05, 1.05)
+	name:SetScale(0.98, 0.98)
 
 	self:BuildContributorPortrait(data)
 	self:BuildContributorBadges(data)

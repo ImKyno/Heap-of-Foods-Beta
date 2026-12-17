@@ -10,7 +10,37 @@ local function GetBaseFoodPrefab(prefab)
 	return prefab
 end
 
+local function GetToolCookTimeMult(doer)
+	local inventory = doer ~= nil and doer.components.inventory or nil
+	local item = inventory ~= nil and inventory:GetEquippedItem(_G.EQUIPSLOTS.HANDS) or nil
+
+	if item ~= nil and item:HasTag("spatula") then
+		if item.components.finiteuses ~= nil then
+			item.components.finiteuses:Use(5)
+		end
+
+		return item.spatula_cooktime_mult or 1
+	end
+
+	return 1
+end
+
 AddComponentPostInit("stewer", function(self)
+	local _StartCooking = self.StartCooking
+
+	self.StartCooking = function(self, doer, ...)
+		local _cooktimemult = self.cooktimemult
+		local tool_mult = GetToolCookTimeMult(doer)
+
+		self.cooktimemult = _cooktimemult * tool_mult
+
+		local result = _StartCooking(self, doer, ...)
+
+		self.cooktimemult = _cooktimemult
+
+		return result
+	end
+
 	local _Harvest = self.Harvest
 
 	self.Harvest = function(self, harvester, ...)

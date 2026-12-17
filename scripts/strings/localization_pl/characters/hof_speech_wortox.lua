@@ -1409,3 +1409,8 @@ WORTOX.DESCRIBE.CATFISHSTICK = "A fishy feast on a stick! How delightfully grisl
 WORTOX.DESCRIBE.OPALPRECIOUSLOLLIPOP = "A shiny sweet with tricks up its sleeve!"
 
 WORTOX.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "A shiny little fruit that makes death lose its grip!"
+
+WORTOX.DESCRIBE.KYNO_CONTRIBUTORSSTATUE = "Good deeds make the sweetest echoes!"
+
+WORTOX.DESCRIBE.KYNO_SPATULA = "Flip it here, flip it there!"
+WORTOX.DESCRIBE.KYNO_SPATULA_GOLD = "A golden flipper, shiny and bright!"

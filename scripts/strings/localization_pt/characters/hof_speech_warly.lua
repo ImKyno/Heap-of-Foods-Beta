@@ -1406,3 +1406,8 @@ WARLY.DESCRIBE.CATFISHSTICK = "Simples, defumado e maravilhosamente rústico."
 WARLY.DESCRIBE.OPALPRECIOUSLOLLIPOP = "Um doce deslumbrante com uma surpresa escondida dentro."
 
 WARLY.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "Magnífico! Embora eu suspeite que esse brilho seja mais do que mera decoração."
+
+WARLY.DESCRIBE.KYNO_CONTRIBUTORSSTATUE = "Um gesto adorável para aqueles que tanto ofereceram."
+
+WARLY.DESCRIBE.KYNO_SPATULA = "Um chef só é tão bom quanto suas ferramentas!"
+WARLY.DESCRIBE.KYNO_SPATULA_GOLD = "Magnifique! Um utensílio digno de um chef mestre!"

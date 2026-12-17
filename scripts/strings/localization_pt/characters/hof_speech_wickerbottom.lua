@@ -1406,3 +1406,8 @@ WICKERBOTTOM.DESCRIBE.CATFISHSTICK = "Um bagre negro, grelhado até ficar bastan
 WICKERBOTTOM.DESCRIBE.OPALPRECIOUSLOLLIPOP = "Um doce incomum com efeitos bastante imprevisíveis."
 
 WICKERBOTTOM.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "Uma fruta extraordinária que apresenta propriedades taumatúrgicas altamente incomuns."
+
+WICKERBOTTOM.DESCRIBE.KYNO_CONTRIBUTORSSTATUE = "Uma homenagem merecida àqueles cujos esforços ajudaram a moldar o mundo."
+
+WICKERBOTTOM.DESCRIBE.KYNO_SPATULA = "Um utensílio essencial para virar e servir diversos pratos."
+WICKERBOTTOM.DESCRIBE.KYNO_SPATULA_GOLD = "Um utensílio bastante elegante. Embora seu material ofereça pouca vantagem prática."

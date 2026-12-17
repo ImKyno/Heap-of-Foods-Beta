@@ -1406,3 +1406,8 @@ WINONA.DESCRIBE.CATFISHSTICK = "Nada sofisticado, mas mata a fome."
 WINONA.DESCRIBE.OPALPRECIOUSLOLLIPOP = "Doce brilhante com resultados imprevisíveis. Parece bem apropriado."
 
 WINONA.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "Esse é um tipo de maçã incomum."
+
+WINONA.DESCRIBE.KYNO_CONTRIBUTORSSTATUE = "Um pouco de reconhecimento faz toda a diferença."
+
+WINONA.DESCRIBE.KYNO_SPATULA = "Simples, resistente e faz o serviço."
+WINONA.DESCRIBE.KYNO_SPATULA_GOLD = "Agora sim, isso é um trabalho de primeira!"

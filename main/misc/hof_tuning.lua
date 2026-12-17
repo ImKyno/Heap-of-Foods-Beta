@@ -106,6 +106,34 @@ TUNING.HOF_NOSPICE_FOODS =
 	"opalpreciouslollipop",
 }
 
+-- Most boring "quest" ever btw.
+TUNING.HOF_RECIPES_FILES =
+{
+	"preparedfoods",
+	"preparedfoods_warly",
+	"preparednonfoods",
+
+	"hof_foodrecipes",
+	"hof_foodrecipes_warly",
+	"hof_foodrecipes_seasonal",
+	"hof_foodrecipes_items",
+
+	"hof_brewrecipes_keg",
+	"hof_brewrecipes_jar",
+}
+
+TUNING.HOF_SPATULA_UNLOCKS =
+{
+	kyno_spatula = 0.5,
+	kyno_spatula_gold = 1,
+}
+
+TUNING.HOF_SPATULA_TAGS =
+{
+	kyno_spatula      = "spatula_worthy",
+	kyno_spatula_gold = "spatula_gold_worthy",
+}
+
 TUNING.KYNO_LUCK_HUGE = 0.25
 TUNING.KYNO_LUCK_LARGE = 0.20
 TUNING.KYNO_LUCK_MEDLARGE = 0.15
@@ -1966,3 +1994,14 @@ TUNING.KYNO_THORNSBUFF_DURATION = 480
 TUNING.KYNO_NIGHTBIRD_SPAWN_MAX = 4
 TUNING.KYNO_NIGHTBIRD_SPAWN_DELAY = { MIN = 10, MAX = 20 }
 TUNING.KYNO_NIGHTBIRD_ROBIN_NIGHT_WINTER_CHANCE = 0.50
+
+TUNING.KYNO_CONTRIBUTORSSTATUE_WORKLEFT = 10
+
+TUNING.KYNO_SPATULA_DAMAGE = 17
+TUNING.KYNO_SPATULA_USES = 150
+TUNING.KYNO_SPATULA_USES_MULT = 0.5
+TUNING.KYNO_SPATULA_COOKTIME_MULT = 0.50
+
+TUNING.KYNO_SPATULA_GOLD_DAMAGE = 21
+TUNING.KYNO_SPATULA_GOLD_COOKTIME_MULT = 0.25
+TUNING.KYNO_SPATULA_GOLD_WALKSPEEDMULT = 1.30

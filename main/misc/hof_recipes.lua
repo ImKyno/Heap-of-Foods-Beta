@@ -434,8 +434,6 @@ AddRecipe2("kyno_chickenhouse", {Ingredient("kyno_chicken2", 3, nil, true), Ingr
 	{"GARDENING"}
 )
 
-AddDeconstructRecipe("kyno_chicken2", {}, { no_deconstruction = true })
-
 AddRecipe2("kyno_dailyrecipe_sign", {Ingredient("boards", 1), Ingredient("papyrus", 1), Ingredient("featherpencil", 1)}, TECH.SCIENCE_ONE,
 	{
 		placer              = "kyno_dailyrecipe_sign_placer",
@@ -443,9 +441,6 @@ AddRecipe2("kyno_dailyrecipe_sign", {Ingredient("boards", 1), Ingredient("papyru
 	},
 	{"STRUCTURES", "COOKING"}
 )
-
--- For the decorative sign.
-AddDeconstructRecipe("kyno_dailyrecipe_sign_decor", {Ingredient("boards", 1), Ingredient("papyrus", 1), Ingredient("featherpencil", 1)})
 
 AddRecipe2("kyno_eldermandrakehouse", {Ingredient("boards", 4), Ingredient("kyno_cavetuber", 6), Ingredient("mandrake", 2)}, TECH.SCIENCE_TWO,
 	{
@@ -491,6 +486,28 @@ AddRecipe2("hermitshop_kyno_malbatrossfood_blueprint", {Ingredient("messagebottl
 	{"CRAFTING_STATION"}
 )
 
+AddRecipe2("kyno_contributorsstatue", {Ingredient("cutstone", 3), Ingredient("marble", 2)}, TECH.SCIENCE_TWO,
+	{
+		placer              = "kyno_contributorsstatue_placer",
+		min_spacing         = 2,
+	},
+	{"STRUCTURES"}
+)
+
+AddRecipe2("kyno_spatula", {Ingredient("flint", 2), Ingredient("twigs", 2)}, TECH.LOST,
+	{
+		hint_msg            = "NEEDSCOOKINGRECIPE_ONE",
+	},
+	{"TOOLS", "COOKING"}
+)
+
+AddRecipe2("kyno_spatula_gold", {Ingredient("goldnugget", 4), Ingredient("walrus_tusk", 1), Ingredient("twigs", 4)}, TECH.LOST,
+	{
+		hint_msg            = "NEEDSCOOKINGRECIPE_TWO",
+	},
+	{"TOOLS", "COOKING"}
+)
+
 AddCharacterRecipe("potatosack2", {Ingredient("cutgrass", 4), Ingredient("papyrus", 1), Ingredient("rope", 2)}, TECH.SCIENCE_ONE,
 	{
 		builder_tag         = "strongman",
@@ -500,8 +517,6 @@ AddCharacterRecipe("potatosack2", {Ingredient("cutgrass", 4), Ingredient("papyru
 	},
 	{"CONTAINERS", "COOKING"}
 )
-
-AddDeconstructRecipe("potatosack", {Ingredient("cutgrass", 4), Ingredient("papyrus", 1), Ingredient("rope", 2)})
 
 AddCharacterRecipe("wendy_sugarfly", {Ingredient("ghostflower", 3), Ingredient("kyno_sugarflywings", 1)}, TECH.NONE,
 	{
@@ -877,8 +892,6 @@ for i = 1, NUM_TEASHOP_LEVELS do
 	)
 end
 
-AddDeconstructRecipe("kyno_opalpreciousapple", {Ingredient("kyno_opalpreciouspowder", 6), Ingredient("seeds", 1)})
-
 -- Construction Plans.
 AddRecipe2("kyno_pond_salt2_construction", {}, TECH.LOST,
 	{
@@ -900,8 +913,6 @@ CONSTRUCTION_PLANS["kyno_pond_salt2_construction"] =
 	Ingredient("saltrock",                10, nil, nil),
 }
 
-AddDeconstructRecipe("kyno_pond_salt2", {Ingredient("kyno_saltrack_installer", 1), Ingredient("saltrock", 10)})
-
 AddRecipe2("kyno_fishfarmplot_construction", {}, TECH.LOST,
 	{
 		placer              = "kyno_fishfarmplot_construction_placer",
@@ -921,8 +932,6 @@ CONSTRUCTION_PLANS["kyno_fishfarmplot_construction"] =
 	Ingredient("rocks",            20, nil,  nil),
 	Ingredient("chum",              5, nil,  nil),
 }
-
-AddDeconstructRecipe("kyno_fishfarmplot", {Ingredient("rocks", 20)})
 
 -- Complementary Mod Spices for Warly.
 if TUNING.HOF_WARLYSPICES then
@@ -1002,3 +1011,10 @@ if not _G.ModdedRecipeExists("turf_swirlgrass", "turf_clovertiles") and not TUNI
 		{"DECOR"}
 	)
 end
+
+AddDeconstructRecipe("kyno_chicken2", {}, { no_deconstruction = true })
+AddDeconstructRecipe("kyno_dailyrecipe_sign_decor", {Ingredient("boards", 1), Ingredient("papyrus", 1), Ingredient("featherpencil", 1)})
+AddDeconstructRecipe("potatosack", {Ingredient("cutgrass", 4), Ingredient("papyrus", 1), Ingredient("rope", 2)})
+AddDeconstructRecipe("kyno_opalpreciousapple", {Ingredient("kyno_opalpreciouspowder", 6), Ingredient("seeds", 1)})
+AddDeconstructRecipe("kyno_pond_salt2", {Ingredient("kyno_saltrack_installer", 1), Ingredient("saltrock", 10)})
+AddDeconstructRecipe("kyno_fishfarmplot", {Ingredient("rocks", 20)})

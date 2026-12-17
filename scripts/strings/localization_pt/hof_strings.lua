@@ -37,6 +37,10 @@ STRINGS.UI.CRAFTING.NEEDSHOFBIRTHDAY = "Disponível durante o Aniversário do Mo
 STRINGS.UI.CRAFTING.NEEDSSHARKBOI = "Procure por uma criatura do mar amigável o suficiênte\npara fazer esta troca!"
 STRINGS.UI.CRAFTING.NEEDSFISHINGPOND = "Pesque vezes o suficiênte para descobrir mais sobre isto!"
 
+STRINGS.UI.CRAFTING.NEEDSCOOKINGRECIPE = "Domine a arte de cozinhar para desbloquear esta receita!"
+STRINGS.UI.CRAFTING.NEEDSCOOKINGRECIPE_ONE = "Domine a arte de cozinhar para desbloquear esta receita!"
+STRINGS.UI.CRAFTING.NEEDSCOOKINGRECIPE_TWO = "Torne-se o Sous-Chef supremo para desbloquear esta receita!"
+
 STRINGS.UI.CRAFTING.RECIPEACTION.SERENITYSHOP = "Trocar"
 STRINGS.UI.CRAFTING.RECIPEACTION.MEALGRINDER = "Produzir"
 STRINGS.UI.CRAFTING.RECIPEACTION.MEADOWSHOP = "Negociar"
@@ -2556,3 +2560,12 @@ STRINGS.NAMES.KYNO_OPALPRECIOUSAPPLE = "Maçã Cintilante Encantada"
 STRINGS.RECIPE_DESC.KYNO_OPALPRECIOUSAPPLE_M = "Transborda com um poder místico e inigualável."
 
 STRINGS.NAMES.NUKACOLA_BRAMBLE = "Nuka-Cola Espinhosa"
+
+STRINGS.NAMES.KYNO_CONTRIBUTORSSTATUE = "Monumento dos Contribuidores"
+STRINGS.RECIPE_DESC.KYNO_CONTRIBUTORSSTATUE = "Uma homenagem duradoura àqueles que fizeram a diferença."
+
+STRINGS.NAMES.KYNO_SPATULA = "Espátula"
+STRINGS.RECIPE_DESC.KYNO_SPATULA = "Cozinhe mais rápido e com eficiência."
+
+STRINGS.NAMES.KYNO_SPATULA_GOLD = "Espátula Adornada"
+STRINGS.RECIPE_DESC.KYNO_SPATULA_GOLD = "Um chef precisa estar sempre em movimento."

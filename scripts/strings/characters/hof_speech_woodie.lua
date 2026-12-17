@@ -1406,3 +1406,8 @@ WOODIE.DESCRIBE.CATFISHSTICK = "Poor fish. Least it's cooked proper."
 WOODIE.DESCRIBE.OPALPRECIOUSLOLLIPOP = "Looks fancy. Hope it doesn't do anything too weird."
 
 WOODIE.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "Never seen an apple quite like this one."
+
+WOODIE.DESCRIBE.KYNO_CONTRIBUTORSSTATUE = "Good folks leave their mark on the world."
+
+WOODIE.DESCRIBE.KYNO_SPATULA = "Now that's a handy kitchen tool, eh?"
+WOODIE.DESCRIBE.KYNO_SPATULA_GOLD = "A real beaut! Almost too fancy to use."

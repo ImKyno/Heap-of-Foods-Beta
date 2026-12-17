@@ -1406,3 +1406,8 @@ WOLFGANG.DESCRIBE.CATFISHSTICK = "Big fish makes big snack!"
 WOLFGANG.DESCRIBE.OPALPRECIOUSLOLLIPOP = "Pretty candy may make Wolfgang strong!"
 
 WOLFGANG.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "Magic apple makes Wolfgang strong and safe!"
+
+WOLFGANG.DESCRIBE.KYNO_CONTRIBUTORSSTATUE = "Mighty people! They deserve big honor!"
+
+WOLFGANG.DESCRIBE.KYNO_SPATULA = "Is good for making Wolfgang tummy happy!"
+WOLFGANG.DESCRIBE.KYNO_SPATULA_GOLD = "Fancy spatula for making fancy Wolfgang food!"

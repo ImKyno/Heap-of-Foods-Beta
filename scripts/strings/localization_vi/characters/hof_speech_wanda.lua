@@ -1406,3 +1406,8 @@ WANDA.DESCRIBE.CATFISHSTICK = "Freshly caught, freshly grilled. Such a short lif
 WANDA.DESCRIBE.OPALPRECIOUSLOLLIPOP = "Hopefully this little gamble pays off."
 
 WANDA.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "A few seconds of freedom from reality... I'll take it."
+
+WANDA.DESCRIBE.KYNO_CONTRIBUTORSSTATUE = "Time may pass, but a meaningful legacy endures."
+
+WANDA.DESCRIBE.KYNO_SPATULA = "No time wasted turning things by hand."
+WANDA.DESCRIBE.KYNO_SPATULA_GOLD = "A little extravagance never hurt anyone."

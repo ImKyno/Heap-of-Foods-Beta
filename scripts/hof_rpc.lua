@@ -21,3 +21,11 @@ AddShardModRPCHandler("DailyRecipe", "SetForcedDailyRecipe", function(shardid, r
 		shard.components.dailyrecipe:SetForcedDailyRecipe(recipe, false)
 	end
 end)
+
+AddModRPCHandler("Spatula", "UnlockSpatula", function(player, recname)
+	local builder = player.components.builder
+
+	if TUNING.HOF_SPATULA_UNLOCKS[recname] ~= nil and builder ~= nil and not builder:KnowsRecipe(recname) then
+		builder:UnlockRecipe(recname)
+	end
+end)

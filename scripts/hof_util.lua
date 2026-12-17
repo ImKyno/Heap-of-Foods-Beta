@@ -739,85 +739,130 @@ end
 
 local FOOD_SPEED_MULTIPLIER_KEYS =
 {
-    positive = "kyno_speedbuff_positive",
-    negative = "kyno_speedbuff_negative",
+	positive = "kyno_speedbuff_positive",
+	negative = "kyno_speedbuff_negative",
 }
 
 function UpdateFoodSpeedMultiplier(inst, target, key, modifier, group)
-    if inst == nil or target == nil or not target:IsValid() then
-        return
-    end
+	if inst == nil or target == nil or not target:IsValid() then
+		return
+	end
 
-    group = group or "positive"
+	group = group or "positive"
 
-    local data = inst._speedmultiplier_data
+	local data = inst._speedmultiplier_data
 
-    if data == nil then
-        data = {}
-        inst._speedmultiplier_data = data
-    end
+	if data == nil then
+		data = {}
+		inst._speedmultiplier_data = data
+	end
 
-    local active = target._food_speedmultiplier_active
+	local active = target._food_speedmultiplier_active
 
-    if active == nil then
-        active = {}
-        target._food_speedmultiplier_active = active
-    end
+	if active == nil then
+		active = {}
+		target._food_speedmultiplier_active = active
+	end
 
-    local previous = active[group]
+	local previous = active[group]
 
-    if previous ~= nil and previous.inst ~= inst then
-        if TUNING.HOF_LEGACY_SPEED then
-            if target.components.locomotor ~= nil then
-                target.components.locomotor:RemoveExternalSpeedMultiplier(target, previous.key)
-            end
-        elseif target.components.playerspeedmult ~= nil then
-            target.components.playerspeedmult:RemoveSpeedMult(FOOD_SPEED_MULTIPLIER_KEYS[group])
-        end
-    end
+	if previous ~= nil and previous.inst ~= inst then
+		if TUNING.HOF_LEGACY_SPEED then
+			if target.components.locomotor ~= nil then
+				target.components.locomotor:RemoveExternalSpeedMultiplier(target, previous.key)
+			end
+		elseif target.components.playerspeedmult ~= nil then
+			target.components.playerspeedmult:RemoveSpeedMult(FOOD_SPEED_MULTIPLIER_KEYS[group])
+		end
+	end
 
-    data.key = key
-    data.modifier = modifier
-    data.group = group
+	data.key = key
+	data.modifier = modifier
+	data.group = group
 
-    active[group] = { inst = inst, key = key, modifier = modifier }
+	active[group] = { inst = inst, key = key, modifier = modifier }
 
-    if TUNING.HOF_LEGACY_SPEED then
-        if target.components.locomotor ~= nil then
-            target.components.locomotor:SetExternalSpeedMultiplier(target, key, modifier)
-        end
-    elseif target.components.playerspeedmult ~= nil then
-        target.components.playerspeedmult:SetSpeedMult(FOOD_SPEED_MULTIPLIER_KEYS[group], modifier)
-    end
+	if TUNING.HOF_LEGACY_SPEED then
+		if target.components.locomotor ~= nil then
+			target.components.locomotor:SetExternalSpeedMultiplier(target, key, modifier)
+		end
+	elseif target.components.playerspeedmult ~= nil then
+		target.components.playerspeedmult:SetSpeedMult(FOOD_SPEED_MULTIPLIER_KEYS[group], modifier)
+	end
 end
 
 function RemoveFoodSpeedMultiplier(inst, target)
-    if inst == nil then
-        return
-    end
+	if inst == nil then
+		return
+	end
 
-    local data = inst._speedmultiplier_data
+	local data = inst._speedmultiplier_data
 
-    if data == nil then
-        return
-    end
+	if data == nil then
+		return
+	end
 
-    if target ~= nil and target:IsValid() then
-        local active = target._food_speedmultiplier_active
-        local current = active ~= nil and active[data.group] or nil
+	if target ~= nil and target:IsValid() then
+		local active = target._food_speedmultiplier_active
+		local current = active ~= nil and active[data.group] or nil
 
-        if current ~= nil and current.inst == inst then
-            active[data.group] = nil
+		if current ~= nil and current.inst == inst then
+			active[data.group] = nil
 
-            if TUNING.HOF_LEGACY_SPEED then
-                if target.components.locomotor ~= nil then
-                    target.components.locomotor:RemoveExternalSpeedMultiplier(target, current.key)
-                end
-            elseif target.components.playerspeedmult ~= nil then
-                target.components.playerspeedmult:RemoveSpeedMult(FOOD_SPEED_MULTIPLIER_KEYS[data.group])
-            end
-        end
-    end
+			if TUNING.HOF_LEGACY_SPEED then
+				if target.components.locomotor ~= nil then
+					target.components.locomotor:RemoveExternalSpeedMultiplier(target, current.key)
+				end
+			elseif target.components.playerspeedmult ~= nil then
+				target.components.playerspeedmult:RemoveSpeedMult(FOOD_SPEED_MULTIPLIER_KEYS[data.group])
+			end
+		end
+	end
 
-    inst._speedmultiplier_data = nil
+	inst._speedmultiplier_data = nil
+end
+
+local function HasRequiredRecipes()
+	for _, file in ipairs(TUNING.HOF_RECIPES_FILES) do
+		for name, recipe in pairs(require(file)) do
+			if not recipe.no_cookbook and TheCookbook:IsUnlocked(name) == nil then
+				return false
+			end
+		end
+	end
+
+	return true
+end
+
+local function GetCookbookProgress()
+	local total, unlocked = 0, 0
+
+	for _, file in ipairs(TUNING.HOF_RECIPES_FILES) do
+		for name, recipe in pairs(_G.require(file)) do
+			if not recipe.no_cookbook then
+				total = total + 1
+
+				if _G.TheCookbook:IsUnlocked(name) ~= nil then
+					unlocked = unlocked + 1
+				end
+			end
+		end
+	end
+
+	return total > 0 and unlocked / total or 0
+end
+
+function TryUnlockSpatula()
+	local player = _G.ThePlayer
+	local builder = player ~= nil and player.replica.builder or nil
+
+	if builder ~= nil then
+		local progress = GetCookbookProgress()
+
+		for recname, required in pairs(TUNING.HOF_SPATULA_UNLOCKS) do
+			if progress >= required and not builder:KnowsRecipe(recname) then
+				SendModRPCToServer(GetModRPC("Spatula", "UnlockSpatula"), recname)
+			end
+		end
+	end
 end

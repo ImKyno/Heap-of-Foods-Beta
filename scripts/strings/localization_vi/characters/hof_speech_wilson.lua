@@ -1406,3 +1406,8 @@ WILSON.DESCRIBE.CATFISHSTICK = "A grilled black catfish on a stick."
 WILSON.DESCRIBE.OPALPRECIOUSLOLLIPOP = "A sweet treat with unpredictable consequences."
 
 WILSON.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "Science has yet to explain this shimmer."
+
+WILSON.DESCRIBE.KYNO_CONTRIBUTORSSTATUE = "A monument to those whose contributions made a difference."
+
+WILSON.DESCRIBE.KYNO_SPATULA = "A fine instrument for culinary experimentation."
+WILSON.DESCRIBE.KYNO_SPATULA_GOLD = "A rather exquisite piece of culinary equipment!"

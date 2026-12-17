@@ -261,18 +261,64 @@ local contributors =
 		name = "Fliphe",
 		icon = "contributor_fliphe.tex",
 		badges = { "artist", "betatester" },
+		favoritefoods = { "lunarsoup", "livingsandwich", "chimas", "smores", "pinacolada" },
+		puppet = 
+		{
+			prefab = "woodie",
+			base_skin = "woodie_survivor",
+
+			clothing =
+			{
+				body = "body_woodie_survivor",
+				hand = nil,
+				legs = nil,
+				feet = nil,
+			},
+
+			emotes = 
+			{
+				"emote_shrug",
+				"emote_sleepy",
+				"emote_impatient",
+			},
+
+			portrait = "playerportrait_bg_forestaltar",
+		},
 	},
 	{
 		name = "Francierton Games",
 		icon = "contributor_francierton_games.tex",
 		badges = { "guidecreator", "contentcreator" },
 		specialbadges = { "supporter" },
+		favoritefoods = { "gorge_pot_roast", "poi", "spooky_brain_noodles", "wine_watermelon", "juice_sporecap_dark" },
+		puppet = 
+		{
+			prefab = "warly",
+			base_skin = "warly_candyman",
+
+			clothing =
+			{
+				body = "body_warly_candyman",
+				hand = "hand_warly_candyman",
+				legs = "legs_warly_candyman",
+				feet = "feet_warly_candyman",
+			},
+
+			emotes = 
+			{
+				"emote_shrug",
+				"emote_slowclap",
+				"emoteXL_annoyed",
+			},
+
+			portrait = "playerportrait_bg_beargerfursack_rose",
+		},
 	},
 	{
-		name = "Glooms",
+		name = "glooms",
 		icon = "contributor_glooms.tex",
 		badges = { "donator", "artist", "betatester" },
-		favoritefoods = { "feijoada", "chickenwings", "mandrakepie", "frenchonionsoup", "lunarsoup" },
+		favoritefoods = { "feijoada", "chickenwings", "mandrakepie", "frenchonionsoup", "duckyouglermz" },
 		puppet = 
 		{
 			prefab = "waxwell",
@@ -378,6 +424,34 @@ local contributors =
 			},
 
 			portrait = "playerportrait_bg_yule1",
+		},
+	},
+	{
+		name = "K.S.P Forever",
+		icon = "contributor_ksp_forever.tex",
+		specialbadges = { "supporter" },
+		favoritefoods = { "gorge_steak_frites", "gorge_jelly_sandwich", "gorge_breaded_cutlet", "gorge_pizza", "feijoada" },
+		puppet = 
+		{
+			prefab = "willow",
+			base_skin = "willow_yule",
+
+			clothing =
+			{
+				body = "body_willow_spring",
+				hand = "hand_wanda_victorian",
+				legs = nil,
+				feet = "feet_maryjanes_white_pure",
+			},
+
+			emotes = 
+			{
+				{ "emote_loop_carol", pre = "emote_pre_carol" },
+				"emote_yawn",
+				"emoteXL_waving3",
+			},
+
+			portrait = "playerportrait_bg_forestfire",
 		},
 	},
 	{

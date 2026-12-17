@@ -1408,3 +1408,8 @@ WURT.DESCRIBE.CATFISHSTICK = "Nãooo! Por que machucar o peixe?!"
 WURT.DESCRIBE.OPALPRECIOUSLOLLIPOP = "Doce lindo e brilhante! O que acontece quando eu como?"
 
 WURT.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "Ooo! Fruta brilhante!"
+
+WURT.DESCRIBE.KYNO_CONTRIBUTORSSTATUE = "Boas pessoas! Eles fizeram tantas coisas boas, florp!"
+
+WURT.DESCRIBE.KYNO_SPATULA = "Ajuda cozinhar mais rápido, florp."
+WURT.DESCRIBE.KYNO_SPATULA_GOLD = "Ooo! Virador de comida brilhante, florp!"

@@ -1408,3 +1408,8 @@ WILLOW.DESCRIBE.CATFISHSTICK = "Fish on a stick. Nice."
 WILLOW.DESCRIBE.OPALPRECIOUSLOLLIPOP = "Ooooh, shiny! I wonder what it'll do."
 
 WILLOW.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "Ooh, shiny! And apparently impossible to burn with."
+
+WILLOW.DESCRIBE.KYNO_CONTRIBUTORSSTATUE = "Some people actually deserve to be remembered."
+
+WILLOW.DESCRIBE.KYNO_SPATULA = "Good for flipping things. Even better for flipping things into the fire."
+WILLOW.DESCRIBE.KYNO_SPATULA_GOLD = "Ooh, shiny! I wonder if it can flip burning things."

@@ -1406,3 +1406,8 @@ WATHGRITHR.DESCRIBE.CATFISHSTICK = "A hearty catch, roasted over the flames!"
 WATHGRITHR.DESCRIBE.OPALPRECIOUSLOLLIPOP = "A mysterious sweet! What boon shall the gods bestow upon me?"
 
 WATHGRITHR.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "A fruit blessed by the gods!"
+
+WATHGRITHR.DESCRIBE.KYNO_CONTRIBUTORSSTATUE = "Their deeds shall echo through the ages!"
+
+WATHGRITHR.DESCRIBE.KYNO_SPATULA = "A strange weapon for battling breakfast!"
+WATHGRITHR.DESCRIBE.KYNO_SPATULA_GOLD = "A golden weapon for the grandest of feasts!"
