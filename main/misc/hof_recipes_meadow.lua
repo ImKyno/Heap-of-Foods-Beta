@@ -111,7 +111,7 @@ AddRecipe2("meadowislandtrader_foliage", {Ingredient("kyno_wheat", 1)}, TECH.LOS
 		description         = "foliage_m",
 		sg_state            = "give",
 		product             = "foliage",
-		atlas               = DefaultAtlas,
+		atlas               = _G.GetInventoryItemAtlas("foliage.tex"),
 		image               = "foliage.tex",
 	},
 	{"CRAFTING_STATION"}
@@ -127,7 +127,7 @@ AddRecipe2("meadowislandtrader_succulent_picked", {Ingredient("kelp", 1)}, TECH.
 		description         = "succulent_picked_m",
 		sg_state            = "give",
 		product             = "succulent_picked",
-		atlas               = DefaultAtlas,
+		atlas               = _G.GetInventoryItemAtlas("succulent_picked.tex"),
 		image               = "succulent_picked.tex",
 	},
 	{"CRAFTING_STATION"}
@@ -143,7 +143,7 @@ AddRecipe2("meadowislandtrader_barnacle", {Ingredient("fishmeat_small", 1)}, TEC
 		description         = "barnacle_m",
 		sg_state            = "give",
 		product             = "barnacle",
-		atlas               = DefaultAtlas1,
+		atlas               = _G.GetInventoryItemAtlas("barnacle.tex"),
 		image               = "barnacle.tex",
 	},
 	{"CRAFTING_STATION"}
@@ -159,7 +159,7 @@ AddRecipe2("meadowislandtrader_trinket_4", {Ingredient("goldnugget", 5)}, TECH.L
 		description         = "trinket_4_m",
 		sg_state            = "give",
 		product             = "trinket_4",
-		atlas               = DefaultAtlas3,
+		atlas               = _G.GetInventoryItemAtlas("trinket_4.tex"),
 		image               = "trinket_4.tex",
 	},
 	{"CRAFTING_STATION"}
@@ -175,7 +175,7 @@ AddRecipe2("meadowislandtrader_trinket_13", {Ingredient("goldnugget", 5)}, TECH.
 		description         = "trinket_13_m",
 		sg_state            = "give",
 		product             = "trinket_13",
-		atlas               = DefaultAtlas3,
+		atlas               = _G.GetInventoryItemAtlas("trinket_13.tex"),
 		image               = "trinket_13.tex",
 	},
 	{"CRAFTING_STATION"}
@@ -191,7 +191,7 @@ AddRecipe2("meadowislandtrader_tallbirdegg", {Ingredient("kyno_chicken_egg", 1)}
 		description         = "tallbirdegg_m",
 		sg_state            = "give",
 		product             = "tallbirdegg",
-		atlas               = DefaultAtlas,
+		atlas               = _G.GetInventoryItemAtlas("tallbirdegg.tex"),
 		image               = "tallbirdegg.tex",
 	},
 	{"CRAFTING_STATION"}
@@ -207,7 +207,7 @@ AddRecipe2("meadowislandtrader_butter", {Ingredient("butterflywings", 10)}, TECH
 		description         = "butter_m",
 		sg_state            = "give",
 		product             = "butter",
-		atlas               = DefaultAtlas,
+		atlas               = _G.GetInventoryItemAtlas("butter.tex"),
 		image               = "butter.tex",
 	},
 	{"CRAFTING_STATION"}
@@ -223,7 +223,7 @@ AddRecipe2("meadowislandtrader_mandrake", {Ingredient("glommerwings", 1)}, TECH.
 		description         = "mandrake_m",
 		sg_state            = "give",
 		product             = "mandrake",
-		atlas               = DefaultAtlas,
+		atlas               = _G.GetInventoryItemAtlas("mandrake.tex"),
 		image               = "mandrake.tex",
 	},
 	{"CRAFTING_STATION"}
@@ -239,7 +239,7 @@ AddRecipe2("meadowislandtrader_moon_cap", {Ingredient("kyno_white_cap", 1)}, TEC
 		description         = "moon_cap_m",
 		sg_state            = "give",
 		product             = "moon_cap",
-		atlas               = DefaultAtlas2,
+		atlas               = _G.GetInventoryItemAtlas("moon_cap.tex"),
 		image               = "moon_cap.tex",
 	},
 	{"CRAFTING_STATION"}
@@ -494,7 +494,7 @@ AddRecipe2("meadowislandtrader_oceanfish_small_6_inv", {Ingredient("red_cap", 4)
 		description         = "oceanfish_small_6_inv_m",
 		sg_state            = "give",
 		product             = "oceanfish_small_6_inv",
-		atlas               = DefaultAtlas2,
+		atlas               = _G.GetInventoryItemAtlas("oceanfish_small_6_inv.tex"),
 		image               = "oceanfish_small_6_inv.tex",
 	},
 	{"CRAFTING_STATION"}
@@ -510,7 +510,7 @@ AddRecipe2("meadowislandtrader_oceanfish_medium_8_inv", {Ingredient("bluegem", 8
 		description         = "oceanfish_medium_8_inv_m",
 		sg_state            = "give",
 		product             = "oceanfish_medium_8_inv",
-		atlas               = DefaultAtlas2,
+		atlas               = _G.GetInventoryItemAtlas("oceanfish_medium_8_inv.tex"),
 		image               = "oceanfish_medium_8_inv.tex",
 	},
 	{"CRAFTING_STATION"}
@@ -526,7 +526,7 @@ AddRecipe2("meadowislandtrader_oceanfish_small_7_inv", {Ingredient("plantmeat", 
 		description         = "oceanfish_small_7_inv_m",
 		sg_state            = "give",
 		product             = "oceanfish_small_7_inv",
-		atlas               = DefaultAtlas2,
+		atlas               = _G.GetInventoryItemAtlas("oceanfish_small_7_inv.tex"),
 		image               = "oceanfish_small_7_inv.tex",
 	},
 	{"CRAFTING_STATION"}
@@ -542,7 +542,7 @@ AddRecipe2("meadowislandtrader_oceanfish_small_8_inv", {Ingredient("redgem", 8)}
 		description         = "oceanfish_small_8_inv_m",
 		sg_state            = "give",
 		product             = "oceanfish_small_8_inv",
-		atlas               = DefaultAtlas2,
+		atlas               = _G.GetInventoryItemAtlas("oceanfish_small_8_inv.tex"),
 		image               = "oceanfish_small_8_inv.tex",
 	},
 	{"CRAFTING_STATION"}

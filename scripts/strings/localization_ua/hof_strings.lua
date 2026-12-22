@@ -617,7 +617,7 @@ STRINGS.MEADOWISLANDTRADER_OUTOFSTOCK =
 	"Слухай, друже, мені потрібен час, щоб поповнити запаси.",
 }
 
-STRINGS.MEADOWISLANDTRADER_OUTOFSTOCKTRADES = 
+STRINGS.MEADOWISLANDTRADER_OUTOFSTOCK_FROMTRADES = 
 {
 	"Ти обібрав мене до нитки! Дай мені хвилинку, щоб підвезли товар.",
 	"Це все, що я маю! Заходь пізніше.",
@@ -727,7 +727,7 @@ STRINGS.DECIDUOUSFORESTTRADER_OUTOFSTOCK =
 	"МОЯ ТРЕБА ЧАС, ЩОБ ПОПОВНИТИ ЗАПАСИ",
 }
 
-STRINGS.DECIDUOUSFORESTTRADER_OUTOFSTOCKTRADES =
+STRINGS.DECIDUOUSFORESTTRADER_OUTOFSTOCK_FROMTRADES =
 {
 	"ТИ МЕНЕ ОБІБРАТИ ДО НИТКИ! ТРЕБА ЧАС НА НОВЕ БАРАХЛО!",
 	"ЦЕ ВСЕ НА СЬОГОДНІ, ПРИХОДЬ ПІЗНІШЕ!",

@@ -43,7 +43,7 @@ This is an intermission update that brings some new content, quality of life imp
 
 Nocturnal birds can now be found during the night and will fly away at dawn. When caged they will sleep during the day and dusk.
 
-󰀌 Mod Version: 8.1-B
+󰀌 Mod Version: 8.2-B
 󰀧 Update: Heap of Foods 6th Anniversary
 ]],
 		zh  =
@@ -58,7 +58,7 @@ Nocturnal birds can now be found during the night and will fly away at dawn. Whe
 
 夜行鸟现在可以在夜间找到，并会在黎明时飞走。被关在鸟笼中时，它们会在白天和黄昏时睡觉。
 
-󰀌 Mod 版本： 8.1-B
+󰀌 Mod 版本： 8.2-B
 󰀧 更新内容： "更多料理六周年"
 ]],
 		zht =
@@ -73,7 +73,7 @@ Nocturnal birds can now be found during the night and will fly away at dawn. Whe
 
 夜行鳥現在可以在夜間找到，並會在黎明時飛走。被關在鳥籠中時，牠們會在白天和黃昏時睡覺。
 
-󰀌 Mod 版本： 8.1-B
+󰀌 Mod 版本： 8.2-B
 󰀧 更新內容： 食物堆積六週年
 ]],
 		pt  =
@@ -88,7 +88,7 @@ Esta é uma atualização de intermissão que traz novos conteúdos, melhorias d
 
 Pássaros noturnos agora podem ser encontrados durante a noite e voarão para longe ao amanhecer. Quando estiverem em gaiolas, eles dormirão durante o dia e ao anoitecer.
 
-󰀌 Versão do Mod: 8.1-B
+󰀌 Versão do Mod: 8.2-B
 󰀧 Atualização: 6º Aniversário do Amontoado de Comidas
 ]],
 		pl  =
@@ -103,7 +103,7 @@ Jest to aktualizacja przejściowa, która wprowadza nową zawartość, usprawnie
 
 Nocne ptaki można teraz spotkać w nocy i odlatują one o świcie. Zamknięte w klatkach będą spać w ciągu dnia oraz o zmierzchu.
 
-󰀌 Wersja Moda: 8.1-B
+󰀌 Wersja Moda: 8.2-B
 󰀧 Aktualizacja: 6. rocznica Stos jedzenia
 ]],
 		es  =
@@ -118,7 +118,7 @@ Esta es una actualización de transición que trae nuevo contenido, mejoras de c
 
 Ahora se pueden encontrar aves nocturnas durante la noche, y volarán al amanecer. Cuando estén enjauladas, dormirán durante el día y al anochecer.
 
-󰀌 Versión del Mod: 8.1-B
+󰀌 Versión del Mod: 8.2-B
 󰀧 Actualización: Montón de Alimentos 6º Aniversario
 ]],
 		vi  =
@@ -133,7 +133,7 @@ Ahora se pueden encontrar aves nocturnas durante la noche, y volarán al amanece
 
 Các loài chim sống về đêm giờ đây có thể được tìm thấy vào ban đêm và sẽ bay đi khi bình minh. Khi được nhốt trong lồng, chúng sẽ ngủ vào ban ngày và lúc chạng vạng.
 
-󰀌 Phiên bản Mod: 8.1-B
+󰀌 Phiên bản Mod: 8.2-B
 󰀧 Cập nhật: Kỷ niệm 6 năm Vua Đầu Bếp
 ]],
 		kr =
@@ -148,7 +148,7 @@ Các loài chim sống về đêm giờ đây có thể được tìm thấy và
 
 이제 밤에 야행성 새를 만날 수 있으며, 새벽이 되면 날아가 버립니다. 새장에 가두면 낮과 해질녘에 잠을 잡니다.
 
-󰀌 Mod Version: 8.1-B
+󰀌 Mod Version: 8.2-B
 󰀧 Update: 풍족한 요리 6주년
 ]],
 		ua =
@@ -163,7 +163,7 @@ Các loài chim sống về đêm giờ đây có thể được tìm thấy và
 
 Тепер уночі можна зустріти нічних птахів; на світанку вони відлітають. Якщо такого птаха посадити в клітку, він спатиме вдень і в сутінках.
 
-Версія моду: 8.1-B
+Версія моду: 8.2-B
 Оновлення: 6-та річниця Купа Їжі
 ]],
 	},
@@ -2132,7 +2132,7 @@ Các loài chim sống về đêm giờ đây có thể được tìm thấy và
 }
 
 name                         = ChooseTranslationTable(STRINGS.NAME)
-version                      = "8.1-B"
+version                      = "8.2-B"
 
 description                  = ChooseTranslationTable(STRINGS.DESCRIPTION)
 

@@ -201,7 +201,9 @@ local function PlayerPostInit(inst)
 	inst:ListenForEvent("ms_closepopups", OnClosePopups)
 
 	inst:ListenForEvent("unlockrecipe", function(inst, data)
-		OnGiveSpatulaTag(inst, data.recipe)
+		if data ~= nil and data.recipe ~= nil then
+			OnGiveSpatulaTag(inst, data.recipe)
+		end
 	end)
 end
 

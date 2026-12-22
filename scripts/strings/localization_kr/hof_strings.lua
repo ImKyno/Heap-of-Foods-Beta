@@ -622,7 +622,7 @@ STRINGS.MEADOWISLANDTRADER_OUTOFSTOCK =
 	"이보게 친구, 물건을 다시 채워 넣을 시간이 좀 필요하네.",
 }
 
-STRINGS.MEADOWISLANDTRADER_OUTOFSTOCKTRADES =
+STRINGS.MEADOWISLANDTRADER_OUTOFSTOCK_FROMTRADES =
 {
 	"내 물건을 아주 다 털어갔구만! 다시 채워 넣을 시간이 필요하네.",
 	"가진 건 그게 전부라네! 나중에 다시 오게나.",
@@ -732,7 +732,7 @@ STRINGS.DECIDUOUSFORESTTRADER_OUTOFSTOCK =
 	"나 물건 다시 채울 시간 필요하다",
 }
 
-STRINGS.DECIDUOUSFORESTTRADER_OUTOFSTOCKTRADES =
+STRINGS.DECIDUOUSFORESTTRADER_OUTOFSTOCK_FROMTRADES =
 {
 	"너 나 싹 쓸어갔다! 물건 더 가져올 시간 필요하다!",
 	"지금은 그게 전부다, 나중에 다시 와라!",

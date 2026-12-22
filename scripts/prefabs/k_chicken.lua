@@ -396,6 +396,8 @@ local function chicken_wild()
 
 	inst:DoTaskInTime(0, SetHome)
 
+	inst:ListenForEvent("ondropped", SetHome)
+
 	return inst
 end
 

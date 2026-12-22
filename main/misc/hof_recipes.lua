@@ -193,7 +193,7 @@ AddRecipe2("kyno_flour", {Ingredient("kyno_wheat", 2)}, TECH.MEALING_ONE,
 		actionstr           = "MEALGRINDER",
 		hint_msg            = "NEEDSMEALING",
 		numtogive           = 3,
-		atlas               = DefaultAtlas,
+		atlas               = _G.GetInventoryItemAtlas("quagmire_flour.tex"),
 		image               = "quagmire_flour.tex",
 	},
 	{"CRAFTING_STATION"}
@@ -206,7 +206,7 @@ AddRecipe2("kyno_spotspice", {Ingredient("kyno_spotspice_leaf", 2)}, TECH.MEALIN
 		actionstr           = "MEALGRINDER",
 		hint_msg            = "NEEDSMEALING",
 		numtogive           = 3,
-		atlas               = DefaultAtlas,
+		atlas               = _G.GetInventoryItemAtlas("quagmire_spotspice_ground.tex"),
 		image               = "quagmire_spotspice_ground.tex",
 	},
 	{"CRAFTING_STATION"}
@@ -219,7 +219,7 @@ AddRecipe2("kyno_salt", {Ingredient("saltrock", 2)}, TECH.MEALING_ONE,
 		actionstr           = "MEALGRINDER",
 		hint_msg            = "NEEDSMEALING",
 		numtogive           = 3,
-		atlas               = DefaultAtlas,
+		atlas               = _G.GetInventoryItemAtlas("quagmire_salt.tex"),
 		image               = "quagmire_salt.tex",
 	},
 	{"CRAFTING_STATION"}
@@ -232,7 +232,7 @@ AddRecipe2("kyno_bacon", {Ingredient("smallmeat", 1)}, TECH.MEALING_ONE,
 		actionstr           = "MEALGRINDER",
 		hint_msg            = "NEEDSMEALING",
 		numtogive           = 2,
-		atlas               = DefaultAtlas,
+		atlas               = _G.GetInventoryItemAtlas("quagmire_smallmeat.tex"),
 		image               = "quagmire_smallmeat.tex",
 	},
 	{"CRAFTING_STATION"}
@@ -362,7 +362,7 @@ AddRecipe2("slow_farmplot", {Ingredient("cutgrass", 8), Ingredient("poop", 4), I
 		placer              = "slow_farmplot_placer",
 		min_spacing         = 3,
 		hint_msg            = "NEEDSMEADOWSHOP",
-		atlas               = DefaultAtlas,
+		atlas               = _G.GetInventoryItemAtlas("slow_farmplot.tex"),
 		image               = "slow_farmplot.tex",
 	},
 	{"GARDENING", "STRUCTURES"}
@@ -373,7 +373,7 @@ AddRecipe2("fast_farmplot", {Ingredient("cutgrass", 10), Ingredient("poop", 6), 
 		placer              = "fast_farmplot_placer",
 		min_spacing         = 3,
 		hint_msg            = "NEEDSMEADOWSHOP",
-		atlas               = DefaultAtlas,
+		atlas               = _G.GetInventoryItemAtlas("fast_farmplot.tex"),
 		image               = "fast_farmplot.tex",
 	},
 	{"GARDENING", "STRUCTURES"}
@@ -480,7 +480,7 @@ AddRecipe2("hermitshop_kyno_malbatrossfood_blueprint", {Ingredient("messagebottl
 		description         = "kyno_malbatrossfood_blueprint",
 		sg_state            = "give",
 		product             = "kyno_malbatrossfood_blueprint",
-		atlas               = DefaultAtlas,
+		atlas               = _G.GetInventoryItemAtlas("blueprint_rare.tex"),
 		image               = "blueprint_rare.tex",
 	},
 	{"CRAFTING_STATION"}
@@ -512,7 +512,7 @@ AddCharacterRecipe("potatosack2", {Ingredient("cutgrass", 4), Ingredient("papyru
 	{
 		builder_tag         = "strongman",
 		product             = "potatosack",
-		atlas               = DefaultAtlas3,
+		atlas               = _G.GetInventoryItemAtlas("potato_sack_full.tex"),
 		image               = "potato_sack_full.tex",
 	},
 	{"CONTAINERS", "COOKING"}
@@ -553,7 +553,7 @@ AddCharacterRecipe("kyno_book_gardening", {Ingredient("book_horticulture_upgrade
 		product             = "kyno_book_gardening",
 		description         = "kyno_book_gardening",
 		builder_tag         = "bookbuilder",
-		atlas               = DefaultAtlas1,
+		atlas               = _G.GetInventoryItemAtlas("book_gardening.tex"),
 		image               = "book_gardening.tex",
 	}
 )
@@ -565,7 +565,7 @@ AddCharacterRecipe("transmute_red_cap", {Ingredient("green_cap", 1)}, TECH.NONE,
 		numtogive           = 2,
 		description         = "transmute_red_cap",
 		builder_skill       = "wilson_alchemy_1",
-		atlas               = DefaultAtlas,
+		atlas               = _G.GetInventoryItemAtlas("red_cap.tex"),
 		image               = "red_cap.tex",
 	}
 )
@@ -575,7 +575,7 @@ AddCharacterRecipe("transmute_green_cap", {Ingredient("red_cap", 3)}, TECH.NONE,
 		product             = "green_cap",
 		description         = "transmute_green_cap",
 		builder_skill       = "wilson_alchemy_1",
-		atlas               = DefaultAtlas,
+		atlas               = _G.GetInventoryItemAtlas("green_cap.tex"),
 		image               = "green_cap.tex",
 	}
 )
@@ -585,7 +585,7 @@ AddCharacterRecipe("transmute_succulent", {Ingredient("foliage", 1)}, TECH.NONE,
 		product             = "succulent_picked",
 		description         = "transmute_succulent",
 		builder_skill       = "wilson_alchemy_1",
-		atlas               = DefaultAtlas,
+		atlas               = _G.GetInventoryItemAtlas("succulent_picked.tex"),
 		image               = "succulent_picked.tex",
 	}
 )
@@ -595,7 +595,7 @@ AddCharacterRecipe("transmute_foliage", {Ingredient("succulent_picked", 1)}, TEC
 		product             = "foliage",
 		description         = "transmute_foliage",
 		builder_skill       = "wilson_alchemy_1",
-		atlas               = DefaultAtlas,
+		atlas               = _G.GetInventoryItemAtlas("foliage.tex"),
 		image               = "foliage.tex",
 	}
 )
@@ -606,7 +606,7 @@ AddCharacterRecipe("transmute_blue_cap", {Ingredient("moon_cap", 1)}, TECH.NONE,
 		numtogive           = 2,
 		description         = "transmute_blue_cap",
 		builder_skill       = "wilson_alchemy_9",
-		atlas               = DefaultAtlas,
+		atlas               = _G.GetInventoryItemAtlas("blue_cap.tex"),
 		image               = "blue_cap.tex",
 	}
 )
@@ -616,7 +616,7 @@ AddCharacterRecipe("transmute_moon_cap", {Ingredient("blue_cap", 3)}, TECH.NONE,
 		product             = "moon_cap",
 		description         = "transmute_moon_cap",
 		builder_skill       = "wilson_alchemy_9",
-		atlas               = DefaultAtlas2,
+		atlas               = _G.GetInventoryItemAtlas("moon_cap.tex"),
 		image               = "moon_cap.tex",
 	}
 )
@@ -662,7 +662,7 @@ AddCharacterRecipe("transmute_berries", {Ingredient("berries_juicy", 1)}, TECH.N
 		numtogive           = 2,
 		description         = "transmute_berries",
 		builder_skill       = "wilson_alchemy_4",
-		atlas               = DefaultAtlas,
+		atlas               = _G.GetInventoryItemAtlas("berries.tex"),
 		image               = "berries.tex",
 	}
 )
@@ -672,7 +672,7 @@ AddCharacterRecipe("transmute_berries_juicy", {Ingredient("berries", 3)}, TECH.N
 		product             = "berries_juicy",
 		description         = "transmute_berries_juicy",
 		builder_skill       = "wilson_alchemy_4",
-		atlas               = DefaultAtlas,
+		atlas               = _G.GetInventoryItemAtlas("berries_juicy.tex"),
 		image               = "berries_juicy.tex",
 	}
 )
@@ -682,7 +682,7 @@ AddCharacterRecipe("transmute_fishmeat", {Ingredient("fishmeat_small", 3)}, TECH
 		product             = "fishmeat",
 		description         = "transmute_fishmeat",
 		builder_skill       = "wilson_alchemy_4",
-		atlas               = DefaultAtlas2,
+		atlas               = _G.GetInventoryItemAtlas("fishmeat.tex"),
 		image               = "fishmeat.tex",
 	}
 )
@@ -693,7 +693,7 @@ AddCharacterRecipe("transmute_fishmeat_small", {Ingredient("fishmeat", 1)}, TECH
 		numtogive           = 2,
 		description         = "transmute_fishmeat_small",
 		builder_skill       = "wilson_alchemy_4",
-		atlas               = DefaultAtlas2,
+		atlas               = _G.GetInventoryItemAtlas("fishmeat_small.tex"),
 		image               = "fishmeat_small.tex",
 	}
 )
@@ -703,7 +703,7 @@ AddCharacterRecipe("transmute_fossil_piece", {Ingredient("kyno_worm_bone", 3)}, 
 		product             = "fossil_piece",
 		description         = "transmute_fossil_piece",
 		builder_skill       = "wilson_alchemy_10",
-		atlas               = DefaultAtlas,
+		atlas               = _G.GetInventoryItemAtlas("fossil_piece.tex"),
 		image               = "fossil_piece.tex",
 	}
 )
@@ -755,7 +755,7 @@ if HOF_WARLYMEALGRINDER then
 			product             = "kyno_flour",
 			builder_tag         = "professionalchef",
 			numtogive           = 3,
-			atlas               = DefaultAtlas,
+			atlas               = _G.GetInventoryItemAtlas("quagmire_flour.tex"),
 			image               = "quagmire_flour.tex",
 		},
 		{"CRAFTING_STATION"}
@@ -769,7 +769,7 @@ if HOF_WARLYMEALGRINDER then
 			product             = "kyno_spotspice",
 			builder_tag         = "professionalchef",
 			numtogive           = 3,
-			atlas               = DefaultAtlas,
+			atlas               = _G.GetInventoryItemAtlas("quagmire_spotspice_ground.tex"),
 			image               = "quagmire_spotspice_ground.tex",
 		},
 		{"CRAFTING_STATION"}
@@ -783,7 +783,7 @@ if HOF_WARLYMEALGRINDER then
 			product             = "kyno_salt",
 			builder_tag         = "professionalchef",
 			numtogive           = 3,
-			atlas               = DefaultAtlas,
+			atlas               = _G.GetInventoryItemAtlas("quagmire_salt.tex"),
 			image               = "quagmire_salt.tex",
 		},
 		{"CRAFTING_STATION"}
@@ -797,7 +797,7 @@ if HOF_WARLYMEALGRINDER then
 			product             = "kyno_bacon",
 			builder_tag         = "professionalchef",
 			numtogive           = 2,
-			atlas               = DefaultAtlas,
+			atlas               = _G.GetInventoryItemAtlas("quagmire_smallmeat.tex"),
 			image               = "quagmire_smallmeat.tex",
 		},
 		{"CRAFTING_STATION"}

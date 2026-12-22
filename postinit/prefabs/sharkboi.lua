@@ -7,55 +7,57 @@ local function SharkBoiPostInit(inst)
 	end
 
 	local function OnGiveSpecialRewards(inst)
-		if sharkboi_rewards then
+		if inst.components.trader == nil or inst.components.trader.sharkboi_rewards then
 			return
 		end
 
-		local sharkboi_rewards = true
+		if inst.components.trader ~= nil then
+			inst.components.trader.sharkboi_rewards = true
 
-		local _test = inst.components.trader.test
+			local _test = inst.components.trader.test
 
-		inst.components.trader:SetAcceptTest(function(inst, item, giver, ...)
-			if item:HasTag("sharkboifood") then
-				return not inst.sunkenchestgiven
-			end
-
-			if inst.stock ~= nil and inst.stock > 0 then
-				return inst.pendingreward == nil and item:HasTag("oceanfish") and item.components.weighable ~= nil
-				and item.components.weighable:GetWeight() >= TUNING.KYNO_SHARKBOI_FISH_WEIGHT_THRESHOLD
-			end
-
-			return _test ~= nil and _test(inst, item, giver, ...) or false
-		end)
-
-		local _onaccept = inst.components.trader.onaccept
-
-		inst.components.trader.onaccept = function(inst, giver, item, ...)
-			if item:HasTag("sharkboifood") then
-				if not inst.sunkenchestgiven then
-					local chest = _G.SpawnPrefab("sunkenchest")
-
-					if chest ~= nil then
-						local x, y, z = inst.Transform:GetWorldPosition()
-						chest.Transform:SetPosition(x, y, z)
-
-						chest:AddComponent("scenariorunner")
-						chest.components.scenariorunner:SetScript("sunkenchest_sharkboi")
-						chest.components.scenariorunner:Run()
-
-						_G.LaunchAt(chest, inst, giver, 2, 2, 2.25)
-
-						inst.SoundEmitter:PlaySound("dontstarve/wilson/equip_item_gold")
-					end
-
-					inst.sunkenchestgiven = true
+			inst.components.trader:SetAcceptTest(function(inst, item, giver, ...)
+				if item:HasTag("sharkboifood") then
+					return not inst.sunkenchestgiven
 				end
 
-				return
-			end
+				if inst.stock ~= nil and inst.stock > 0 then
+					return inst.pendingreward == nil and item:HasTag("oceanfish") and item.components.weighable ~= nil
+					and item.components.weighable:GetWeight() >= TUNING.KYNO_SHARKBOI_FISH_WEIGHT_THRESHOLD
+				end
 
-			if _onaccept ~= nil then
-				_onaccept(inst, giver, item, ...)
+				return _test ~= nil and _test(inst, item, giver, ...) or false
+			end)
+
+			local _onaccept = inst.components.trader.onaccept
+
+			inst.components.trader.onaccept = function(inst, giver, item, ...)
+				if item:HasTag("sharkboifood") then
+					if not inst.sunkenchestgiven then
+						local chest = _G.SpawnPrefab("sunkenchest")
+
+						if chest ~= nil then
+							local x, y, z = inst.Transform:GetWorldPosition()
+							chest.Transform:SetPosition(x, y, z)
+
+							chest:AddComponent("scenariorunner")
+							chest.components.scenariorunner:SetScript("sunkenchest_sharkboi")
+							chest.components.scenariorunner:Run()
+
+							_G.LaunchAt(chest, inst, giver, 2, 2, 2.25)
+
+							inst.SoundEmitter:PlaySound("dontstarve/wilson/equip_item_gold")
+						end
+
+						inst.sunkenchestgiven = true
+					end
+
+					return
+				end
+
+				if _onaccept ~= nil then
+					_onaccept(inst, giver, item, ...)
+				end
 			end
 		end
 	end
