@@ -2,6 +2,7 @@ local assets =
 {
 	Asset("ANIM", "anim/jawsbreaker.zip"),
 	Asset("ANIM", "anim/swap_jawsbreaker.zip"),
+	Asset("ANIM", "anim/jawsbreaker_ornament.zip"),
 
 	Asset("IMAGE", "images/inventoryimages/hof_inventoryimages.tex"),
 	Asset("ATLAS", "images/inventoryimages/hof_inventoryimages.xml"),
@@ -135,6 +136,7 @@ local function fn()
 	inst:AddTag("luckyitem")
 	inst:AddTag("marinefood")
 	inst:AddTag("jawsbreaker")
+	inst:AddTag("winter_ornament")
 	inst:AddTag("allow_action_on_impassable")
 	inst:AddTag("itemshowcaser_valid")
 	inst:AddTag("dailyrecipe_sign_valid")
@@ -144,7 +146,10 @@ local function fn()
 	if not TheWorld.ismastersim then
 		return inst
 	end
-	
+
+	inst.winter_ornamentid = "jawsbreaker"
+	inst.winter_ornament_build = "jawsbreaker_ornament"
+
 	inst:AddComponent("locomotor")
 	inst:AddComponent("inspectable")
 	inst:AddComponent("inventoryitem")

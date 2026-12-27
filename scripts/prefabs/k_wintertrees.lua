@@ -162,6 +162,16 @@ local function IsLightOn(inst)
 	return inst.Light:IsEnabled()
 end
 
+local function OverrideDecorSymbol(inst, slot, item, symbol)
+	local skin_build = item:GetSkinBuild()
+
+	if skin_build ~= nil then
+		inst.AnimState:OverrideSkinSymbol("plain"..slot, skin_build, symbol)
+	else
+		inst.AnimState:OverrideSymbol("plain"..slot, item.winter_ornament_build or "winter_ornaments", symbol)
+	end
+end
+
 local function UpdateLights(inst, light)
 	local was_on = IsLightOn(inst)
 	local batteries = inst.forceoff ~= true and inst.components.container:FindItems( function(item) return item:HasTag("lightbattery") end ) or {}
@@ -180,8 +190,7 @@ local function UpdateLights(inst, light)
 		local slot = inst.components.container:GetItemSlot(light)
 		
 		if slot ~= nil then
-			inst.AnimState:OverrideSymbol("plain"..slot, light.winter_ornament_build or "winter_ornaments", 
-			light.winter_ornamentid..(light.ornamentlighton and "_on" or "_off"))
+			OverrideDecorSymbol(inst, slot, light, light.winter_ornamentid..(light.ornamentlighton and "_on" or "_off"))
 		end
 	end
 
@@ -209,7 +218,7 @@ end
 
 local function DoTreeWind(inst)
 	for _, v in pairs(inst.ornamentfx) do
-		v:DoTreeWind()
+		v:dowind()
 	end
 	
 	inst.windtask = inst:DoTaskInTime(6 + math.random() * 4, DoTreeWind)
@@ -288,7 +297,7 @@ local function AddDecor(inst, data)
 				if data.item.ornamentlighton ~= nil then
 					UpdateLights(inst, data.item)
 				else
-					inst.AnimState:OverrideSymbol("plain"..data.slot, data.item.winter_ornament_build or "winter_ornaments", data.item.winter_ornamentid)
+					OverrideDecorSymbol(inst, data.slot, data.item, data.item.winter_ornamentid)
 				end
 				
 				inst.SoundEmitter:PlaySound("hookline_2/characters/hermit/house/decor/stocking_place")
@@ -299,10 +308,22 @@ end
 
 local function RefreshDecor(inst, item)
 	local slot = inst.components.container:GetItemSlot(item)
-	
-	if slot and inst.ornamentfx[slot] then
-		inst.ornamentfx[slot]:Remove()
-		inst.ornamentfx[slot] = AttachFxToSlot(inst, slot, item:CloneAsFx())
+
+	if not slot then
+		return
+	end
+
+	if item:HasTag("hermithouse_ornament") then
+		if inst.ornamentfx[slot] then
+			inst.ornamentfx[slot]:Remove()
+			inst.ornamentfx[slot] = AttachFxToSlot(inst, slot, item:CloneAsFx())
+		end
+	elseif item.winter_ornamentid then
+		if item.ornamentlighton ~= nil then
+			UpdateLights(inst, item)
+		else
+			OverrideDecorSymbol(inst, slot, item, item.winter_ornamentid)
+		end
 	end
 end
 
@@ -374,30 +395,25 @@ local function DoGifting(inst)
 			for _, player in ipairs(players) do
 				local loot = {}
 
-				if player.components.wintertreegiftable ~= nil --[[and player.components.wintertreegiftable:GetDaysSinceLastGift() >= 4]] then
+				if player.components.wintertreegiftable ~= nil
+				and player.components.wintertreegiftable:GetDaysSinceLastGift() >= 4 then
 					player.components.wintertreegiftable:OnGiftGiven()
-					
-					--[[
-					table.insert(loot, { prefab = "winter_food".. math.random(NUM_WINTERFOOD), stack = math.random(3) + (fully_decorated and 3 or 0)})
-					table.insert(loot, { prefab = not fully_decorated and GetRandomBasicWinterOrnament()
-					or math.random() < 0.5 and GetRandomFancyWinterOrnament()
-					or GetRandomFestivalEventWinterOrnament() })
-
-					table.insert(loot, { prefab = weighted_random_choice(TUNING.KYNO_WINTERTREE_GIFT1) })
-
-					if fully_decorated then
-						table.insert(loot, { prefab = weighted_random_choice(TUNING.KYNO_WINTERTREE_GIFT2) })
-						table.insert(loot, { prefab = weighted_random_choice(TUNING.KYNO_WINTERTREE_GIFT3) }) -- Some festive foods.
-					else
-						table.insert(loot, { prefab = PickRandomTrinket() })
-					end
-					]]--
 
 					loot = GetNiceHofWinterTreeGiftLoot(fully_decorated)
+
+					inst.components.container:ForEachItem(function(item)
+						if item:HasTag("winter_stocking") and item.MakeNiceLoot then
+							item:MakeNiceLoot(fully_decorated)
+						end
+					end)
 				else
-					-- table.insert(loot, { prefab = "winter_food".. math.random(NUM_WINTERFOOD), stack = math.random(3) })
-					-- table.insert(loot, { prefab = "charcoal" })
 					loot = GetHofNaughtyWinterTreeGiftLoot()
+
+					inst.components.container:ForEachItem(function(item)
+						if item:HasTag("winter_stocking") and item.MakeNaughtyLoot then
+							item:MakeNaughtyLoot()
+						end
+					end)
 				end
 
 				local items = {}
@@ -715,7 +731,7 @@ local function OnEntityWake(inst)
 	QueueGifting(inst)
 	
 	if inst.ornamentfx and next(inst.ornamentfx) then
-		StartWind(inst)
+		StartTreeWind(inst)
 	end
 end
 
@@ -955,7 +971,9 @@ local function AddHofWinterTree(treetype)
 		end
 		
 		MakeHauntableWork(inst)
+
 		MakeSnowCovered(inst)
+
 		MakeMediumBurnable(inst, nil, nil, true)
 		MakeMediumPropagator(inst)
 		inst.components.burnable:SetOnBurntFn(OnBurnt)
@@ -963,6 +981,7 @@ local function AddHofWinterTree(treetype)
 		inst:ListenForEvent("itemget", AddDecor)
 		inst:ListenForEvent("itemlose", RemoveDecor)
 		inst:ListenForEvent("updatelight", UpdateLights)
+
 		inst.RefreshDecor = RefreshDecor
 
 		inst.OnEntitySleep = OnEntitySleep

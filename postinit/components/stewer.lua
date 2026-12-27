@@ -29,7 +29,7 @@ AddComponentPostInit("stewer", function(self)
 	local _StartCooking = self.StartCooking
 
 	self.StartCooking = function(self, doer, ...)
-		local _cooktimemult = self.cooktimemult
+		local _cooktimemult = self.cooktimemult or 1
 		local tool_mult = GetToolCookTimeMult(doer)
 
 		self.cooktimemult = _cooktimemult * tool_mult
@@ -111,10 +111,8 @@ AddComponentPostInit("stewer", function(self)
 		local result = _Harvest(self, harvester, ...)
 
 		if result and product_prefab then
-			local loot = _G.SpawnPrefab(product_prefab)
-
-			if loot and not TUNING.HOFBIRTHDAY_BLOCKED_RECIPES[loot.prefab] and
-			_G.IsSpecialEventActive(_G.SPECIAL_EVENTS.HOFBIRTHDAY) and math.random() <= TUNING.HOFBIRTHDAY_CHEER_CHANCE then
+			if not TUNING.HOFBIRTHDAY_BLOCKED_RECIPES[product_prefab]
+			and _G.IsSpecialEventActive(_G.SPECIAL_EVENTS.HOFBIRTHDAY) and math.random() <= TUNING.HOFBIRTHDAY_CHEER_CHANCE then
 				local cheer = _G.SpawnPrefab("kyno_hofbirthday_cheer")
 				_G.LaunchAt(cheer, self.inst, nil, 1, 1)
 			end

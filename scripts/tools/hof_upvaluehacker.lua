@@ -67,7 +67,7 @@ Example 3: Local variables in components
 Good luck and happy upvalue hacking!
 ]]
 
-UpvalueHacker = {}
+local UpvalueHacker = {}
 
 local function GetUpvalueHelper(fn, name)
 	local i = 1
