@@ -35,6 +35,10 @@ local INTENSITY = 0.65
 local SWIMMING_COLLISION_MASK = COLLISION.GROUND + COLLISION.LAND_OCEAN_LIMITS + COLLISION.OBSTACLES + COLLISION.SMALLOBSTACLES
 
 local function SwapColor(inst, light)
+	if TheWorld.ismastersim and inst:IsAsleep() then
+		return
+	end
+
 	if inst.ispink then
 		inst.ispink = false
 		inst.isgreen = true

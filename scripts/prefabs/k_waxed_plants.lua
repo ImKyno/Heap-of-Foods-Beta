@@ -37,7 +37,7 @@ local function CoffeeBush_GetAnimFn(inst)
 	
     if (inst.components.pickable ~= nil and inst.components.pickable:IsBarren()) or 
 	(inst.components.witherable ~= nil and inst.components.witherable:IsWithered()) then
-        return "idle_dead"
+        return "dead"
     end
 	
 	return "picked"
@@ -402,8 +402,8 @@ local ret =
 {	
 	WAXED_PLANTS.CreateWaxedPlant({
 		prefab          = "kyno_coffeebush",
-		bank            = "coffeebush",
-		build           = "coffeebush",
+		bank            = "kyno_coffeebush",
+		build           = "kyno_coffeebush",
 		anim            = "idle",
 		minimapicon2    = "kyno_coffeebush",
 		action          = "DIG",

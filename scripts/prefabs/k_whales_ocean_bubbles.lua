@@ -142,7 +142,7 @@ local function fxfn()
 	inst:AddTag("NOCLICK")
 	inst:AddTag("ignorewalkableplatforms")
 	
-	inst.SoundEmitter:PlaySound("hof_sounds/common/oceanhunt/bubbles_trail_pop")
+	inst.SoundEmitter:PlaySound("hof_sounds/common/oceanhunt/bubble_trail_pop")
 
 	return inst
 end

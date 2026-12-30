@@ -62,7 +62,7 @@ local states =
 		tags = {"canrotate", "prefish", "fishing", "busy", "noelectrocute"},
 		onenter = function(inst)
 			inst.components.locomotor:Stop()
-			inst.AnimState:PlayAnimation("fish_pre")
+			inst.AnimState:PlayAnimation("kyno_fish_pre")
 		end,
 
 		events =
@@ -79,7 +79,7 @@ local states =
 		tags = {"canrotate", "fishing", "busy", "noelectrocute"},
 
 		onenter = function(inst)
-			inst.AnimState:PlayAnimation("fish_loop", true)
+			inst.AnimState:PlayAnimation("kyno_fish_loop", true)
 			inst.components.fishingrod:WaitForFish()
 		end,
 
@@ -94,8 +94,8 @@ local states =
 		name = "fishing_pst",
 		tags = {"canrotate", "fishing", "busy", "noelectrocute"},
 		onenter = function(inst)
-			-- inst.AnimState:PushAnimation("fish_loop", true)
-			inst.AnimState:PlayAnimation("fish_pst")
+			-- inst.AnimState:PushAnimation("kyno_fish_loop", true)
+			inst.AnimState:PlayAnimation("kyno_fish_pst")
 		end,
 
 		events =
@@ -108,7 +108,7 @@ local states =
 		name = "fishing_nibble",
 		tags = {"canrotate", "fishing", "nibble", "busy", "noelectrocute"},
 		onenter = function(inst)
-			inst.AnimState:PushAnimation("fish_loop", true)
+			inst.AnimState:PushAnimation("kyno_fish_loop", true)
 			if inst.components.fishingrod.target.components.fishable.fishleft > 0 then
 				inst.components.fishingrod:Hook()
 			else
@@ -146,7 +146,7 @@ local states =
 		name = "catchfish",
 		tags = {"canrotate", "fishing", "catchfish", "busy", "noelectrocute"},
 		onenter = function(inst, build)
-			inst.AnimState:PlayAnimation("fishcatch")
+			inst.AnimState:PlayAnimation("kyno_fishcatch")
 			inst.AnimState:OverrideSymbol("fish01", build, "fish01")
 		end,
 

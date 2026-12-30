@@ -126,7 +126,7 @@ table.insert(corpse_defs.CORPSE_DEFS,
 {
 	creature = "kyno_meadowisland_mermfisher",
 	bank = "pigman",
-	build = "merm_fisherman_build",
+	build = "kyno_meadowisland_mermfisher_build",
 	sg = "SGmeadowmermfisher",
 
 	faces = corpse_defs.FACES.FOUR,

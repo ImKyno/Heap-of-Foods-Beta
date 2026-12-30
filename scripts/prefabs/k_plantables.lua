@@ -267,8 +267,8 @@ local plantables =
 	-- Coffee Bush
 	{
 		name           = "kyno_coffeebush",
-		bank           = "coffeebush",
-		build          = "coffeebush",
+		bank           = "kyno_coffeebush",
+		build          = "kyno_coffeebush",
 		tags           = {"coffeebush", "coffeeplant"},
 		inventoryimage = "dug_kyno_coffeebush",
 		deploymode     = DEPLOYMODE.CUSTOM,

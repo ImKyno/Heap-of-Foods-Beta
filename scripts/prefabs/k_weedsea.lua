@@ -2,7 +2,7 @@ require("worldsettingsutil")
 
 local assets =
 {
-    Asset("ANIM", "anim/seaweed.zip"),
+    Asset("ANIM", "anim/kyno_seaweeds.zip"),
 	Asset("ANIM", "anim/seaweed_seed.zip"),
 	Asset("ANIM", "anim/kyno_meatrack_seaweeds.zip"),
 	
@@ -118,8 +118,8 @@ local function fn()
 
     MakeInventoryPhysics(inst, nil, 0.7)
 
-    inst.AnimState:SetBank("seaweed")
-	inst.AnimState:SetBuild("seaweed")
+    inst.AnimState:SetBank("kyno_seaweeds")
+	inst.AnimState:SetBuild("kyno_seaweeds")
 	inst.AnimState:PlayAnimation("idle_plant", true)
 
 	inst:AddTag("plant")
@@ -185,8 +185,8 @@ local function seaweed()
 	MakeInventoryPhysics(inst)
 	MakeInventoryFloatable(inst)
 
-	inst.AnimState:SetBank("seaweed")
-	inst.AnimState:SetBuild("seaweed")
+	inst.AnimState:SetBank("kyno_seaweeds")
+	inst.AnimState:SetBuild("kyno_seaweeds")
 	inst.AnimState:PlayAnimation("idle")
 	
 	inst:AddTag("veggie")
@@ -245,8 +245,8 @@ local function seaweed_cooked()
 	MakeInventoryPhysics(inst)
 	MakeInventoryFloatable(inst)
 
-	inst.AnimState:SetBank("seaweed")
-	inst.AnimState:SetBuild("seaweed")
+	inst.AnimState:SetBank("kyno_seaweeds")
+	inst.AnimState:SetBuild("kyno_seaweeds")
 	inst.AnimState:PlayAnimation("cooked")
 	
 	inst:AddTag("veggie")
@@ -334,4 +334,4 @@ return Prefab("kyno_seaweeds_ocean", fn, assets, prefabs),
 Prefab("kyno_seaweeds", seaweed, assets, prefabs),
 Prefab("kyno_seaweeds_cooked", seaweed_cooked, assets, prefabs),
 Prefab("kyno_seaweeds_root", seaweed_root, assets, prefabs),
-MakePlacer("kyno_seaweeds_root_placer", "seaweed", "seaweed", "idle_plant", false, false, false, nil, nil, nil, nil, 2)
+MakePlacer("kyno_seaweeds_root_placer", "kyno_seaweeds", "kyno_seaweeds", "idle_plant", false, false, false, nil, nil, nil, nil, 2)

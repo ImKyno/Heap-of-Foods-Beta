@@ -2,7 +2,7 @@ require("worldsettingsutil")
 
 local assets =
 {
-	Asset("ANIM", "anim/coffeebush.zip"),
+	Asset("ANIM", "anim/kyno_coffeebush.zip"),
 		
 	Asset("IMAGE", "images/minimapimages/hof_minimapimages.tex"),
 	Asset("ATLAS", "images/minimapimages/hof_minimapimages.xml"),
@@ -255,8 +255,8 @@ local function fn()
 	
 	MakeSmallObstaclePhysics(inst, .1)
 	
-	inst.AnimState:SetBank("coffeebush")
-	inst.AnimState:SetBuild("coffeebush")
+	inst.AnimState:SetBank("kyno_coffeebush")
+	inst.AnimState:SetBuild("kyno_coffeebush")
 	inst.AnimState:PlayAnimation("berriesmost", false)
 	
 	inst:AddTag("bush")

@@ -1,7 +1,7 @@
 local _G = GLOBAL
 
 -- Island Adventures Mod Support for the Living Sandwich.
-if TUNING.HOF_IS_IAM_ENABLED and TUNING.HOF_IS_IAc_ENABLED then
+if TUNING.HOF_IS_IAM_ENABLED and TUNING.HOF_IS_IAC_ENABLED then
 	local function IslandAdventuresTreePostInit(inst)
 		if not _G.TheWorld.ismastersim then
 			return inst

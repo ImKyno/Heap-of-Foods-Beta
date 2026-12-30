@@ -5,8 +5,9 @@ local assets =
 	Asset("ANIM", "anim/ds_pig_basic.zip"),
 	Asset("ANIM", "anim/ds_pig_actions.zip"),
 	Asset("ANIM", "anim/ds_pig_attacks.zip"),
-	Asset("ANIM", "anim/merm_fishing.zip"),
-	Asset("ANIM", "anim/merm_fisherman_build.zip"),
+
+	Asset("ANIM", "anim/kyno_meadowisland_mermfisher_fishing.zip"),
+	Asset("ANIM", "anim/kyno_meadowisland_mermfisher_build.zip"),
 	
 	Asset("SOUND", "sound/merm.fsb"),
 	
@@ -312,7 +313,7 @@ local function fn()
 	MakeCharacterPhysics(inst, 50, .5)
 
 	inst.AnimState:SetBank("pigman")
-	inst.AnimState:SetBuild("merm_fisherman_build")
+	inst.AnimState:SetBuild("kyno_meadowisland_mermfisher_build")
 	inst.AnimState:Hide("hat")
 	
 	inst:AddTag("character")
