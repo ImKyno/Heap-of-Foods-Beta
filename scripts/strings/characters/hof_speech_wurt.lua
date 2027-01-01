@@ -1425,6 +1425,7 @@ WURT.DESCRIBE.OPALPRECIOUSLOLLIPOP = "Pretty shiny candy! What happen when eat?"
 WURT.DESCRIBE.KYNO_ARDENTPOWDER = "Is spicy sugar, florp!"
 WURT.DESCRIBE.ARDENTCREAM = "Cream too hot for scales!"
 WURT.DESCRIBE.ARDENTLOLLIPOP = "Burny candy! What happen when eat?"
+WURT.DESCRIBE.JAWSBREAKER_ARDENT = "Grumpy candy go boom, florp!"
 
 WURT.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "Ooo! Sparkly fruit!"
 

@@ -1423,6 +1423,7 @@ WAXWELL.DESCRIBE.OPALPRECIOUSLOLLIPOP = "Um doce com propriedades mágicas quest
 WAXWELL.DESCRIBE.KYNO_ARDENTPOWDER = "Fogo refinado. Aprovo a apresentação."
 WAXWELL.DESCRIBE.ARDENTCREAM = "Infernal, mas surpreendentemente elegante."
 WAXWELL.DESCRIBE.ARDENTLOLLIPOP = "Uma aposta em forma de doce. Eu detesto perder."
+WAXWELL.DESCRIBE.JAWSBREAKER_ARDENT = "Tem o meu temperamento."
 
 WAXWELL.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "Um poder como este sempre cobra um preço."
 

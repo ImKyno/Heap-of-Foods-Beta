@@ -139,7 +139,7 @@ local function OnGetItemFromPlayer(inst, giver, item)
 		end)
 
 		if istrinket then
-			for i = 1, (item.components.tradable.octopusvalue or item.components.tradable.octopusvalue * 3) do
+			for i = 1, (item.components.tradable.octopusvalue or (item.components.tradable.goldvalue or 1) * 3) do
 				local loot = SpawnPrefab("goldnugget")
 				chest.components.container:GiveItem(loot, nil, nil, true, false)
 			end

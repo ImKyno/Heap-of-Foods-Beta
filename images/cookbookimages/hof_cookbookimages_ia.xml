@@ -1,13 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Atlas>
-    <Texture filename="hof_cookbookimages_ia.tex" />
-    <Elements>
-        <Element name="ardentcream.tex" u1="0.0009765625" v1="0.001953125" u2="0.2412109375" v2="0.482421875" />
-        <Element name="ardentlollipop.tex" u1="0.2509765625" v1="0.001953125" u2="0.4951171875" v2="0.498046875" />
-        <Element name="nukacola_ardent.tex" u1="0.5009765625" v1="0.001953125" u2="0.7412109375" v2="0.482421875" />
-        <Element name="juice_cavetuber_ardent.tex" u1="0.7509765625" v1="0.001953125" u2="0.9912109375" v2="0.482421875" />
-        <Element name="juice_cavetuber_blooming_ardent.tex" u1="0.0009765625" v1="0.501953125" u2="0.2412109375" v2="0.982421875" />
-        <Element name="cavetubertea_ardent.tex" u1="0.2509765625" v1="0.501953125" u2="0.4912109375" v2="0.982421875" />
-        <Element name="pickles_cavetuber_ardent.tex" u1="0.5009765625" v1="0.501953125" u2="0.7412109375" v2="0.982421875" />
-        <Element name="pickles_cavetuber_blooming_ardent.tex" u1="0.7509765625" v1="0.501953125" u2="0.9912109375" v2="0.982421875" />
-    </Elements>
+	<Texture filename="hof_cookbookimages_ia.tex" />
+	<Elements>
+		<Element name="ardentcream.tex" u1="0.001" u2="0.2411875" v2="0.999" v1="0.7588125" variant="" />
+		<Element name="ardentlollipop.tex" u1="0.2431875" u2="0.48728125" v2="0.999" v1="0.751" variant="" />
+		<Element name="cavetubertea_ardent.tex" u1="0.001" u2="0.2411875" v2="0.7568125" v1="0.516625" variant="" />
+		<Element name="jawsbreaker_ardent.tex" u1="0.2461875" u2="0.4881875" v2="0.7460000" v1="0.5040000" variant="" />
+		<Element name="juice_cavetuber_ardent.tex" u1="0.48928125" u2="0.72946875" v2="0.999" v1="0.7588125" variant="" />
+		<Element name="juice_cavetuber_blooming_ardent.tex" u1="0.73146875" u2="0.97165625" v2="0.999" v1="0.7588125" variant="" />
+		<Element name="nukacola_ardent.tex" u1="0.4931875" u2="0.733375" v2="0.7568125" v1="0.516625" variant="" />
+		<Element name="pickles_cavetuber_ardent.tex" u1="0.735375" u2="0.9755625" v2="0.7568125" v1="0.516625" variant="" />
+		<Element name="pickles_cavetuber_blooming_ardent.tex" u1="0.001" u2="0.2411875" v2="0.514625" v1="0.2744375" variant="" />
+	</Elements>
 </Atlas>

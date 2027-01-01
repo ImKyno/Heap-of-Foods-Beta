@@ -1423,6 +1423,7 @@ WALTER.DESCRIBE.OPALPRECIOUSLOLLIPOP = "It's like a surprise adventure, but edib
 WALTER.DESCRIBE.KYNO_ARDENTPOWDER = "Careful, it's still warm!"
 WALTER.DESCRIBE.ARDENTCREAM = "It's like a marshmallow someone left on the campfire!"
 WALTER.DESCRIBE.ARDENTLOLLIPOP = "It's like a dangerous adventure, but edible!"
+WALTER.DESCRIBE.JAWSBREAKER_ARDENT = "Woby, this is NOT a ball! No fetching!"
 
 WALTER.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "Whoa! Does this make me invincible?"
 

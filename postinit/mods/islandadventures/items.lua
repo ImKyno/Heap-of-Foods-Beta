@@ -14,6 +14,7 @@ local ICONS =
 	"kyno_ardentpowder",
 	"kyno_bucket_bamboo",
 	"cavetubertea_ardent",
+	"jawsbreaker_ardent",
 	"juice_cavetuber_ardent",
 	"juice_cavetuber_blooming_ardent",
 	"kyno_cavetuber_ardent",

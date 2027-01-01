@@ -315,7 +315,7 @@ local function SetProductSymbol(inst, product, overridebuild)
 		product_image.AnimState:PlayAnimation("product_grill_small", false)
 	end
 
-	product_image.AnimState:OverrideSymbol("product_image", GetInventoryItemAtlas(overridesymbol..".tex"), overridesymbol..".tex")
+	product_image.AnimState:OverrideSymbol("product_image", GetInventoryItemAtlas(HofGetIcon(overridesymbol)..".tex"), HofGetIcon(overridesymbol)..".tex")
 end
 
 local function spoilfn(inst)

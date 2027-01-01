@@ -1423,6 +1423,7 @@ WENDY.DESCRIBE.OPALPRECIOUSLOLLIPOP = "A beautiful sweetness hiding an uncertain
 WENDY.DESCRIBE.KYNO_ARDENTPOWDER = "The ashes of something sweet."
 WENDY.DESCRIBE.ARDENTCREAM = "It smolders softly, like an old grief."
 WENDY.DESCRIBE.ARDENTLOLLIPOP = "A small ember to gamble with fate."
+WENDY.DESCRIBE.JAWSBREAKER_ARDENT = "It glares at me, yearning to burst."
 
 WENDY.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "It shields me with a radiant light capable of fending off every enemy."
 

@@ -800,13 +800,25 @@ WEBBER.DESCRIBE.KYNO_MEADOWISLAND_SHOP =
 	OCCUPIED = "Chyba Sammy śpi.",
 }
 
+WEBBER.DESCRIBE.KYNO_MEADOWISLAND_SHOP_PIPTON =
+{
+	GENERIC = "Wygląda na to, że Pipton ma teraz klucz do tej bramy.",
+	OCCUPIED = "Chyba Pipton śpi.",
+}
+
 WEBBER.DESCRIBE.KYNO_MEADOWISLAND_MERMCART =
 {
 	GENERIC = "Sammy lubi prezentować swoje towary.",
 	EMPTY = "Och, nic nie zostało.",
 }
 
+WEBBER.DESCRIBE.KYNO_MEADOWISLAND_MERMCART_PIPTON =
+{
+	GENERIC = "Pipton lubi prezentować swoje towary.",
+}
+
 WEBBER.DESCRIBE.KYNO_MEADOWISLAND_SELLER = "Miło cię znowu widzieć, Sammy!"
+WEBBER.DESCRIBE.KYNO_MEADOWISLAND_SELLER_PIPTON = "Miło cię znowu widzieć, Pipton!"
 WEBBER.DESCRIBE.KYNO_MEADOWISLAND_POND = "To jak akwarium... bez szkła!"
 WEBBER.DESCRIBE.KYNO_MEADOWISLAND_PLANTY = "To bardzo spragniona roślina."
 WEBBER.DESCRIBE.KYNO_MEADOWISLAND_SANDHILL = "Szkoda, że nie mamy wiaderka i łopatki."

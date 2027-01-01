@@ -804,6 +804,11 @@ WORTOX.DESCRIBE.KYNO_MEADOWISLAND_SHOP =
 	OCCUPIED = "No trading right now.",
 }
 
+WORTOX.DESCRIBE.KYNO_MEADOWISLAND_SHOP_PIPTON =
+{
+	GENERIC = "Me and Pipton went through a lot of places to get these items!",
+}
+
 WORTOX.DESCRIBE.KYNO_MEADOWISLAND_MERMCART =
 {
 	GENERIC = "I hid a little thing in there. Hyuyu!",
@@ -1426,6 +1431,7 @@ WORTOX.DESCRIBE.OPALPRECIOUSLOLLIPOP = "A shiny sweet with tricks up its sleeve!
 WORTOX.DESCRIBE.KYNO_ARDENTPOWDER = "A pinch of home, sweet and scorching!"
 WORTOX.DESCRIBE.ARDENTCREAM = "A cloud straight from the underworld's kitchen!"
 WORTOX.DESCRIBE.ARDENTLOLLIPOP = "A fiery sweet with tricks up its sleeve!"
+WORTOX.DESCRIBE.JAWSBREAKER_ARDENT = "A treat with a temper! It's sure to blow up the party!"
 
 WORTOX.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "A shiny little fruit that makes death lose its grip!"
 

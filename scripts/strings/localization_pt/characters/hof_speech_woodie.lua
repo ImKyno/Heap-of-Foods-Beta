@@ -141,6 +141,7 @@ WOODIE.ANNOUNCE_KYNO_SAPHEALER_USED = "Vou te ajudar somente desta vez, árvore.
 WOODIE.ANNOUNCE_KYNO_SLAUGHTERTOOLS_USED = "Desculpe, bichinho. Ciclo da vida, né?"
 
 WOODIE.ANNOUNCE_KYNO_RUMMAGE_WAGON_EMPTY = "Bem, parece que Sammy já ficou sem suprimentos."
+WOODIE.ANNOUNCE_KYNO_RUMMAGE_WAGON_EMPTY_PIPTON = "Bem, parece que Pipton já ficou sem suprimentos."
 
 WOODIE.ANNOUNCE_KYNO_HUNT_LOST_TRAIL = "Perdemos a trilha, Lucy. Muita água por aqui."
 WOODIE.ANNOUNCE_KYNO_HUNT_LOST_TRAIL_RAIN = "Chuva forte demais, Lucy. Não dá pra seguir nada agora."
@@ -1423,6 +1424,7 @@ WOODIE.DESCRIBE.OPALPRECIOUSLOLLIPOP = "Parece chique. Espero que não faça nad
 WOODIE.DESCRIBE.KYNO_ARDENTPOWDER = "Açúcar não devia ser tão quente."
 WOODIE.DESCRIBE.ARDENTCREAM = "Parece creme recém-saído da fogueira."
 WOODIE.DESCRIBE.ARDENTLOLLIPOP = "Doce quente. Espero que não chamusque minha barba."
+WOODIE.DESCRIBE.JAWSBREAKER_ARDENT = "Isso quebra bem mais que um queixo, hein?"
 
 WOODIE.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "Nunca vi uma maçã como esta."
 

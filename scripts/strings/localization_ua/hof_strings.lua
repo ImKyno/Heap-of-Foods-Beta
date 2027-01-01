@@ -14,7 +14,9 @@ STRINGS.DAILYRECIPE_DESCRIPTION =
 STRINGS.UI.CRAFTING_FILTERS.MEALING = "Харчові інгредієнти"
 STRINGS.UI.CRAFTING_FILTERS.SERENITYSHOP = "Запаси Старійшини"
 STRINGS.UI.CRAFTING_FILTERS.MEADOWSHOP = "Медоварня Семмі"
+STRINGS.UI.CRAFTING_FILTERS.MEADOWSHOP_PIPTON = "Медоварня Піптона"
 STRINGS.UI.CRAFTING_FILTERS.DECIDUOUSSHOP = "Сховище Партиціо"
+STRINGS.UI.CRAFTING_FILTERS.DECIDUOUSSHOP_MARCUS = "Сховище Маркуса"
 
 STRINGS.UI.CRAFTING.NEEDSMEALING = "Використайте жорна, щоб подрібнити цей інгредієнт!"
 STRINGS.UI.CRAFTING.NEEDSMEALING_ONE = "Використайте жорна, щоб подрібнити цей інгредієнт!"
@@ -602,6 +604,7 @@ STRINGS.KYNO_OPALPRECIOUSLOLLIPOP_NAMES =
 }
 
 STRINGS.MEADOWISLANDTRADER = "Семмі\n %s"
+STRINGS.MEADOWISLANDTRADER_PIPTON = "Піптон\n %s"
 STRINGS.MEADOWISLANDTRADER_TITLES = 
 {
 	"Купець", 
@@ -712,6 +715,7 @@ STRINGS.MEADOWISLANDTRADER_STARTDANCING =
 }
 
 STRINGS.DECIDUOUSFORESTTRADER = "Партиціо\n %s" -- Збережено формат імені та титулу (\n — це перехід на новий рядок)
+STRINGS.DECIDUOUSFORESTTRADER_MARCUS = "Маркус\n %s"
 STRINGS.DECIDUOUSFORESTTRADER_TITLES =
 {
 	"Гордий Торговець",
@@ -888,14 +892,14 @@ STRINGS.FISHREGISTRY =
 	SEASON_WINTER = "Зима",
 	SEASON_SPRING = "Весна",
 	SEASON_SUMMER = "Літо",
-	SEASON_MILD = "Mild Season",
-	SEASON_WET = "Hurricane Season",
-	SEASON_GREEN = "Monsoon Season",
-	SEASON_DRY = "Dry Season",
+	SEASON_MILD = "Mild",
+	SEASON_WET = "Hurricane",
+	SEASON_GREEN = "Monsoon",
+	SEASON_DRY = "Dry",
 
 	WORLD_FOREST = "Наземний світ",
 	WORLD_CAVE = "Печери",
-	WORLD_ISLAND = "Islands",
+	WORLD_ISLAND = "Island",
 	WORLD_VOLCANO = "Volcano",
 
 	ROE_TIME = "Час появи ікри",
@@ -958,6 +962,10 @@ STRINGS.CONTRIBUTORS =
 		GUIDECREATOR = "Guide Creator",
 		GUIDECREATOR_DESC = "Awarded to those who create Guides for the Mod.",
 		GUIDECREATOR_RARITY = "Unique",
+
+		HEATWAVES = "Tropical Trailblazer",
+		HEATWAVES_DESC = "Awarded to those who helped with the Heat Waves update.",
+		HEATWAVES_RARITY = "Legacy",
 
 		LOC = "Translator",
 		LOC_DESC = "Awarded to those who contribute to the Mod's localization.",
@@ -1762,9 +1770,13 @@ STRINGS.NAMES.KYNO_FISHERMERMHUT_WURT = "Хатинка мермів-реміс�
 STRINGS.RECIPE_DESC.KYNO_FISHERMERMHUT_WURT = "Дім, гідний рибомермів."
 
 STRINGS.NAMES.KYNO_MEADOWISLAND_SHOP = "Медоварня Семмі"
+STRINGS.NAMES.KYNO_MEADOWISLAND_SHOP_PIPTON = "Медоварня Піптона"
 STRINGS.NAMES.KYNO_MEADOWISLAND_MERMCART = "Віз Семмі"
+STRINGS.NAMES.KYNO_MEADOWISLAND_MERMCART_PIPTON = "Візок Піптона"
 STRINGS.NAMES.KYNO_MEADOWISLAND_SELLER = "Семмі\nКупець" -- Placeholder.
+STRINGS.NAMES.KYNO_MEADOWISLAND_SELLER_PIPTON = "Піптон\nКупець" -- Placeholder.
 STRINGS.NAMES.KYNO_MEADOWISLAND_SELLER_SCRAPBOOK = "Семмі"
+STRINGS.NAMES.KYNO_MEADOWISLAND_SELLER_SCRAPBOOK_PIPTON = "Піптон"
 STRINGS.NAMES.KYNO_MEADOWISLAND_POND = "Прибережна калюжа"
 STRINGS.NAMES.KYNO_MEADOWISLAND_PLANTY = "Рослина"
 STRINGS.NAMES.KYNO_MEADOWISLAND_SANDHILL = "Піщана купа"
@@ -2205,6 +2217,7 @@ STRINGS.NAMES.RICEANDBEANS = "Рис із квасолею"
 
 STRINGS.NAMES.KYNO_DECIDUOUSFOREST_SHOP = "Зруйнований будинок"
 STRINGS.NAMES.KYNO_DECIDUOUSFOREST_SHOP_REPAIRED = "Комора Партиціо"
+STRINGS.NAMES.KYNO_DECIDUOUSFOREST_SHOP_REPAIRED_MARCUS = "Комора Маркуса"
 
 STRINGS.NAMES.KYNO_TRUFFLES_GROUND = "Трюфелі"
 
@@ -2445,7 +2458,9 @@ STRINGS.NAMES.KYNO_DAILYRECIPE_SIGN_DECOR = "Дошка з Рецептами"
 STRINGS.RECIPE_DESC.KYNO_DAILYRECIPE_SIGN = "Класичний спосіб підказати людям, що їм з'їсти."
 
 STRINGS.NAMES.KYNO_DECIDUOUSFOREST_SELLER = "Партиціо\nТорговець"
+STRINGS.NAMES.KYNO_DECIDUOUSFOREST_SELLER_MARCUS = "Маркус\nТорговець"
 STRINGS.NAMES.KYNO_DECIDUOUSFOREST_SELLER_SCRAPBOOK = "Партиціо"
+STRINGS.NAMES.KYNO_DECIDUOUSFOREST_SELLER_SCRAPBOOK_MARCUS = "Маркус"
 
 STRINGS.NAMES.KYNO_CAVETUBERTREE = "Печерне Бульбодерево"
 STRINGS.NAMES.KYNO_CAVETUBERTREE_BLOOMING = "Квітуче Печерне Бульбодерево"
@@ -2577,5 +2592,5 @@ STRINGS.RECIPE_DESC.KYNO_SPATULA = "Cook faster and with efficiency."
 STRINGS.NAMES.KYNO_SPATULA_GOLD = "Gilded Spatula"
 STRINGS.RECIPE_DESC.KYNO_SPATULA_GOLD = "A chef needs to be always on the run."
 
-STRINGS.NAMES.KYNO_SPATULA_OBSIDIAN = "Obsidian Spatula"
+STRINGS.NAMES.KYNO_SPATULA_OBSIDIAN = "Ardent Spatula"
 STRINGS.RECIPE_DESC.KYNO_SPATULA_OBSIDIAN = "Forged in the volcano, perfected in the kitchen."

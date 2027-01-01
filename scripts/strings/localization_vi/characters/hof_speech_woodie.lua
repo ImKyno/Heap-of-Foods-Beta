@@ -141,6 +141,7 @@ WOODIE.ANNOUNCE_KYNO_SAPHEALER_USED = "Tôi chỉ giúp cô lần này thôi nh�
 WOODIE.ANNOUNCE_KYNO_SLAUGHTERTOOLS_USED = "Xin lỗi nhé, sinh vật nhỏ. Vòng đời mà, eh?"
 
 WOODIE.ANNOUNCE_KYNO_RUMMAGE_WAGON_EMPTY = "Chà, có vẻ Sammy hết sạch đồ tiếp tế rồi."
+WOODIE.ANNOUNCE_KYNO_RUMMAGE_WAGON_EMPTY_PIPTON = "Chà, có vẻ Pipton hết sạch đồ tiếp tế rồi."
 
 WOODIE.ANNOUNCE_KYNO_HUNT_LOST_TRAIL = "Mất dấu rồi, Lucy. Quanh đây nhiều nước quá."
 WOODIE.ANNOUNCE_KYNO_HUNT_LOST_TRAIL_RAIN = "Mưa nặng quá, Lucy. Giờ chẳng lần được gì nữa."

@@ -141,6 +141,7 @@ WILSON.ANNOUNCE_KYNO_SAPHEALER_USED = "I must remind myself to not let this happ
 WILSON.ANNOUNCE_KYNO_SLAUGHTERTOOLS_USED = "Science says... meat doesn't grow on trees!"
 
 WILSON.ANNOUNCE_KYNO_RUMMAGE_WAGON_EMPTY = "Empty! Sammy must have cleaned it out."
+WILSON.ANNOUNCE_KYNO_RUMMAGE_WAGON_EMPTY_PIPTON = "Empty! Pipton must have cleaned it out."
 
 WILSON.ANNOUNCE_KYNO_HUNT_LOST_TRAIL = "Dang it, the trail vanished into the waves..."
 WILSON.ANNOUNCE_KYNO_HUNT_LOST_TRAIL_RAIN = "The rain washed everything away..."
@@ -807,6 +808,11 @@ WILSON.DESCRIBE.KYNO_MEADOWISLAND_MERMCART =
 	EMPTY = "Its all empty. I'll come back later, Sammy.",
 }
 
+WILSON.DESCRIBE.KYNO_MEADOWISLAND_MERMCART_PIPTON =
+{
+	EMPTY = "Its all empty. I'll come back later, Pipton.",
+}
+
 WILSON.DESCRIBE.KYNO_MEADOWISLAND_SELLER = "Hey! I remember you from that scary place."
 WILSON.DESCRIBE.KYNO_MEADOWISLAND_POND = "A pool, left by the tides."
 WILSON.DESCRIBE.KYNO_MEADOWISLAND_PLANTY = "It's a plant."
@@ -1423,6 +1429,7 @@ WILSON.DESCRIBE.OPALPRECIOUSLOLLIPOP = "A sweet treat with unpredictable consequ
 WILSON.DESCRIBE.KYNO_ARDENTPOWDER = "Powdered heat. Chemistry is delicious."
 WILSON.DESCRIBE.ARDENTCREAM = "Whipped cream that glows like coals. Fascinating."
 WILSON.DESCRIBE.ARDENTLOLLIPOP = "A burning treat with unpredictable consequences."
+WILSON.DESCRIBE.JAWSBREAKER_ARDENT = "Throw first, chew never."
 
 WILSON.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "Science has yet to explain this shimmer."
 

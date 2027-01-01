@@ -806,6 +806,11 @@ WICKERBOTTOM.DESCRIBE.KYNO_MEADOWISLAND_MERMCART =
 	EMPTY = "Có vẻ đã hết hàng.",
 }
 
+WICKERBOTTOM.DESCRIBE.KYNO_MEADOWISLAND_MERMCART_PIPTON =
+{
+	GENERIC = "Một xe hàng đầy vật phẩm.",
+}
+
 WICKERBOTTOM.DESCRIBE.KYNO_MEADOWISLAND_SELLER = "Có vẻ chúng ta lại gặp nhau rồi, cháu à."
 WICKERBOTTOM.DESCRIBE.KYNO_MEADOWISLAND_POND = "Ao thủy triều là những vi hệ sinh thái rất thú vị!"
 WICKERBOTTOM.DESCRIBE.KYNO_MEADOWISLAND_PLANTY = "Một thân rễ sống trong đầm lầy."

@@ -10,8 +10,6 @@ local ANTIVENOM_FOODS =
 	chimas          = true,
 	juice_aloe      = true,
 	pickles_aloe    = true,
-	wine_aloe       = true,
-	waterycressbowl = true,
 }
 
 local function OnEat(inst, data)

@@ -809,6 +809,11 @@ WILLOW.DESCRIBE.KYNO_MEADOWISLAND_MERMCART =
 	EMPTY = "Chato. Nada sobrou.",
 }
 
+WILLOW.DESCRIBE.KYNO_MEADOWISLAND_MERMCART_PIPTON =
+{
+	GENERIC = "Não podemos simplesmente pegar o carrinho dele?",
+}
+
 WILLOW.DESCRIBE.KYNO_MEADOWISLAND_SELLER = "Ah, bom... Nos encontramos de novo."
 WILLOW.DESCRIBE.KYNO_MEADOWISLAND_POND = "Me pergunto para que lado ela giraria se eu desse descarga?"
 WILLOW.DESCRIBE.KYNO_MEADOWISLAND_PLANTY = "Está toda plantuda."
@@ -1425,6 +1430,7 @@ WILLOW.DESCRIBE.OPALPRECIOUSLOLLIPOP = "Ooh, brilhante! Será que ele faz alguma
 WILLOW.DESCRIBE.KYNO_ARDENTPOWDER = "Açúcar que queima! Melhor ideia de todas!"
 WILLOW.DESCRIBE.ARDENTCREAM = "É fogo batido! Finalmente!"
 WILLOW.DESCRIBE.ARDENTLOLLIPOP = "Um pirulito em chamas! É meu!"
+WILLOW.DESCRIBE.JAWSBREAKER_ARDENT = "Doce que explode? Onde isso esteve a minha vida toda?!"
 
 WILLOW.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "Ooh, brilhante! E, pelo visto, impossível de queimar."
 

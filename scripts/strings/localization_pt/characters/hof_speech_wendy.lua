@@ -1423,6 +1423,7 @@ WENDY.DESCRIBE.OPALPRECIOUSLOLLIPOP = "Uma doçura encantadora que esconde um de
 WENDY.DESCRIBE.KYNO_ARDENTPOWDER = "As cinzas de algo doce."
 WENDY.DESCRIBE.ARDENTCREAM = "Arde baixinho, como uma dor antiga."
 WENDY.DESCRIBE.ARDENTLOLLIPOP = "Uma pequena brasa para apostar com o destino."
+WENDY.DESCRIBE.JAWSBREAKER_ARDENT = "Ele me encara, ansiando por explodir."
 
 WENDY.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "Ela me protege com uma luz radiante, capaz de afastar qualquer inimigo."
 

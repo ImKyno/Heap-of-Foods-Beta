@@ -141,6 +141,7 @@ WILSON.ANNOUNCE_KYNO_SAPHEALER_USED = "Mình phải tự nhắc là đừng đ�
 WILSON.ANNOUNCE_KYNO_SLAUGHTERTOOLS_USED = "Khoa học nói rằng... thịt không mọc trên cây!"
 
 WILSON.ANNOUNCE_KYNO_RUMMAGE_WAGON_EMPTY = "Trống trơn! Chắc Sammy đã dọn sạch rồi."
+WILSON.ANNOUNCE_KYNO_RUMMAGE_WAGON_EMPTY_PIPTON = "Trống trơn! Chắc Pipton đã dọn sạch rồi."
 
 WILSON.ANNOUNCE_KYNO_HUNT_LOST_TRAIL = "Chết tiệt, dấu vết biến mất vào trong sóng rồi..."
 WILSON.ANNOUNCE_KYNO_HUNT_LOST_TRAIL_RAIN = "Mưa cuốn trôi mọi thứ rồi..."
@@ -804,6 +805,11 @@ WILSON.DESCRIBE.KYNO_MEADOWISLAND_MERMCART =
 {
 	GENERIC = "Hôm nay ông bán gì vậy?",
 	EMPTY = "Trống trơn rồi. Mình sẽ quay lại sau, Sammy.",
+}
+
+WILSON.DESCRIBE.KYNO_MEADOWISLAND_MERMCART_PIPTON =
+{
+	EMPTY = "Trống trơn rồi. Mình sẽ quay lại sau, Pipton.",
 }
 
 WILSON.DESCRIBE.KYNO_MEADOWISLAND_SELLER = "Này! Mình nhớ ông từ nơi đáng sợ đó."

@@ -813,8 +813,8 @@ WARLY.DESCRIBE.KYNO_MEADOWISLAND_PLANTY = "I wonder if it is edible."
 WARLY.DESCRIBE.KYNO_MEADOWISLAND_SANDHILL = "The sand has formed a small pile."
 WARLY.DESCRIBE.KYNO_MEADOWISLAND_MERMFISHER = "You bring the sea with you."
 
-WARLY.DESCRIBE.KYNO_SAMMYHAT = "It's a bit yet."
-WARLY.DESCRIBE.KYNO_PIPTONHAT = "It's a bit yet."
+WARLY.DESCRIBE.KYNO_SAMMYHAT = "It's a bit wet."
+WARLY.DESCRIBE.KYNO_PIPTONHAT = "It's a bit wet."
 
 WARLY.DESCRIBE.KINGFISHER = "The beak would be exce llent for spearing food."
 
@@ -1423,6 +1423,7 @@ WARLY.DESCRIBE.OPALPRECIOUSLOLLIPOP = "A dazzling confection with a surprise hid
 WARLY.DESCRIBE.KYNO_ARDENTPOWDER = "A bold ingredient! Use with a light hand."
 WARLY.DESCRIBE.ARDENTCREAM = "Magnifique! Warm, smoky and daring."
 WARLY.DESCRIBE.ARDENTLOLLIPOP = "A flaming confection with a surprise hidden within."
+WARLY.DESCRIBE.JAWSBREAKER_ARDENT = "An explosive flavour. Quite literally."
 
 WARLY.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "Magnifique! Though I suspect the shimmer is more than mere decoration."
 

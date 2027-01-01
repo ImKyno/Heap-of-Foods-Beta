@@ -465,18 +465,22 @@ local function OnLoad(inst, data)
         inst.uses_left = data.uses_left or TUNING.KYNO_MERMCART_USES
         inst.on_cooldown = data.on_cooldown or false
 
-        if inst.on_cooldown then
-			inst.components.pickable:MakeEmpty()
-            SetWagonArt(inst)
+		if inst.components.pickable ~= nil and inst.components.timer ~= nil then
+        	if inst.on_cooldown then
+				inst.components.pickable:MakeEmpty()
 
-            if data.cooldown_timer then
-                inst.components.timer:StartTimer("wagon_cooldown", data.cooldown_timer)
-            else
-                inst.components.timer:StartTimer("wagon_cooldown", WAGON_COOLDOWN_TIMER)
-            end
-        else
-			inst.components.pickable:Regen()
-            SetWagonArt(inst)
+            	SetWagonArt(inst)
+
+            	if data.cooldown_timer then
+                	inst.components.timer:StartTimer("wagon_cooldown", data.cooldown_timer)
+            	else
+                	inst.components.timer:StartTimer("wagon_cooldown", TUNING.KYNO_MERMCART_COOLDOWN)
+            	end
+        	else
+				inst.components.pickable:Regen()
+
+            	SetWagonArt(inst)
+			end
         end
     end
 end

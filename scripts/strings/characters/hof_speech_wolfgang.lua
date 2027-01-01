@@ -141,6 +141,7 @@ WOLFGANG.ANNOUNCE_KYNO_SAPHEALER_USED = "Wolfgang uses medicine to help poor tre
 WOLFGANG.ANNOUNCE_KYNO_SLAUGHTERTOOLS_USED = "Wolfgang will make meat strong and tasty!"
 
 WOLFGANG.ANNOUNCE_KYNO_RUMMAGE_WAGON_EMPTY = "Little wagon is empty."
+WOLFGANG.ANNOUNCE_KYNO_RUMMAGE_WAGON_EMPTY_PIPTON = "Little cart is empty."
 
 WOLFGANG.ANNOUNCE_KYNO_HUNT_LOST_TRAIL = "Tiny bubbles gone! Wolfgang confused!"
 WOLFGANG.ANNOUNCE_KYNO_HUNT_LOST_TRAIL_RAIN = "Rain too strong! Wolfgang can't see!"
@@ -1423,6 +1424,7 @@ WOLFGANG.DESCRIBE.OPALPRECIOUSLOLLIPOP = "Pretty candy may make Wolfgang strong!
 WOLFGANG.DESCRIBE.KYNO_ARDENTPOWDER = "Hot sugar makes Wolfgang sweat!"
 WOLFGANG.DESCRIBE.ARDENTCREAM = "Cream is warm like belly!"
 WOLFGANG.DESCRIBE.ARDENTLOLLIPOP = "Hot candy for mighty tongue!"
+WOLFGANG.DESCRIBE.JAWSBREAKER_ARDENT = "Angry candy makes big boom!"
 
 WOLFGANG.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "Magic apple makes Wolfgang strong and safe!"
 

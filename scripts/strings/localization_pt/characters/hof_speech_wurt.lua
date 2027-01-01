@@ -1425,6 +1425,7 @@ WURT.DESCRIBE.OPALPRECIOUSLOLLIPOP = "Doce lindo e brilhante! O que acontece qua
 WURT.DESCRIBE.KYNO_ARDENTPOWDER = "É açúcar que arde, florp!"
 WURT.DESCRIBE.ARDENTCREAM = "Creme quente demais para escamas!"
 WURT.DESCRIBE.ARDENTLOLLIPOP = "Doce que queima! O que acontece quando eu como?"
+WURT.DESCRIBE.JAWSBREAKER_ARDENT = "Doce rabugento faz bum, florp!"
 
 WURT.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "Ooo! Fruta brilhante!"
 

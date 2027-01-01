@@ -140,75 +140,6 @@ MakeIslandLayout("ContributorsGarden",
 	wall_stone                  = "wall_limestone",
 })
 
--- There is always a treasure near Pipton and Marcus.
-local TREASURE_LAYOUTS =
-{
-	"HofIA_FruitTreeShop",
-	"HofIA_MeadowIsland",
-}
-
-local TREASURE_BLOCKERS =
-{
-	kyno_deciduousforest_shop = 2,
-	kyno_meadowisland_pond    = 1.5,
-	kyno_meadowisland_shop    = 2,
-	slow_farmplot             = 1.5,
-}
-
-local TREASURE_TILES =
-{
-	[WORLD_TILES.JUNGLE]         = true,
-	[_G.MEADOWISLAND_GROUNDS[3]] = true,
-}
-
-local function IsTreasureTile(layout, x, y)
-	local size = #layout.ground
-	local row  = layout.ground[math.floor(y + size / 2) + 1]
-	local tile = row ~= nil and row[math.floor(x + size / 2) + 1] or nil
-
-	return tile ~= nil and TREASURE_TILES[layout.ground_types[tile]]
-end
-
-local function CanPlaceTreasure(layout, x, y)
-	for i = -.5, .5 do
-		for j = -.5, .5 do
-			if not IsTreasureTile(layout, x + i, y + j) then
-				return false
-			end
-		end
-	end
-
-	for prefab, objects in pairs(layout.layout) do
-		local range = TREASURE_BLOCKERS[prefab] or .4
-
-		for _, v in ipairs(objects) do
-			if prefab ~= "buriedtreasure" and (v.x - x) ^ 2 + (v.y - y) ^ 2 < range * range then
-				return false
-			end
-		end
-	end
-
-	return true
-end
-
-local function PlaceTreasures()
-	for _, name in ipairs(TREASURE_LAYOUTS) do
-		local layout = Layouts[name]
-		local size   = #layout.ground / 2
-		local spots  = {}
-
-		for x = .25 - size, size, .5 do
-			for y = .25 - size, size, .5 do
-				if CanPlaceTreasure(layout, x, y) then
-					table.insert(spots, { x = x, y = y, properties = { data = { hof_treasure = true } } })
-				end
-			end
-		end
-
-		layout.layout.buriedtreasure = #spots > 0 and { spots[math.random(#spots)] } or nil
-	end
-end
-
 local OCEAN_SETPIECES =
 {
 	"hof_oceansetpiece_crates",
@@ -554,8 +485,6 @@ forest_map.Generate = function(prefab, ...)
 	state.populated = nil
 
 	if IsIslands() then
-		PlaceTreasures()
-
 		require("map/water")
 		HookWaterSetPieces()
 	end

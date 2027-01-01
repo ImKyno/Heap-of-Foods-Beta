@@ -50,6 +50,7 @@ AddPrefabPostInit("ox", OxPostInit)
 -- Sammy sells the Ardent Cleaver instead of the Grand Cleaver.
 local GOLD_RECIPE     = "meadowislandtrader_kyno_itemslicer_gold"
 local OBSIDIAN_RECIPE = "meadowislandtrader_kyno_itemslicer_obsidian"
+local CACTUS_RECIPE   = "meadowislandtrader_cactus_flower"
 
 local function SammyPostInit(inst)
 	if not _G.TheWorld.ismastersim then
@@ -64,6 +65,10 @@ local function SammyPostInit(inst)
 
 	inst.WARES.ALWAYS[1].kyno_itemslicer_gold     = nil
 	inst.WARES.ALWAYS[1].kyno_itemslicer_obsidian = OBSIDIAN_WARE
+
+	-- Only during Dry.
+	inst.WARES.SEASONAL[_G.SEASONS.SUMMER].cactus_flower = { recipe = CACTUS_RECIPE, min = 4, max = 8 }
+	inst.FORGETABLE_RECIPES[CACTUS_RECIPE]               = true
 
 	-- For the ones that were already selling the old one.
 	inst:DoTaskInTime(0, function()

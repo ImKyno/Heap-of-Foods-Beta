@@ -52,7 +52,7 @@ local SCRAPBOOK_ITEMS =
 		build             = "kyno_bucket_bamboo",
 		anim              = "idle_empty",
 		animoffsetbgy     = -70,
-		deps              = {"bamboo", "boneshard", "rope", "researchlab", "researchlab2", "ox", "lightninggoat",
+		deps              = {"boneshard", "rope", "researchlab", "researchlab2", "ox", "lightninggoat",
 		"koalefant_summer", "koalefant_winter", "beefalo", "goatmilk", "kyno_milk_beefalo", "kyno_milk_koalefant"},
 		specialinfo       = "BUCKET",
 	},
@@ -93,7 +93,8 @@ local SCRAPBOOK_ITEMS =
 		bank              = "piptonhat",
 		build             = "hat_pipton",
 		anim              = "anim",
-		deps              = {"kyno_meadowisland_seller"},
+		animoffsety       = -13,
+		animoffsetbgy     = 30,
 		specialinfo       = "SAMMYHAT",
 	},
 
@@ -148,7 +149,7 @@ local SCRAPBOOK_ITEMS =
 		anim              = "idle_gold",
 		animoffsety       = 45,
 		animoffsetbgy     = -100,
-		deps              = {"obsidian", "dragoonheart", "twigs"},
+		deps              = {"twigs"},
 		specialinfo       = "SPATULA_GOLD",
 	},
 }
@@ -177,26 +178,42 @@ for name, original in pairs(SCRAPBOOK_FOODS) do
 		data.build          = "kyno_foodrecipes_ia"
 		data.anim           = name
 		data.overridesymbol = nil
+		data.deps           = _G.shallowcopy(data.deps or {})
 
 		SCRAPBOOK_ITEMS[name] = data
 	end
 end
 
+if SCRAPBOOK_ITEMS.nukacola_ardent ~= nil then
+	SCRAPBOOK_ITEMS.nukacola_ardent.specialinfo = "FOODEFFECTS_NUKACOLA_ARDENT"
+end
+
+if ScrapbookData.jawsbreaker ~= nil then
+	local data = _G.shallowcopy(ScrapbookData.jawsbreaker)
+
+	data.name         = "jawsbreaker_ardent"
+	data.prefab       = "jawsbreaker_ardent"
+	data.tex          = "jawsbreaker_ardent.tex"
+	data.weapondamage = 350
+	data.build        = "jawsbreaker_ardent"
+	data.overridesymbol = { "jawsbreaker", "jawsbreaker_ardent", "jawsbreaker_ardent" }
+	data.specialinfo  = "FOODEFFECTS_JAWSBREAKER_ARDENT"
+	data.deps         = _G.shallowcopy(data.deps or {})
+
+	SCRAPBOOK_ITEMS.jawsbreaker_ardent = data
+end
+
+-- Cold drinks that are hot inside the IA worlds.
+local HOT_FOODS =
+{
+	cavetubertea             = "FOODEFFECTS_ARDENTTUBERTEA",
+	juice_cavetuber          = "FOODEFFECTS_INCREASETEMP",
+	juice_cavetuber_blooming = "FOODEFFECTS_INCREASETEMP",
+}
+
 for k, v in pairs(SCRAPBOOK_ITEMS) do
 	ScrapbookPrefabs[k] = true
 	ScrapbookData[k] = v
-end
-
-for _, v in ipairs({ "tigershark", "krakenchest" }) do
-	local data = IAScrapbookData[v]
-
-	if data ~= nil then
-		data.deps = data.deps or {}
-
-		if not table.contains(data.deps, "blueprint") then
-			table.insert(data.deps, "blueprint")
-		end
-	end
 end
 
 -- Veggies that were replaced, IA adds their own entries later.
@@ -246,8 +263,64 @@ local function UpdateLooks()
 		end
 	end
 
+	for prefab, specialinfo in pairs(HOT_FOODS) do
+		if ScrapbookData[prefab] ~= nil then
+			ScrapbookData[prefab].specialinfo = specialinfo
+		end
+	end
+
+	if ScrapbookData.piraterum ~= nil then
+		ScrapbookData.piraterum.specialinfo = "FOODEFFECTS_SAILING"
+	end
+
 	if ScrapbookData.kyno_cavetubertree ~= nil then
 		ScrapbookData.kyno_cavetubertree.workable = "HACK"
+	end
+end
+
+-- Recipes are different in the IA worlds. Island Adventures doesn't have Scrapbook pages,
+-- so their items can't be listed here, we just remove the ones that aren't used.
+local ISLAND_DEPS =
+{
+	kyno_contributorsstatue = { cutstone          = false, marble                    = false },
+	kyno_fishfarmplot_kit   = { sharkboi          = false                                    },
+	kyno_fishregistryhat    = { kyno_seaweeds     = false                                    },
+	kyno_floatilizer        = { kelp              = false                                    },
+	kyno_foodammo_tomato    = { slurtleslime      = false                                    },
+	kyno_foodsack           = { malbatross        = false, malbatross_feathered_weave = false },
+	kyno_itemshowcaser      = { moonglass         = false                                    },
+	kyno_milk_beefalo       = { kyno_bucket_empty = "kyno_bucket_bamboo"                     },
+	kyno_milk_koalefant     = { kyno_bucket_empty = "kyno_bucket_bamboo"                     },
+	kyno_musselstick_item   = { rope              = false, twigs                     = false },
+	kyno_piggybank          = { marble            = false                                    },
+}
+
+local function UpdateDeps()
+	-- Replaced by the Bamboo Bucket.
+	if ScrapbookData.kyno_bucket_empty ~= nil then
+		ScrapbookData.kyno_bucket_empty.deps = {}
+	end
+
+	for prefab, changes in pairs(ISLAND_DEPS) do
+		local data = ScrapbookData[prefab]
+
+		if data ~= nil then
+			local deps = {}
+
+			for _, dep in ipairs(data.deps or {}) do
+				local change = changes[dep]
+
+				if change == nil then
+					change = dep
+				end
+
+				if change then
+					table.insert(deps, change)
+				end
+			end
+
+			data.deps = deps
+		end
 	end
 end
 
@@ -257,6 +330,11 @@ local function UpdateTraders()
 	local house         = ScrapbookData.kyno_deciduousforest_shop
 	local wagon         = ScrapbookData.kyno_meadowisland_mermcart
 
+	-- This one is still from Sammy.
+	if ScrapbookData.kyno_sammyhat ~= nil then
+		ScrapbookData.kyno_sammyhat.deps = {}
+	end
+
 	if pipton ~= nil then
 		pipton.tex         = "kyno_meadowisland_seller_pipton.tex"
 		pipton.build       = "merm_trader2_build"
@@ -265,24 +343,30 @@ local function UpdateTraders()
 	end
 
 	if marcus ~= nil then
-		marcus.tex            = "kyno_deciduousforest_seller_marcus.tex"
-		marcus.build          = "kyno_deciduousforest_trader_marcus_build"
-		marcus.specialinfo    = "MARCUS"
+		marcus.tex         = "kyno_deciduousforest_seller_marcus.tex"
+		marcus.build       = "kyno_deciduousforest_trader_marcus_build"
+		marcus.specialinfo = "MARCUS"
 	end
 
 	if house ~= nil then
-		house.tex   = "kyno_deciduousforest_shop_tudor.tex"
-		house.build = "kyno_deciduousforest_shop_tudor"
+		house.tex         = "kyno_deciduousforest_shop_tudor.tex"
+		house.scale       = 0.8
+		house.build       = "kyno_deciduousforest_shop_tudor"
+		house.animoffsetx = -15
+		house.animoffsety = -25
 	end
 
 	if wagon ~= nil then
-		wagon.tex   = "kyno_meadowisland_mermcart_pipton.tex"
-		wagon.build = "kyno_meadowisland_mermcart_pipton"
+		wagon.tex           = "kyno_meadowisland_mermcart_pipton.tex"
+		wagon.build         = "kyno_meadowisland_mermcart_pipton"
+		wagon.animoffsety   = -30
+		wagon.animoffsetbgy = 10
 	end
 end
 
 local function IslandWorldPostInit(inst)
 	UpdateLooks()
+	UpdateDeps()
 	UpdateTraders()
 end
 

@@ -812,7 +812,7 @@ WARLY.DESCRIBE.KYNO_MEADOWISLAND_PLANTY = "I wonder if it is edible."
 WARLY.DESCRIBE.KYNO_MEADOWISLAND_SANDHILL = "The sand has formed a small pile."
 WARLY.DESCRIBE.KYNO_MEADOWISLAND_MERMFISHER = "You bring the sea with you."
 
-WARLY.DESCRIBE.KYNO_SAMMYHAT = "It's a bit yet."
+WARLY.DESCRIBE.KYNO_SAMMYHAT = "It's a bit wet."
 
 WARLY.DESCRIBE.KINGFISHER = "The beak would be exce llent for spearing food."
 

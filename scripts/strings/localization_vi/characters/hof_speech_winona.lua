@@ -141,6 +141,7 @@ WINONA.ANNOUNCE_KYNO_SAPHEALER_USED = "Rồi đó, sửa xong hết."
 WINONA.ANNOUNCE_KYNO_SLAUGHTERTOOLS_USED = "Công cụ đúng là làm việc bẩn dễ hơn nhiều."
 
 WINONA.ANNOUNCE_KYNO_RUMMAGE_WAGON_EMPTY = "Chẳng còn gì. Chắc Sammy dọn hàng rồi."
+WINONA.ANNOUNCE_KYNO_RUMMAGE_WAGON_EMPTY_PIPTON = "Chẳng còn gì. Chắc Pipton dọn hàng rồi."
 
 WINONA.ANNOUNCE_KYNO_HUNT_LOST_TRAIL = "Rồi, mất dấu rồi. Quay lại từ đầu thôi."
 WINONA.ANNOUNCE_KYNO_HUNT_LOST_TRAIL_RAIN = "Ugh, bao nhiêu công sức—bị mưa cuốn sạch."
@@ -798,6 +799,11 @@ WINONA.DESCRIBE.KYNO_MEADOWISLAND_SHOP =
 {
 	GENERIC = "Đó là chìa khóa tới Cổng Rêu sao?",
 	OCCUPIED = "Chắc Sammy đang ngủ lúc này.",
+}
+
+WINONA.DESCRIBE.KYNO_MEADOWISLAND_SHOP_PIPTON =
+{
+	OCCUPIED = "Chắc Pipton đang ngủ lúc này.",
 }
 
 WINONA.DESCRIBE.KYNO_MEADOWISLAND_MERMCART =

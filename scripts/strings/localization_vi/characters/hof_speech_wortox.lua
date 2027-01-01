@@ -803,6 +803,11 @@ WORTOX.DESCRIBE.KYNO_MEADOWISLAND_SHOP =
 	OCCUPIED = "Giờ chưa trao đổi được.",
 }
 
+WORTOX.DESCRIBE.KYNO_MEADOWISLAND_SHOP_PIPTON =
+{
+	GENERIC = "Ta và Pipton đã đi qua rất nhiều nơi để lấy mấy món này!",
+}
+
 WORTOX.DESCRIBE.KYNO_MEADOWISLAND_MERMCART =
 {
 	GENERIC = "Ta giấu một thứ nhỏ nhỏ trong đó. Hyuyu!",

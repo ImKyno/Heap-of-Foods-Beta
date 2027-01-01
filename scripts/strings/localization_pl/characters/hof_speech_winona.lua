@@ -141,6 +141,7 @@ WINONA.ANNOUNCE_KYNO_SAPHEALER_USED = "No proszę, wszystko naprawione."
 WINONA.ANNOUNCE_KYNO_SLAUGHTERTOOLS_USED = "Narzędzia naprawdę ułatwiają brudną robotę."
 
 WINONA.ANNOUNCE_KYNO_RUMMAGE_WAGON_EMPTY = "Nic nie zostało. Sammy musiał już spakować wszystko."
+WINONA.ANNOUNCE_KYNO_RUMMAGE_WAGON_EMPTY_PIPTON = "Nic nie zostało. Pipton musiał już spakować wszystko."
 
 WINONA.ANNOUNCE_KYNO_HUNT_LOST_TRAIL = "No i po śladzie. Wracamy do początku."
 WINONA.ANNOUNCE_KYNO_HUNT_LOST_TRAIL_RAIN = "Ugh, cała robota—na marne."
@@ -798,6 +799,11 @@ WINONA.DESCRIBE.KYNO_MEADOWISLAND_SHOP =
 {
 	GENERIC = "Czy to klucz do Mchowej Bramy?",
 	OCCUPIED = "Chyba Sammy teraz śpi.",
+}
+
+WINONA.DESCRIBE.KYNO_MEADOWISLAND_SHOP_PIPTON =
+{
+	OCCUPIED = "Chyba Pipton teraz śpi.",
 }
 
 WINONA.DESCRIBE.KYNO_MEADOWISLAND_MERMCART =

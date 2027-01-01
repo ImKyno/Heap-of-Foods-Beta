@@ -808,6 +808,11 @@ WILLOW.DESCRIBE.KYNO_MEADOWISLAND_MERMCART =
 	EMPTY = "Słabe. Nic nie zostało.",
 }
 
+WILLOW.DESCRIBE.KYNO_MEADOWISLAND_MERMCART_PIPTON =
+{
+	GENERIC = "Nie możemy po prostu zabrać coś z jego wózekka?",
+}
+
 WILLOW.DESCRIBE.KYNO_MEADOWISLAND_SELLER = "Och, dobrze... Znowu się spotykamy."
 WILLOW.DESCRIBE.KYNO_MEADOWISLAND_POND = "Ciekawe, w którą stronę by się zakręciła, gdyby ją spuścić?"
 WILLOW.DESCRIBE.KYNO_MEADOWISLAND_PLANTY = "Taka... roślinna."

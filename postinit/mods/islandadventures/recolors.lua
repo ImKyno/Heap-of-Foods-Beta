@@ -3,6 +3,7 @@ local require         = _G.require
 local AllRecipes      = _G.AllRecipes
 local cooking         = require("cooking")
 local brewing         = require("hof_brewing")
+local UpvalueHacker   = require("tools/hof_upvaluehacker")
 
 -- Same prefabs, but with another look inside the IA worlds.
 local BUILDS =
@@ -58,6 +59,14 @@ local TUBER_FOODS =
 	pickles_cavetuber_blooming = "pickles_cavetuber_blooming_ardent",
 }
 
+-- These are cold drinks outside of IA worlds.
+local HOT_TUBER_FOODS =
+{
+	cavetubertea             = true,
+	juice_cavetuber          = true,
+	juice_cavetuber_blooming = true,
+}
+
 table.insert(Assets, Asset("ANIM", "anim/"..TUBER_FOODS_BUILD..".zip"))
 
 -- Used by the Scrapbook.
@@ -70,6 +79,10 @@ end
 
 _G.HofGetBuild = function(build)
 	return IsIslandWorld() and (BUILDS[build] or MINIMAP_ICONS[build]) or build
+end
+
+_G.HofGetIcon = function(icon)
+	return IsIslandWorld() and TUBER_FOODS[icon] or icon
 end
 
 local function ContributorsStatuePostInit(inst)
@@ -169,6 +182,19 @@ end)
 AddPrefabPostInit("kyno_contributorsstatue", ContributorsStatuePostInit)
 AddPrefabPostInit("kyno_foodsack",           FoodsackPostInit)
 
+-- Icons for the ingredients in the Cookbook and Brewbook.
+local function BookIconsPostInit()
+	for _, page in ipairs({ "widgets/redux/cookbookpage_crockpot", "widgets/redux/brewbookpage" }) do
+		local ok, remap = pcall(UpvalueHacker.GetUpvalue, require(page)._SetupRecipeIngredientDetails, "ingredient_icon_remap")
+
+		if ok and remap ~= nil then
+			for prefab in pairs(TUBERS) do
+				remap[prefab] = ICONS[prefab]
+			end
+		end
+	end
+end
+
 -- Icons for the crafting menu.
 local function IslandWorldPostInit(inst)
 	for _, recipe in pairs(AllRecipes) do
@@ -183,11 +209,19 @@ local function IslandWorldPostInit(inst)
 	ForEachTuberFood(function(name, recipe, icon)
 		recipe.overridebuild = TUBER_FOODS_BUILD
 
+		if HOT_TUBER_FOODS[recipe.basename or recipe.name or name] then
+			recipe.temperature = TUNING.HOT_FOOD_BONUS_TEMP
+		end
+
 		if recipe.cookbook_tex ~= nil then
 			recipe.cookbook_atlas = TUBER_FOODS_ATLAS
 			recipe.cookbook_tex   = icon..".tex"
 		end
 	end)
+
+	if not _G.TheNet:IsDedicated() then
+		BookIconsPostInit()
+	end
 
 	for prefab, icon in pairs(ICONS) do
 		local recipe = AllRecipes[prefab]

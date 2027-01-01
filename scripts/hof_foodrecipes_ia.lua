@@ -43,7 +43,6 @@ for k, recipe in pairs(kyno_foods_ia) do
 	recipe.overridebuild = "kyno_foodrecipes_ia"
 	recipe.cookbook_atlas = "images/cookbookimages/hof_cookbookimages_ia.xml"
 	recipe.cookbook_tex = k..".tex"
-	recipe.website_page = nil -- TO DO: UPDATE WEBSITE.
 end
 
 return kyno_foods_ia

@@ -807,6 +807,11 @@ WATHGRITHR.DESCRIBE.KYNO_MEADOWISLAND_MERMCART =
 	EMPTY = "A carroça de Sammy está vazia!",
 }
 
+WATHGRITHR.DESCRIBE.KYNO_MEADOWISLAND_MERMCART_PIPTON =
+{
+	EMPTY = "O carrinho de Pipton está vazio!",
+}
+
 WATHGRITHR.DESCRIBE.KYNO_MEADOWISLAND_SELLER = "Um bom mercador de todos os tipos."
 WATHGRITHR.DESCRIBE.KYNO_MEADOWISLAND_POND = "Um pequeno lago!"
 WATHGRITHR.DESCRIBE.KYNO_MEADOWISLAND_PLANTY = "Vegetação de poça."
@@ -1423,6 +1428,7 @@ WATHGRITHR.DESCRIBE.OPALPRECIOUSLOLLIPOP = "Um doce misterioso! Que dádiva os d
 WATHGRITHR.DESCRIBE.KYNO_ARDENTPOWDER = "Brasas de Muspelheim, moídas em açúcar!"
 WATHGRITHR.DESCRIBE.ARDENTCREAM = "Uma cobertura forjada no fogo da montanha!"
 WATHGRITHR.DESCRIBE.ARDENTLOLLIPOP = "Um doce ardente! Que dádiva ele me concederá?"
+WATHGRITHR.DESCRIBE.JAWSBREAKER_ARDENT = "As feras do mar provarão da sua fúria!"
 
 WATHGRITHR.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "Uma fruta abençoada pelos deuses!"
 

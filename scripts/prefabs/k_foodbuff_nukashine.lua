@@ -47,7 +47,7 @@ local function GetRandomPosition(caster, teleportee, target_in_ocean)
 			local pos = centers[math.random(#centers)]
 			return Point(pos.x, 0, pos.z)
 		else
-			return target:GetPosition()
+			return teleportee:GetPosition()
 		end
 	end
 end

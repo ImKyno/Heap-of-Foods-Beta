@@ -807,6 +807,11 @@ WATHGRITHR.DESCRIBE.KYNO_MEADOWISLAND_MERMCART =
 	EMPTY = "Sammy's wagon is barren!",
 }
 
+WATHGRITHR.DESCRIBE.KYNO_MEADOWISLAND_MERMCART_PIPTON =
+{
+	EMPTY = "Pipton's cart is barren!",
+}
+
 WATHGRITHR.DESCRIBE.KYNO_MEADOWISLAND_SELLER = "Its fine trader of all sorts."
 WATHGRITHR.DESCRIBE.KYNO_MEADOWISLAND_POND = "A tiny lake!"
 WATHGRITHR.DESCRIBE.KYNO_MEADOWISLAND_PLANTY = "Pond foliage."
@@ -1423,6 +1428,7 @@ WATHGRITHR.DESCRIBE.OPALPRECIOUSLOLLIPOP = "A mysterious sweet! What boon shall 
 WATHGRITHR.DESCRIBE.KYNO_ARDENTPOWDER = "Embers of Muspelheim, ground into sugar!"
 WATHGRITHR.DESCRIBE.ARDENTCREAM = "A topping forged in the fires of the mountain!"
 WATHGRITHR.DESCRIBE.ARDENTLOLLIPOP = "A burning sweet! What boon shall it grant me?"
+WATHGRITHR.DESCRIBE.JAWSBREAKER_ARDENT = "The beasts of the sea shall taste its fury!"
 
 WATHGRITHR.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "A fruit blessed by the gods!"
 

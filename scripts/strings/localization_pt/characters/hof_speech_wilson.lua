@@ -141,6 +141,7 @@ WILSON.ANNOUNCE_KYNO_SAPHEALER_USED = "Eu preciso me lembrar de não deixar isso
 WILSON.ANNOUNCE_KYNO_SLAUGHTERTOOLS_USED = "A ciência diz... carne não nasce em árvores!"
 
 WILSON.ANNOUNCE_KYNO_RUMMAGE_WAGON_EMPTY = "Vazio! Sammy deve ter limpado tudo."
+WILSON.ANNOUNCE_KYNO_RUMMAGE_WAGON_EMPTY_PIPTON = "Vazio! Pipton deve ter limpado tudo."
 
 WILSON.ANNOUNCE_KYNO_HUNT_LOST_TRAIL = "Droga, a trilha sumiu nas ondas..."
 WILSON.ANNOUNCE_KYNO_HUNT_LOST_TRAIL_RAIN = "A chuva levou tudo embora..."
@@ -807,6 +808,11 @@ WILSON.DESCRIBE.KYNO_MEADOWISLAND_MERMCART =
 	EMPTY = "Está tudo vazio. Volto mais tarde, Sammy.",
 }
 
+WILSON.DESCRIBE.KYNO_MEADOWISLAND_MERMCART_PIPTON =
+{
+	EMPTY = "Está tudo vazio. Volto mais tarde, Pipton.",
+}
+
 WILSON.DESCRIBE.KYNO_MEADOWISLAND_SELLER = "Ei! Lembro de você daquele lugar assustador."
 WILSON.DESCRIBE.KYNO_MEADOWISLAND_POND = "Uma poça deixada pelas marés."
 WILSON.DESCRIBE.KYNO_MEADOWISLAND_PLANTY = "É uma planta."
@@ -1423,6 +1429,7 @@ WILSON.DESCRIBE.OPALPRECIOUSLOLLIPOP = "Um doce com consequências imprevisívei
 WILSON.DESCRIBE.KYNO_ARDENTPOWDER = "Calor em pó. A química é deliciosa."
 WILSON.DESCRIBE.ARDENTCREAM = "Chantilly que brilha como brasa. Fascinante."
 WILSON.DESCRIBE.ARDENTLOLLIPOP = "Um doce ardente com consequências imprevisíveis."
+WILSON.DESCRIBE.JAWSBREAKER_ARDENT = "Primeiro arremesse, nunca mastigue."
 
 WILSON.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "A ciência ainda não explicou esse brilho cintilante."
 

@@ -107,11 +107,11 @@ WANDA.ANNOUNCE_KYNO_CUREBUFF_END = "O tempo tomou de volta o que era dele."
 WANDA.ANNOUNCE_KYNO_KNOCKBACKBUFF_START = "Não vou a lugar algum."
 WANDA.ANNOUNCE_KYNO_KNOCKBACKBUFF_END = "Bem, essa estabilidade não durou."
 
-WANDA.ANNOUNCE_THIS_CRITDAMAGEBUFF_START = "Sinto-me consideravelmente mais poderosa."
-WANDA.ANNOUNCE_THIS_CRITDAMAGEBUFF_END = "A força extra chegou ao fim."
+WANDA.ANNOUNCE_KYNO_CRITDAMAGEBUFF_START = "Sinto-me consideravelmente mais poderosa."
+WANDA.ANNOUNCE_KYNO_CRITDAMAGEBUFF_END = "A força extra chegou ao fim."
 
 WANDA.ANNOUNCE_KYNO_BADLUCKBUFF_START = "Não tenho certeza se vou conseguir fazer isso."
-WANDA.ANNOUNCE_THIS_BADLUCKBUFF_END = "O mau agouro finalmente passou."
+WANDA.ANNOUNCE_KYNO_BADLUCKBUFF_END = "O mau agouro finalmente passou."
 
 WANDA.ANNOUNCE_KYNO_INVINCIBLEBUFF_START = "O próprio tempo não pode me tocar."
 WANDA.ANNOUNCE_KYNO_INVINCIBLEBUFF_END = "E o tempo me alcançou novamente."
@@ -1423,6 +1423,7 @@ WANDA.DESCRIBE.OPALPRECIOUSLOLLIPOP = "Espero que essa pequena aposta dê certo.
 WANDA.DESCRIBE.KYNO_ARDENTPOWDER = "Não esfria há eras."
 WANDA.DESCRIBE.ARDENTCREAM = "Melhor comer antes que o momento se apague."
 WANDA.DESCRIBE.ARDENTLOLLIPOP = "Já dá para prever que isso vai acabar em chamas."
+WANDA.DESCRIBE.JAWSBREAKER_ARDENT = "Dou alguns segundos para isso. No máximo."
 
 WANDA.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "Alguns segundos de liberdade da realidade... Eu aceito."
 

@@ -162,7 +162,7 @@ local function OnCollide(inst, data)
 end
 
 local function OnPreLoad(inst, data)
-	WorldSettings_ChildSpawner_PreLoad(inst, data, TUNING.KYNO_WOBSTER_MONKEYISLAND_SPAWN_TIME, TUNING.KYNO_WOBSTER_MONKEYISLAND_REGEN_TIME)
+	WorldSettings_ChildSpawner_PreLoad(inst, data, TUNING.KYNO_WOBSTER_MONKEYISLAND_DEN_SPAWN_TIME, TUNING.KYNO_WOBSTER_MONKEYISLAND_DEN_REGEN_TIME)
 end
 
 local function basefn(build, loot_table_name, child_name)

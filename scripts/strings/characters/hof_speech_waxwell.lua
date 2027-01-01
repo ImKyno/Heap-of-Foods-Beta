@@ -1423,6 +1423,7 @@ WAXWELL.DESCRIBE.OPALPRECIOUSLOLLIPOP = "A confection of questionable magical pr
 WAXWELL.DESCRIBE.KYNO_ARDENTPOWDER = "Refined fire. I approve of the presentation."
 WAXWELL.DESCRIBE.ARDENTCREAM = "Hellish, yet surprisingly elegant."
 WAXWELL.DESCRIBE.ARDENTLOLLIPOP = "A wager in candy form. I do hate losing."
+WAXWELL.DESCRIBE.JAWSBREAKER_ARDENT = "It has my temper."
 
 WAXWELL.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "Power like this always comes with a price."
 

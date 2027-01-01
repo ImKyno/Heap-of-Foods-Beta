@@ -141,6 +141,7 @@ WOODIE.ANNOUNCE_KYNO_SAPHEALER_USED = "I'll help you only once, tree."
 WOODIE.ANNOUNCE_KYNO_SLAUGHTERTOOLS_USED = "Sorry, critter. Circle of life, eh?"
 
 WOODIE.ANNOUNCE_KYNO_RUMMAGE_WAGON_EMPTY = "Well, looks like Sammy's fresh outta supplies."
+WOODIE.ANNOUNCE_KYNO_RUMMAGE_WAGON_EMPTY_PIPTON = "Well, looks like Pipton's fresh outta supplies."
 
 WOODIE.ANNOUNCE_KYNO_HUNT_LOST_TRAIL = "Lost the trail, Lucy. Too much water around."
 WOODIE.ANNOUNCE_KYNO_HUNT_LOST_TRAIL_RAIN = "Rain's too heavy, Lucy. Can't track nothin' now."
@@ -1423,6 +1424,7 @@ WOODIE.DESCRIBE.OPALPRECIOUSLOLLIPOP = "Looks fancy. Hope it doesn't do anything
 WOODIE.DESCRIBE.KYNO_ARDENTPOWDER = "Sugar shouldn't be this warm."
 WOODIE.DESCRIBE.ARDENTCREAM = "Looks like cream fresh off a campfire."
 WOODIE.DESCRIBE.ARDENTLOLLIPOP = "Hot candy. Hope it doesn't singe my beard."
+WOODIE.DESCRIBE.JAWSBREAKER_ARDENT = "That'd do more than break a jaw, eh?"
 
 WOODIE.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "Never seen an apple quite like this one."
 

@@ -66,6 +66,22 @@ AddRecipe2("meadowislandtrader_kyno_itemslicer_obsidian", {Ingredient("obsidian"
 	{"CRAFTING_STATION"}
 )
 
+AddRecipe2("meadowislandtrader_cactus_flower", {Ingredient("kyno_cavetuber_blooming", 3)}, TECH.LOST,
+	{
+		limitedamount       = true,
+		nounlock            = true,
+		no_deconstruction   = true,
+		hint_msg            = "NEEDSMEADOWSHOP",
+		actionstr           = "MEADOWSHOP",
+		description         = "cactus_flower_m",
+		sg_state            = "give",
+		product             = "cactus_flower",
+		atlas               = _G.GetInventoryItemAtlas("cactus_flower.tex"),
+		image               = "cactus_flower.tex",
+	},
+	{"CRAFTING_STATION"}
+)
+
 if AllRecipes["kyno_sugar_w"] ~= nil then
 	AddRecipe2("kyno_sugar_bamboo_w", {Ingredient("bamboo", 1)}, TECH.FOODPROCESSING_ONE,
 		{

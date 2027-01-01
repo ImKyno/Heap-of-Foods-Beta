@@ -807,6 +807,11 @@ WICKERBOTTOM.DESCRIBE.KYNO_MEADOWISLAND_MERMCART =
 	EMPTY = "It appears to be out of stock.",
 }
 
+WICKERBOTTOM.DESCRIBE.KYNO_MEADOWISLAND_MERMCART_PIPTON =
+{
+	GENERIC = "A cart filled with wares.",
+}
+
 WICKERBOTTOM.DESCRIBE.KYNO_MEADOWISLAND_SELLER = "Looks like we've met again, dear."
 WICKERBOTTOM.DESCRIBE.KYNO_MEADOWISLAND_POND = "Tidal pools are fascinating micro ecosystems!"
 WICKERBOTTOM.DESCRIBE.KYNO_MEADOWISLAND_PLANTY = "A swamp-dwelling rhizome."
@@ -1423,6 +1428,7 @@ WICKERBOTTOM.DESCRIBE.OPALPRECIOUSLOLLIPOP = "An unusual confection with rather 
 WICKERBOTTOM.DESCRIBE.KYNO_ARDENTPOWDER = "A confectioner's sugar infused with finely ground obsidian."
 WICKERBOTTOM.DESCRIBE.ARDENTCREAM = "Whipped cream retaining a curious amount of geothermal heat."
 WICKERBOTTOM.DESCRIBE.ARDENTLOLLIPOP = "A volcanic confection with rather unpredictable effects."
+WICKERBOTTOM.DESCRIBE.JAWSBREAKER_ARDENT = "A highly volatile confection. Do keep your distance, dear."
 
 WICKERBOTTOM.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "An extraordinary fruit exhibiting highly unusual thaumaturgical properties."
 

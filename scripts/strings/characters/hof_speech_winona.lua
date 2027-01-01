@@ -141,6 +141,7 @@ WINONA.ANNOUNCE_KYNO_SAPHEALER_USED = "There you go, all fixed."
 WINONA.ANNOUNCE_KYNO_SLAUGHTERTOOLS_USED = "Tools sure make the dirty work easier."
 
 WINONA.ANNOUNCE_KYNO_RUMMAGE_WAGON_EMPTY = "Nothing left. Sammy must've packed up already."
+WINONA.ANNOUNCE_KYNO_RUMMAGE_WAGON_EMPTY_PIPTON = "Nothing left. Pipton must've packed up already."
 
 WINONA.ANNOUNCE_KYNO_HUNT_LOST_TRAIL = "Well, there goes the trail. Back to square one."
 WINONA.ANNOUNCE_KYNO_HUNT_LOST_TRAIL_RAIN = "Ugh, all that work—washed down the drain."
@@ -801,6 +802,11 @@ WINONA.DESCRIBE.KYNO_MEADOWISLAND_SHOP =
 	OCCUPIED = "I guess Sammy is asleep right now.",
 }
 
+WINONA.DESCRIBE.KYNO_MEADOWISLAND_SHOP_PIPTON =
+{
+	OCCUPIED = "I guess Pipton is asleep right now.",
+}
+
 WINONA.DESCRIBE.KYNO_MEADOWISLAND_MERMCART =
 {
 	GENERIC = "Those are some nice oversized crops.",
@@ -1423,6 +1429,7 @@ WINONA.DESCRIBE.OPALPRECIOUSLOLLIPOP = "Shiny candy with unpredictable results. 
 WINONA.DESCRIBE.KYNO_ARDENTPOWDER = "Feels like it came straight out of a furnace."
 WINONA.DESCRIBE.ARDENTCREAM = "Cream with the boiler still on."
 WINONA.DESCRIBE.ARDENTLOLLIPOP = "Hot candy, risky results. I've had worse shifts."
+WINONA.DESCRIBE.JAWSBREAKER_ARDENT = "Handle with care. And throw it far."
 
 WINONA.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "That's an unusual kind of apple."
 

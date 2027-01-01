@@ -801,13 +801,25 @@ WEBBER.DESCRIBE.KYNO_MEADOWISLAND_SHOP =
 	OCCUPIED = "I think Sammy is asleep.",
 }
 
+WEBBER.DESCRIBE.KYNO_MEADOWISLAND_SHOP_PIPTON =
+{
+	GENERIC = "It seems Pipton now has the key to that gateway.",
+	OCCUPIED = "I think Pipton is asleep.",
+}
+
 WEBBER.DESCRIBE.KYNO_MEADOWISLAND_MERMCART =
 {
 	GENERIC = "Sammy likes to showcase his wares.",
 	EMPTY = "Aw, nothing left.",
 }
 
+WEBBER.DESCRIBE.KYNO_MEADOWISLAND_MERMCART_PIPTON =
+{
+	GENERIC = "Pipton likes to showcase his wares.",
+}
+
 WEBBER.DESCRIBE.KYNO_MEADOWISLAND_SELLER = "Good to see you again, Sammy!"
+WEBBER.DESCRIBE.KYNO_MEADOWISLAND_SELLER_PIPTON = "Good to see you again, Pipton!"
 WEBBER.DESCRIBE.KYNO_MEADOWISLAND_POND = "It's like a fishbowl... without the bowl!"
 WEBBER.DESCRIBE.KYNO_MEADOWISLAND_PLANTY = "That's a thirsty plant."
 WEBBER.DESCRIBE.KYNO_MEADOWISLAND_SANDHILL = "Wish we had a bucket and a shovel."
@@ -1423,6 +1435,7 @@ WEBBER.DESCRIBE.OPALPRECIOUSLOLLIPOP = "Ooh! It's so pretty! Hope we get somethi
 WEBBER.DESCRIBE.KYNO_ARDENTPOWDER = "It tickles and burns our tongue!"
 WEBBER.DESCRIBE.ARDENTCREAM = "It looks like a sunset cloud!"
 WEBBER.DESCRIBE.ARDENTLOLLIPOP = "Ooh! It's a tiny swirly volcano!"
+WEBBER.DESCRIBE.JAWSBREAKER_ARDENT = "It looks really mad at us!"
 
 WEBBER.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "It's so sparkly and bright!"
 

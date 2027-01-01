@@ -141,6 +141,7 @@ WOLFGANG.ANNOUNCE_KYNO_SAPHEALER_USED = "Wolfgang usa poderosa medicina para aju
 WOLFGANG.ANNOUNCE_KYNO_SLAUGHTERTOOLS_USED = "Wolfgang vai deixar a carne forte e saborosa!"
 
 WOLFGANG.ANNOUNCE_KYNO_RUMMAGE_WAGON_EMPTY = "O carrinho está vazio."
+WOLFGANG.ANNOUNCE_KYNO_RUMMAGE_WAGON_EMPTY_PIPTON = "O carrinho está vazio."
 
 WOLFGANG.ANNOUNCE_KYNO_HUNT_LOST_TRAIL = "Bolhas pequenas sumiram! Wolfgang confuso!"
 WOLFGANG.ANNOUNCE_KYNO_HUNT_LOST_TRAIL_RAIN = "Chuva forte demais! Wolfgang não enxerga!"
@@ -1227,7 +1228,7 @@ WOLFGANG.DESCRIBE.KYNO_HOFBIRTHDAY_CHEER = "Faz Wolfgang pensar em amigos!"
 WOLFGANG.DESCRIBE.KYNO_HOFBIRTHDAY_CAKE_SLICE = "É fatia pequenina... mas Wolfgang ainda fica feliz!"
 WOLFGANG.DESCRIBE.KYNO_HOFBIRTHDAY_BALLOONS = "Wolfgang gosta de balões! Fazem feliz!"
 
-WOLFGANG.DESCRIBE.KYNO_HOFBIRTHDAY_POPCORNACHINE =
+WOLFGANG.DESCRIBE.KYNO_HOFBIRTHDAY_POPCORNMACHINE =
 {
 	GENERIC = "Wolfgang gosta de pipoca grande!",
 	FUEL_HIGH = "Muito combustível para pipoca!",
@@ -1423,6 +1424,7 @@ WOLFGANG.DESCRIBE.OPALPRECIOUSLOLLIPOP = "Doces bonitos podem deixar Wolfgang fo
 WOLFGANG.DESCRIBE.KYNO_ARDENTPOWDER = "Açúcar quente faz Wolfgang suar!"
 WOLFGANG.DESCRIBE.ARDENTCREAM = "Creme é quentinho como barriga!"
 WOLFGANG.DESCRIBE.ARDENTLOLLIPOP = "Doce quente para língua poderosa!"
+WOLFGANG.DESCRIBE.JAWSBREAKER_ARDENT = "Doce zangado faz grande bum!"
 
 WOLFGANG.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "A maçã mágica deixa Wolfgang forte e seguro!"
 

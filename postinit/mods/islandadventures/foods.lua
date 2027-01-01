@@ -15,11 +15,21 @@ end
 
 AddIngredientValues({"kyno_ardentpowder"}, { precious  = 1, sugar = 2 })
 
+if cooking.ingredients["obsidian"] == nil then
+	AddIngredientValues({"obsidian"}, { elemental = 1, inedible = 1 })
+end
+
 _G.AddBrewingValues({"kyno_ardentpowder"}, { precious  = 1, sugar = 2 })
 _G.AddBrewingValues({"dragoonheart"},      { meat      = 1            })
 
-local FOODS = require("hof_foodrecipes_ia")
+local FOODS = {}
 local BREWS = require("hof_brewrecipes_ia")
+
+for _, file in ipairs({ "hof_foodrecipes_ia", "hof_foodrecipes_items_ia" }) do
+	for name, recipe in pairs(require(file)) do
+		FOODS[name] = recipe
+	end
+end
 
 local COOKPOTS =
 {
@@ -73,12 +83,19 @@ end
 -- These can't be cooked in IA worlds, but still exist if brought from another world.
 local HIDDEN_ISLAND =
 {
+	avocadotoast         = true,
+	catfishstick         = true,
+	cheese_koalefant     = true,
 	crabkingfeast        = true,
+	duckyouglermz        = true,
+	eeltacos             = true,
 	eyeballspaghetti     = true,
+	fltsandwich          = true,
 	gummybeargers        = true,
 	hornocupia           = true,
 	lavaeeggboiled       = true,
 	lazydessert          = true,
+	lunarsoup            = true, -- I'm not sure if IA has moon stuff?
 	lunartequila         = true,
 	mimicmosa            = true,
 	monkeyislandmeal     = true,
@@ -86,6 +103,11 @@ local HIDDEN_ISLAND =
 	opalpreciouscream    = true, -- ardentcream
 	opalpreciouslollipop = true, -- ardentlollipop
 	poisonfrogglebunwich = true,
+	roastedhazelnuts     = true,
+	snakebonesoup        = true,
+	sporecap_skewers     = true,
+	sporecappie          = true,
+	toadstoolcola        = true,
 }
 
 -- And these can't be cooked outside of IA worlds.
@@ -93,6 +115,7 @@ local HIDDEN_MAINLAND =
 {
 	ardentcream          = true,
 	ardentlollipop       = true,
+	jawsbreaker_ardent   = true,
 	nukacola_ardent      = true,
 }
 
@@ -142,6 +165,13 @@ local function HideCards(cards, hidden)
 		end
 	end
 end
+
+local function IslandWorldPostInit(inst)
+	require("hof_brewrecipes_keg").piraterum.oneat_desc = _G.STRINGS.UI.COOKBOOK.FOOD_EFFECTS_SAILING
+end
+
+AddPrefabPostInit("shipwrecked",  IslandWorldPostInit)
+AddPrefabPostInit("volcanoworld", IslandWorldPostInit)
 
 AddSimPostInit(function()
 	if _G.TheWorld == nil then

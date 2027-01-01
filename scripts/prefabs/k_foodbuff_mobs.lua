@@ -2,6 +2,11 @@
 -- Pirate Buff
 ---------------------------------------------------------------------------
 local function GetPirateBonusDamage(inst, target)
+	if HofIsIslandWorld() then
+		local is_sailing = (inst.IsSailing ~= nil and inst:IsSailing()) or inst:GetCurrentPlatform() ~= nil
+		return is_sailing and TUNING.KYNO_PIRATEBUFF_SAILING_EXTRADAMAGE or 1
+	end
+
 	return (target:HasTag("pirate") and TUNING.KYNO_PIRATEBUFF_EXTRADAMAGE) or 1
 end
 

@@ -185,6 +185,28 @@ ReplaceTest("tiroemisu", function(_test)
 	end
 end)
 
+ReplaceTest("sea_pudding", function(_test)
+	return function(cooker, names, tags, ...)
+		return ((names.kyno_tropicalfish or names.kyno_tropicalfish_cooked) and tags.mussel
+		and names.kyno_grouper and tags.algae) or _test(cooker, names, tags, ...)
+	end
+end)
+
+local SEA_PUDDING_CARD =
+{
+	ingredients =
+	{
+		{ "kyno_tropicalfish", 1 }, { "kyno_mussel", 1 }, { "kyno_grouper", 1 }, { "kyno_seaweeds", 1 },
+	},
+}
+
+local function IslandWorldPostInit(inst)
+	require("hof_foodrecipes").sea_pudding.card_def = SEA_PUDDING_CARD
+end
+
+AddPrefabPostInit("shipwrecked",  IslandWorldPostInit)
+AddPrefabPostInit("volcanoworld", IslandWorldPostInit)
+
 local GetCookingNames = MakeAliasFn(ALIASES)
 local GetBrewingNames = MakeAliasFn(BREW_ALIASES)
 

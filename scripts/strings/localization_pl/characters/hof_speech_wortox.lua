@@ -803,6 +803,11 @@ WORTOX.DESCRIBE.KYNO_MEADOWISLAND_SHOP =
 	OCCUPIED = "Brak handlu teraz.",
 }
 
+WORTOX.DESCRIBE.KYNO_MEADOWISLAND_SHOP_PIPTON =
+{
+	GENERIC = "Ja i Pipton przeszliśmy wiele miejsc, by zdobyć te przedmioty!",
+}
+
 WORTOX.DESCRIBE.KYNO_MEADOWISLAND_MERMCART =
 {
 	GENERIC = "Schowałem tam małą rzecz. Hyuyu!",

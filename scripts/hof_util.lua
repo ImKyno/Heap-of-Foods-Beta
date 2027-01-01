@@ -14,6 +14,10 @@ function HofGetBuild(build)
 	return build
 end
 
+function HofGetIcon(icon)
+	return icon
+end
+
 function SpawnLootForPicker(prefab, amount, picker, pos, inst)
 	for i = 1, amount do
 		local loot = SpawnPrefab(prefab)
@@ -141,7 +145,7 @@ local function GetRandomPosition(caster, teleportee, target_in_ocean)
 			local pos = centers[math.random(#centers)]
 			return Point(pos.x, 0, pos.z)
 		else
-			return eater:GetPosition()
+			return caster:GetPosition()
 		end
 	end
 end

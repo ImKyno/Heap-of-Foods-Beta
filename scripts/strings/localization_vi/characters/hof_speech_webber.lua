@@ -800,13 +800,25 @@ WEBBER.DESCRIBE.KYNO_MEADOWISLAND_SHOP =
 	OCCUPIED = "Mình nghĩ Sammy đang ngủ.",
 }
 
+WEBBER.DESCRIBE.KYNO_MEADOWISLAND_SHOP_PIPTON =
+{
+	GENERIC = "Có vẻ Pipton giờ giữ chìa khóa tới cánh cổng đó.",
+	OCCUPIED = "Mình nghĩ Pipton đang ngủ.",
+}
+
 WEBBER.DESCRIBE.KYNO_MEADOWISLAND_MERMCART =
 {
 	GENERIC = "Sammy thích bày hàng hóa của mình ra.",
 	EMPTY = "Aw, chẳng còn gì.",
 }
 
+WEBBER.DESCRIBE.KYNO_MEADOWISLAND_MERMCART_PIPTON =
+{
+	GENERIC = "Pipton thích bày hàng hóa của mình ra.",
+}
+
 WEBBER.DESCRIBE.KYNO_MEADOWISLAND_SELLER = "Gặp lại chú vui quá, Sammy!"
+WEBBER.DESCRIBE.KYNO_MEADOWISLAND_SELLER_PIPTON = "Gặp lại chú vui quá, Pipton!"
 WEBBER.DESCRIBE.KYNO_MEADOWISLAND_POND = "Nó giống bể cá... nhưng không có cái bể!"
 WEBBER.DESCRIBE.KYNO_MEADOWISLAND_PLANTY = "Cái cây đó khát nước."
 WEBBER.DESCRIBE.KYNO_MEADOWISLAND_SANDHILL = "Ước gì tụi mình có xô và xẻng."

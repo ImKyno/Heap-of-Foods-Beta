@@ -1,5 +1,11 @@
 local _G = GLOBAL
 
+local function GiveExtraFish(fisherman, fish)
+	if fisherman.IsSailing ~= nil and fisherman:IsSailing() and fisherman.components.inventory ~= nil then
+		fisherman.components.inventory:GiveItem(fish, nil, fisherman:GetPosition())
+	end
+end
+
 -- For increasing fishing yields.
 AddComponentPostInit("fishingrod", function(self)
 	local _Collect = self.Collect
@@ -25,6 +31,8 @@ AddComponentPostInit("fishingrod", function(self)
 				if extrafish.components.weighable ~= nil then
 					extrafish.components.weighable:SetPlayerAsOwner(fisherman)
 				end
+
+				GiveExtraFish(fisherman, extrafish)
 			end
 
 			-- Random chance for one more extra fish.
@@ -37,6 +45,8 @@ AddComponentPostInit("fishingrod", function(self)
 					if extrafish2.components.weighable ~= nil then
 						extrafish2.components.weighable:SetPlayerAsOwner(fisherman)
 					end
+
+					GiveExtraFish(fisherman, extrafish2)
 				end
 			end
 		end

@@ -109,7 +109,9 @@ local function SetDebuffs(target, fx, numstacks, inst)
 	fx:SetFXLevel(numstacks)
 end
 
-local function DoRefresh(target, data, inst)
+local function DoRefresh(target, data)
+	local inst = data.source -- The last egg that slowed the target.
+
 	table.remove(data.tasks, 1)
 
 	if #data.tasks > 0 then
@@ -177,11 +179,12 @@ local function DoExplode(inst, thrower, target, no_hit_tags, damage, ismaintarge
 				table.insert(data.tasks, v:DoTaskInTime(TUNING.KYNO_CHICKEN_EGG_GIANT_DURATION, DoRefresh, data))
 
 				if shouldrefresh then
+					data.source = inst
 					SetDebuffs(v, data.fx, #data.tasks, inst)
 				end
 
-				if not (ismaintarget or ShouldNotAggro(attacker, v)) and v.components.combat and v.components.combat:CanBeAttacked() then
-					v:PushEvent("attacked", { attacker = attacker, damage = 0, weapon = inst })
+				if not (ismaintarget or ShouldNotAggro(thrower, v)) and v.components.combat and v.components.combat:CanBeAttacked() then
+					v:PushEvent("attacked", { attacker = thrower, damage = 0, weapon = inst })
 				end
 			end
 		end

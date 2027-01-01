@@ -119,7 +119,7 @@ local function OnHaunt(inst)
 
     local target = FindEntity(inst, 25, nil, { "character" }, { "merm", "playerghost", "INLIMBO" })
     if target then
-        onhit(inst, target)
+        OnHit(inst, target)
         return true
     else
         return false

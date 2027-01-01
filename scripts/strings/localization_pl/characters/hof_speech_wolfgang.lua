@@ -141,6 +141,7 @@ WOLFGANG.ANNOUNCE_KYNO_SAPHEALER_USED = "Wolfgang używa lekarstwa, żeby biedne
 WOLFGANG.ANNOUNCE_KYNO_SLAUGHTERTOOLS_USED = "Wolfgang zrobi mięso mocne i smaczne!"
 
 WOLFGANG.ANNOUNCE_KYNO_RUMMAGE_WAGON_EMPTY = "Mały wózek pusty."
+WOLFGANG.ANNOUNCE_KYNO_RUMMAGE_WAGON_EMPTY_PIPTON = "Mały wózekek pusty."
 
 WOLFGANG.ANNOUNCE_KYNO_HUNT_LOST_TRAIL = "Małe bąbelki znikły! Wolfgang zdezorientowany!"
 WOLFGANG.ANNOUNCE_KYNO_HUNT_LOST_TRAIL_RAIN = "Za dużo deszczu! Wolfgang nic nie widzi!"

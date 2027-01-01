@@ -188,6 +188,8 @@ local function RetrofitOceanLayouts()
 end
 
 -- From retrofitforestmap_anr.lua
+local STRUCTURE_TAGS = { "structure" }
+
 local function RetrofitNewContentPrefab(inst, prefab, min_space, dist_from_structures, canplacefn, candidtate_nodes, on_add_prefab)
 	local attempt = 1
 	local topology = TheWorld.topology

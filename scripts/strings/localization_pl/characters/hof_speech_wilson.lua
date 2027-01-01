@@ -141,6 +141,7 @@ WILSON.ANNOUNCE_KYNO_SAPHEALER_USED = "Muszę sobie przypomnieć, żeby nie dopu
 WILSON.ANNOUNCE_KYNO_SLAUGHTERTOOLS_USED = "Nauka mówi... mięso nie rośnie na drzewach!"
 
 WILSON.ANNOUNCE_KYNO_RUMMAGE_WAGON_EMPTY = "Pustka! Sammy musiał wszystko wyczyścić."
+WILSON.ANNOUNCE_KYNO_RUMMAGE_WAGON_EMPTY_PIPTON = "Pustka! Pipton musiał wszystko wyczyścić."
 
 WILSON.ANNOUNCE_KYNO_HUNT_LOST_TRAIL = "Cholera, ślad zniknął w falach..."
 WILSON.ANNOUNCE_KYNO_HUNT_LOST_TRAIL_RAIN = "Deszcz wszystko zmył..."
@@ -804,6 +805,11 @@ WILSON.DESCRIBE.KYNO_MEADOWISLAND_MERMCART =
 {
 	GENERIC = "Co dziś sprzedajesz?",
 	EMPTY = "Wszystko puste. Wrócę później, Sammy.",
+}
+
+WILSON.DESCRIBE.KYNO_MEADOWISLAND_MERMCART_PIPTON =
+{
+	EMPTY = "Wszystko puste. Wrócę później, Pipton.",
 }
 
 WILSON.DESCRIBE.KYNO_MEADOWISLAND_SELLER = "Hej! Pamiętam cię z tego strasznego miejsca."

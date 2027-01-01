@@ -13,7 +13,9 @@ if TUNING.HOF_IS_IAM_ENABLED and TUNING.HOF_IS_IAC_ENABLED then
 		"recipes_sorting",
 		"plants",
 		"fishes",
+		"fertilizers",
 		"creatures",
+		"characters",
 		"traders",
 		"economy",
 		"antivenom",
@@ -21,6 +23,7 @@ if TUNING.HOF_IS_IAM_ENABLED and TUNING.HOF_IS_IAC_ENABLED then
 		"loots",
 		"mermcart",
 		"world",
+		"widgets",
 		"scrapbook", -- Needs to load after everything above.
 	}
 

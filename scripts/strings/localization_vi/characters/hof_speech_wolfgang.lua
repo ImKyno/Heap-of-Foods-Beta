@@ -141,6 +141,7 @@ WOLFGANG.ANNOUNCE_KYNO_SAPHEALER_USED = "Wolfgang dùng thuốc giúp cây tội
 WOLFGANG.ANNOUNCE_KYNO_SLAUGHTERTOOLS_USED = "Wolfgang sẽ làm thịt mạnh và ngon!"
 
 WOLFGANG.ANNOUNCE_KYNO_RUMMAGE_WAGON_EMPTY = "Xe nhỏ trống rỗng."
+WOLFGANG.ANNOUNCE_KYNO_RUMMAGE_WAGON_EMPTY_PIPTON = "Xe nhỏ trống rỗng."
 
 WOLFGANG.ANNOUNCE_KYNO_HUNT_LOST_TRAIL = "Bong bóng nhỏ biến mất! Wolfgang bối rối!"
 WOLFGANG.ANNOUNCE_KYNO_HUNT_LOST_TRAIL_RAIN = "Mưa quá mạnh! Wolfgang không thấy!"

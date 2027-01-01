@@ -127,7 +127,9 @@ local function SetProductSymbol(inst, product, overridebuild)
 
 	inst.AnimState:ShowSymbol("product_sign")
 	inst.AnimState:ShowSymbol("product_image")
-	inst.AnimState:OverrideSymbol("product_image", resolvefilepath("images/inventoryimages/hof_inventoryimages.xml"), overridesymbol..".tex")
+
+	local icon = HofGetIcon(overridesymbol)..".tex"
+	inst.AnimState:OverrideSymbol("product_image", GetInventoryItemAtlas(icon), icon)
 end
 
 local function ShowProductImage(inst)

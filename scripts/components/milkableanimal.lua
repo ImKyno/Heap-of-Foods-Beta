@@ -117,7 +117,7 @@ function MilkableAnimal:Regen()
 end
 
 function MilkableAnimal:CanBeMilked()
-	return canbemilked
+	return self.canbemilked
 end
 
 function MilkableAnimal:Milk(milker)

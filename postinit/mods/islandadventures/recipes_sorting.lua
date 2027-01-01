@@ -43,6 +43,7 @@ SortAfter("kyno_spatula_obsidian",                        "kyno_spatula_gold",  
 SortAfter("kyno_ardentpowder",                            "kyno_opalpreciouspowder",                  "CRAFTING_STATION")
 SortAfter("kyno_sugar_bamboo",                            "kyno_sugar",                               "CRAFTING_STATION")
 
+SortAfter("meadowislandtrader_cactus_flower",             "meadowislandtrader_succulent_picked",      "CRAFTING_STATION")
 SortAfter("meadowislandtrader_kyno_itemslicer_obsidian",  "meadowislandtrader_kyno_itemslicer_gold",  "CRAFTING_STATION")
 
 if AllRecipes["kyno_sugar_bamboo_w"] ~= nil then

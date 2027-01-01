@@ -232,7 +232,7 @@ local contributors =
 		name = "Eventide",
 		icon = "contributor_eventide.tex",
 		badges = { "donator", "betatester", "loc_pt" },
-		specialbadges = { "supporter", "secret" },
+		specialbadges = { "supporter", "secret", "heatwaves" },
 		favoritefoods = { "jawsbreaker", "gorge_bacon_wrapped", "onigiris", "sugarbombs", "nukacola_quantum" },
 		puppet = 
 		{
@@ -691,7 +691,7 @@ local contributors =
 		name = "Nuka-Cherry",
 		icon = "contributor_nuka_cherry.tex",
 		badges = { "donator", "betatester" },
-		specialbadges = { "supporter" },
+		specialbadges = { "supporter", "heatwaves" },
 		favoritefoods = { "nukacola", "nukacola_quantum", "nukacola_dark", "nukacola_twist", "nukacola_bramble" },
 		puppet = 
 		{
@@ -861,7 +861,7 @@ local contributors =
 	{
 		name = "Silver the Absol",
 		icon = "contributor_silver_the_absol.tex",
-		specialbadges = { "supporter" },
+		specialbadges = { "supporter", "heatwaves" }, -- Awarded since they did the previous unofficial patch.
 		favoritefoods = { "gorge_crab_ravioli", "gorge_fishburger", "gorge_fishball_skewers", "tea", "cavetubertea" },
 		puppet = 
 		{

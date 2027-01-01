@@ -1,5 +1,6 @@
 local _G             = GLOBAL
 local require        = _G.require
+local UpvalueHacker  = require("tools/hof_upvaluehacker")
 local PlantBoostable = require("components/plantboostable")
 
 local WRAPPED_STAGES = {}
@@ -249,7 +250,9 @@ local function BoostablePostInit(inst)
 	inst._original_transplanted = nil
 	inst._vitality_active = false
 
-	inst:AddComponent("plantboostable")
+	if inst.components.plantboostable == nil then
+		inst:AddComponent("plantboostable")
+	end
 
 	local _OnSave = inst.OnSave
 	local _OnLoad = inst.OnLoad
@@ -566,4 +569,159 @@ AddPrefabPostInit("obsidianmachete", function(inst)
 	if inst.components.tool ~= nil then
 		inst.components.tool:EnableToughWork(true)
 	end
+end)
+
+-- The regular ones are poisonous.
+local function PoisonousTuberPostInit(inst)
+	if not _G.TheWorld.ismastersim then
+		return inst
+	end
+
+	if _G.HofIsIslandWorld() and inst.components.edible ~= nil then
+		local _oneaten = inst.components.edible.oneaten
+
+		inst.components.edible:SetOnEatenFn(function(inst, eater, ...)
+			if _oneaten ~= nil then
+				_oneaten(inst, eater, ...)
+			end
+
+			if eater ~= nil and eater.components.poisonable ~= nil then
+				eater.components.poisonable:Poison()
+			end
+		end)
+	end
+end
+
+AddPrefabPostInit("kyno_cavetuber",        PoisonousTuberPostInit)
+AddPrefabPostInit("kyno_cavetuber_cooked", PoisonousTuberPostInit)
+
+-- Ramming the Great Tree Trunk with the Quackering Ram is the same as hitting it with a boat.
+local RAM_BOAT =
+{
+	components =
+	{
+		boatphysics =
+		{
+			max_velocity = 1,
+			GetVelocity  = function() return 1 end,
+		},
+	},
+}
+
+AddPrefabPostInit("quackeringram", function(inst)
+	if not _G.TheWorld.ismastersim then
+		return inst
+	end
+
+	if inst.components.rammer ~= nil then
+		local HitCommon    = UpvalueHacker.GetUpvalue(inst.components.rammer.onramtargetfn, "HitCommon")
+		local _CheckRamHit = inst.components.rammer.CheckRamHit
+
+		inst.components.rammer.CheckRamHit = function(self, ...)
+			_CheckRamHit(self, ...)
+
+			local sailor = self.sailor
+
+			if self.oncooldown or sailor == nil or sailor.Physics == nil or not self.inst:IsValid() then
+				return
+			end
+
+			-- They are too big for the regular range.
+			local x, y, z = self.inst.Transform:GetWorldPosition()
+			local range   = sailor.Physics:GetRadius() + self.hitRadius * 2
+
+			for _, ent in ipairs(_G.TheSim:FindEntities(x, y, z, range + 4, { "cocoon_home" })) do
+				if ent.prefab == "watertree_pillar" and self:IsInHitCone(ent) then
+					ent:PushEvent("on_collide", { other = RAM_BOAT, hit_dot_velocity = 1 })
+
+					if HitCommon ~= nil then
+						HitCommon(self.inst, ent)
+					else
+						if self.inst.components.finiteuses ~= nil then
+							self.inst.components.finiteuses:Use()
+						end
+
+						self:StartCooldown()
+					end
+
+					break
+				end
+			end
+		end
+	end
+end)
+
+-- Chilled Nettles only grow during the Hurricane Season.
+local NETTLE_PAUSE  = "hof_hurricane"
+local NETTLE_SEASON = _G.SEASONS.WET
+
+local WEED_SEED_TABLE    = require("prefabs/weed_defs").weighted_seed_table
+local NETTLE_SEED_WEIGHT = WEED_SEED_TABLE.weed_icenettle
+
+local function UpdateNettleSeeds(inst, season)
+	WEED_SEED_TABLE.weed_icenettle = season == NETTLE_SEASON and NETTLE_SEED_WEIGHT or nil
+end
+
+local function NettleWorldPostInit(inst)
+	if not inst.ismastersim then
+		return inst
+	end
+
+	inst:WatchWorldState("season", UpdateNettleSeeds)
+	UpdateNettleSeeds(inst, inst.state.season)
+end
+
+AddPrefabPostInit("shipwrecked",  NettleWorldPostInit)
+AddPrefabPostInit("volcanoworld", NettleWorldPostInit)
+
+local function UpdateNettle(inst)
+	local growable = inst.components.growable
+	local timer    = inst.components.timer
+
+	if _G.TheWorld.state.season == NETTLE_SEASON then
+		if growable ~= nil then
+			growable.pausereasons[NETTLE_PAUSE] = nil
+
+			if inst.components.burnable == nil or not inst.components.burnable:IsBurning() then
+				growable:Resume()
+			end
+		end
+
+		if timer ~= nil and timer:TimerExists("spread") then
+			timer:ResumeTimer("spread")
+		end
+	else
+		if growable ~= nil then
+			growable:Pause(NETTLE_PAUSE)
+		end
+
+		if timer ~= nil and timer:TimerExists("spread") then
+			timer:PauseTimer("spread")
+		end
+	end
+end
+
+AddPrefabPostInit("weed_icenettle", function(inst)
+	if not _G.TheWorld.ismastersim then
+		return inst
+	end
+
+	if not _G.HofIsIslandWorld() then
+		return
+	end
+
+	if inst.components.growable ~= nil then
+		local _StartGrowing = inst.components.growable.StartGrowing
+
+		inst.components.growable.StartGrowing = function(self, ...)
+			_StartGrowing(self, ...)
+
+			if _G.TheWorld.state.season ~= NETTLE_SEASON then
+				self:Pause(NETTLE_PAUSE)
+			end
+		end
+	end
+
+	inst:WatchWorldState("season", UpdateNettle)
+	inst:DoTaskInTime(0, UpdateNettle)
 end)

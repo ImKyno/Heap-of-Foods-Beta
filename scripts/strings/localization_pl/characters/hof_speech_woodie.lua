@@ -141,6 +141,7 @@ WOODIE.ANNOUNCE_KYNO_SAPHEALER_USED = "Pomogę ci tylko raz, drzewo."
 WOODIE.ANNOUNCE_KYNO_SLAUGHTERTOOLS_USED = "Przepraszam, stworzonko. Krąg życia, co nie?"
 
 WOODIE.ANNOUNCE_KYNO_RUMMAGE_WAGON_EMPTY = "No cóż, wygląda na to, że Sammy skończył zapasy."
+WOODIE.ANNOUNCE_KYNO_RUMMAGE_WAGON_EMPTY_PIPTON = "No cóż, wygląda na to, że Pipton skończył zapasy."
 
 WOODIE.ANNOUNCE_KYNO_HUNT_LOST_TRAIL = "Zgubiliśmy ślad, Lucy. Za dużo wody wokół."
 WOODIE.ANNOUNCE_KYNO_HUNT_LOST_TRAIL_RAIN = "Deszcz zbyt mocny, Lucy. Nie da się nic śledzić."

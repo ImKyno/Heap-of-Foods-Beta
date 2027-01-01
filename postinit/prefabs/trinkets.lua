@@ -13,13 +13,13 @@ local TRINKETS =
 	},
 }
 
-local function TrinketPostInit(inst)
+local function TrinketPostInit(inst, index)
 	if not _G.TheWorld.ismastersim then
 		return inst
 	end
 
 	if inst.components.tradable ~= nil then
-		inst.components.tradable.octopusvalue = TUNING.OCTOPUS_VALUES.TRINKETS[i] or 3
+		inst.components.tradable.octopusvalue = TUNING.OCTOPUS_VALUES.TRINKETS[index] or 3
 	end
 end
 
@@ -40,7 +40,9 @@ local function TrinketCustomPostInit(inst)
 end
 
 for i = 1, _G.NUM_TRINKETS do
-	AddPrefabPostInit("trinket_"..i, TrinketPostInit)
+	AddPrefabPostInit("trinket_"..i, function(inst)
+		TrinketPostInit(inst, i)
+	end)
 end
 
 for k, v in pairs(TRINKETS) do

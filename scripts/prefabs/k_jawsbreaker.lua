@@ -9,8 +9,31 @@ local assets =
 	Asset("ATLAS_BUILD", "images/inventoryimages/hof_inventoryimages.xml", 256),
 }
 
+local assets_ardent =
+{
+	Asset("ANIM", "anim/jawsbreaker.zip"),
+	Asset("ANIM", "anim/jawsbreaker_ardent.zip"),
+	Asset("ANIM", "anim/swap_jawsbreaker_ardent.zip"),
+	Asset("ANIM", "anim/jawsbreaker_ardent_ornament.zip"),
+
+	Asset("IMAGE", "images/inventoryimages/hof_inventoryimages_ia.tex"),
+	Asset("ATLAS", "images/inventoryimages/hof_inventoryimages_ia.xml"),
+	Asset("ATLAS_BUILD", "images/inventoryimages/hof_inventoryimages_ia.xml", 256),
+}
+
 local prefabs =
 {
+	"reticule",
+	"reticuleaoe",
+	"reticuleaoeping",
+	"splash_green",
+}
+
+local prefabs_ardent =
+{
+	"explode_large",
+	"explodering_fx",
+	"obsidiancoconade_explode_fx",
 	"reticule",
 	"reticuleaoe",
 	"reticuleaoeping",
@@ -22,18 +45,63 @@ local PROJECTILE_COLLISION_MASK = COLLISION.GROUND
 local function OnHit(inst, attacker, target)
 	local x, y, z = inst.Transform:GetWorldPosition()
 
-	if not TheWorld.Map:IsOceanAtPoint(x, y, z) then
-		SpawnPrefab("jawsbreaker").Transform:SetPosition(x, y, z)
-	else
+	local jawsbreaker = SpawnPrefab("jawsbreaker")
+	jawsbreaker.Transform:SetPosition(x, 0, z)
+
+	if TheWorld.Map:IsOceanAtPoint(x, y, z) then
 		SpawnPrefab("splash_green").Transform:SetPosition(x, y, z)
-		SpawnPrefab("jawsbreaker").Transform:SetPosition(x, y, z)
+
+		if jawsbreaker.components.floater ~= nil and jawsbreaker.components.inventoryitem ~= nil then
+			jawsbreaker.components.floater.splash = false
+			jawsbreaker.components.inventoryitem:SetLanded(true, false)
+			jawsbreaker.components.floater.splash = true
+		end
 	end
 	
 	inst:Remove()
 end
 
+local function OnExplode(inst)
+	local x, y, z = inst.Transform:GetWorldPosition()
+
+	SpawnPrefab("obsidiancoconade_explode_fx").Transform:SetPosition(x, y, z)
+
+	for _, fx_prefab in ipairs({ "explode_large", "explodering_fx" }) do
+		local fx = SpawnPrefab(fx_prefab)
+
+		fx.Transform:SetPosition(x, y, z)
+		fx.Transform:SetScale(1.3, 1.3, 1.3)
+	end
+end
+
+local function OnHitArdent(inst, attacker, target)
+	local x, y, z = inst.Transform:GetWorldPosition()
+
+	if TheWorld.Map:IsOceanAtPoint(x, y, z) then
+		SpawnPrefab("splash_green").Transform:SetPosition(x, y, z)
+	end
+
+	inst:AddTag("toughworker")
+
+	inst:AddComponent("explosive")
+	inst.components.explosive:SetOnExplodeFn(OnExplode)
+	inst.components.explosive.explosivedamage = TUNING.COCONADE_OBSIDIAN_DAMAGE
+	inst.components.explosive.explosiverange = TUNING.COCONADE_OBSIDIAN_EXPLOSIONRANGE
+	inst.components.explosive.buildingdamage = TUNING.COCONADE_OBSIDIAN_BUILDINGDAMAGE
+
+	if attacker ~= nil and attacker:IsValid() then
+		if attacker:HasTag("player") and not TheNet:GetPVPEnabled() then
+			inst.components.explosive:SetPvpAttacker(attacker)
+		else
+			inst.components.explosive:SetAttacker(attacker)
+		end
+	end
+
+	inst.components.explosive:OnBurnt()
+end
+
 local function OnEquip(inst, owner)
-	owner.AnimState:OverrideSymbol("swap_object", "swap_jawsbreaker", "swap_jawsbreaker")
+	owner.AnimState:OverrideSymbol("swap_object", inst.swap_build, "swap_jawsbreaker")
 	
 	owner.AnimState:Show("ARM_carry")
 	owner.AnimState:Hide("ARM_normal")
@@ -50,7 +118,13 @@ local function OnThrown(inst)
 	inst:AddTag("NOCLICK")
 	inst.persists = false
 
-	inst.AnimState:PlayAnimation("spin_loop")
+	if inst.components.inventoryitem ~= nil then
+		inst.components.inventoryitem:SetLanded(false, false)
+		inst.components.inventoryitem.pushlandedevents = false
+	end
+
+	inst.AnimState:PlayAnimation("spin_loop", true)
+	inst.AnimState:SetDeltaTimeMultiplier(1.5)
 
 	inst.Physics:SetMass(1)
 	inst.Physics:SetFriction(0)
@@ -74,12 +148,47 @@ local function ReticuleTargetFn()
 	return pos
 end
 
+local function ReticuleTargetFnArdent()
+	return Vector3(ThePlayer.entity:LocalToWorldSpace(12, 0, 0))
+end
+
 local function OnAddProjectile(inst)
-	inst.components.complexprojectile:SetHorizontalSpeed(15)
-	inst.components.complexprojectile:SetGravity(-35)
-	inst.components.complexprojectile:SetLaunchOffset(Vector3(.25, 1, 0))
-	inst.components.complexprojectile:SetOnLaunch(OnThrown)
-	inst.components.complexprojectile:SetOnHit(OnHit)
+	if inst.components.complexprojectile ~= nil then
+		inst.components.complexprojectile:SetHorizontalSpeed(15)
+		inst.components.complexprojectile:SetGravity(-35)
+		inst.components.complexprojectile:SetLaunchOffset(Vector3(.25, 1, 0))
+		inst.components.complexprojectile:SetOnLaunch(OnThrown)
+		inst.components.complexprojectile:SetOnHit(OnHit)
+	end
+end
+
+local function OnAddProjectileArdent(inst)
+	OnAddProjectile(inst)
+
+	if inst.components.complexprojectile ~= nil then
+		inst.components.complexprojectile:SetHorizontalSpeed(27)
+		inst.components.complexprojectile:SetOnHit(OnHitArdent)
+	end
+end
+
+local function ThrowArdent(self, pt, thrower)
+	if thrower == nil or not thrower:HasTag("player") or thrower.components.inventory == nil then
+		return self:_Throw(pt, thrower)
+	end
+
+	local projectile = thrower.components.inventory ~= nil and thrower.components.inventory:DropItem(self.inst, false)
+
+	if projectile ~= nil then
+		if projectile.components.oceanthrowable ~= nil then
+			projectile.components.oceanthrowable:AddProjectile()
+		end
+
+		if projectile.components.complexprojectile ~= nil then
+			projectile.components.complexprojectile:Launch(Vector3(pt:Get()), thrower)
+		end
+	end
+
+	return true
 end
 
 local function OnPutInInventory(inst, owner)
@@ -99,17 +208,33 @@ local function OnEaten(inst, eater)
 	end
 end
 
+local function ExplodeOnEater(eater)
+	local jawsbreaker = SpawnPrefab("jawsbreaker_ardent")
+
+	jawsbreaker.Transform:SetPosition(eater.Transform:GetWorldPosition())
+	OnHitArdent(jawsbreaker, eater)
+
+	if eater:IsValid() and eater.components.health ~= nil and not eater.components.health:IsDead() then
+		eater.components.health:DoDelta(-TUNING.KYNO_JAWSBREAKER_ARDENT_EATEN_DAMAGE, nil, "jawsbreaker_ardent", nil, nil, true)
+	end
+end
+
+-- Waits for the food to be removed from the eater first.
+local function OnEatenArdent(inst, eater)
+	eater:DoTaskInTime(0, ExplodeOnEater)
+end
+
 local function OnLanded(inst)
 	local x, y, z = inst.Transform:GetWorldPosition()
 	
 	if TheWorld.Map:IsOceanAtPoint(x, y, z, false) then
-		inst.AnimState:PlayAnimation("idle_water")
+		inst.AnimState:PlayAnimation("idle_water", true)
 	else
 		inst.AnimState:PlayAnimation("idle")
 	end
 end
 
-local function fn()
+local function commonfn(build, reticulefn)
 	local inst = CreateEntity()
 	
 	inst.entity:AddTransform()
@@ -120,15 +245,20 @@ local function fn()
 	inst.Transform:SetTwoFaced()
 	
 	MakeInventoryPhysics(inst)
-	MakeInventoryFloatable(inst)
+	MakeInventoryFloatable(inst, "med", .02, .72)
 
 	inst.AnimState:SetBank("jawsbreaker")
-	inst.AnimState:SetBuild("jawsbreaker")
-	inst.AnimState:PlayAnimation("idle_water")
+	inst.AnimState:SetBuild(build)
+
+	if build ~= "jawsbreaker" then
+		inst.AnimState:OverrideSymbol("jawsbreaker", build, build)
+	end
+
+	inst.AnimState:PlayAnimation("idle")
 	inst.AnimState:SetDeltaTimeMultiplier(.75)
 
 	inst:AddComponent("reticule")
-	inst.components.reticule.targetfn = ReticuleTargetFn
+	inst.components.reticule.targetfn = reticulefn
 	inst.components.reticule.ease = true
 
 	inst:AddTag("honeyed")
@@ -147,8 +277,10 @@ local function fn()
 		return inst
 	end
 
-	inst.winter_ornamentid = "jawsbreaker"
-	inst.winter_ornament_build = "jawsbreaker_ornament"
+	inst.swap_build = "swap_"..build
+
+	inst.winter_ornamentid = build
+	inst.winter_ornament_build = build.."_ornament"
 
 	inst:AddComponent("locomotor")
 	inst:AddComponent("inspectable")
@@ -191,4 +323,31 @@ local function fn()
 	return inst
 end
 
-return Prefab("jawsbreaker", fn, assets, prefabs)
+local function fn()
+	return commonfn("jawsbreaker", ReticuleTargetFn)
+end
+
+local function ardentfn()
+	local inst = commonfn("jawsbreaker_ardent", ReticuleTargetFnArdent)
+
+	if not TheWorld.ismastersim then
+		return inst
+	end
+
+	inst.components.oceanthrowable:SetOnAddProjectileFn(OnAddProjectileArdent)
+	inst.components.edible:SetOnEatenFn(OnEatenArdent)
+
+	inst:AddComponent("throwable")
+	inst.components.throwable._Throw = inst.components.throwable.Throw
+	inst.components.throwable.Throw = ThrowArdent
+
+	return inst
+end
+
+local prefs = { Prefab("jawsbreaker", fn, assets, prefabs) }
+
+if TUNING.HOF_IS_IAM_ENABLED and TUNING.HOF_IS_IAC_ENABLED then
+	table.insert(prefs, Prefab("jawsbreaker_ardent", ardentfn, assets_ardent, prefabs_ardent))
+end
+
+return unpack(prefs)

@@ -141,6 +141,7 @@ WINONA.ANNOUNCE_KYNO_SAPHEALER_USED = "Pronto, te consertei."
 WINONA.ANNOUNCE_KYNO_SLAUGHTERTOOLS_USED = "As ferramentas tornam o trabalho sujo mais fácil."
 
 WINONA.ANNOUNCE_KYNO_RUMMAGE_WAGON_EMPTY = "Nada sobrou. Sammy deve ter guardado tudo já."
+WINONA.ANNOUNCE_KYNO_RUMMAGE_WAGON_EMPTY_PIPTON = "Nada sobrou. Pipton deve ter guardado tudo já."
 
 WINONA.ANNOUNCE_KYNO_HUNT_LOST_TRAIL = "Lá se foi a trilha. De volta à estaca zero."
 WINONA.ANNOUNCE_KYNO_HUNT_LOST_TRAIL_RAIN = "Aff, todo aquele esforço—pelo ralo."
@@ -801,6 +802,11 @@ WINONA.DESCRIBE.KYNO_MEADOWISLAND_SHOP =
 	OCCUPIED = "Acho que o Sammy tá dormindo.",
 }
 
+WINONA.DESCRIBE.KYNO_MEADOWISLAND_SHOP_PIPTON =
+{
+	OCCUPIED = "Acho que o Pipton tá dormindo.",
+}
+
 WINONA.DESCRIBE.KYNO_MEADOWISLAND_MERMCART =
 {
 	GENERIC = "Essas são umas colheitas bem grandes.",
@@ -1423,6 +1429,7 @@ WINONA.DESCRIBE.OPALPRECIOUSLOLLIPOP = "Doce brilhante com resultados imprevisí
 WINONA.DESCRIBE.KYNO_ARDENTPOWDER = "Parece que saiu direto da fornalha."
 WINONA.DESCRIBE.ARDENTCREAM = "Creme com a caldeira ainda ligada."
 WINONA.DESCRIBE.ARDENTLOLLIPOP = "Doce quente, resultado arriscado. Já tive turnos piores."
+WINONA.DESCRIBE.JAWSBREAKER_ARDENT = "Manusear com cuidado. E jogar bem longe."
 
 WINONA.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "Esse é um tipo de maçã incomum."
 

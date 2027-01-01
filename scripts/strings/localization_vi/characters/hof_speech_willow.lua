@@ -808,6 +808,11 @@ WILLOW.DESCRIBE.KYNO_MEADOWISLAND_MERMCART =
 	EMPTY = "Chán ghê. Hết sạch rồi.",
 }
 
+WILLOW.DESCRIBE.KYNO_MEADOWISLAND_MERMCART_PIPTON =
+{
+	GENERIC = "Mình cứ lấy đồ trên xe của ông ta không được à?",
+}
+
 WILLOW.DESCRIBE.KYNO_MEADOWISLAND_SELLER = "Ồ tốt quá... Lại gặp nhau rồi."
 WILLOW.DESCRIBE.KYNO_MEADOWISLAND_POND = "Không biết nếu xả nước thì nó xoáy theo hướng nào nhỉ?"
 WILLOW.DESCRIBE.KYNO_MEADOWISLAND_PLANTY = "Toàn mùi cây cỏ."

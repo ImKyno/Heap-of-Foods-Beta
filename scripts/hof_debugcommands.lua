@@ -885,7 +885,7 @@ function c_hofrecipe(recipename)
 	{
 		"hof_foodrecipes",
 		"hof_foodrecipes_warly",
-		"hof_foodrecipes_item",
+		"hof_foodrecipes_items",
 		"hof_foodrecipes_seasonal",
 		"hof_brewrecipes_keg",
 		"hof_brewrecipes_jar",
@@ -893,6 +893,7 @@ function c_hofrecipe(recipename)
 
 	if TUNING.HOF_IS_IAM_ENABLED and TUNING.HOF_IS_IAC_ENABLED then
 		table.insert(recipe_sources, "hof_foodrecipes_ia")
+		table.insert(recipe_sources, "hof_foodrecipes_items_ia")
 		table.insert(recipe_sources, "hof_brewrecipes_ia")
 	end
 

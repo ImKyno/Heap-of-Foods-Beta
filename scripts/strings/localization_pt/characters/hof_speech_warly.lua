@@ -813,8 +813,8 @@ WARLY.DESCRIBE.KYNO_MEADOWISLAND_PLANTY = "Me pergunto se é comestível."
 WARLY.DESCRIBE.KYNO_MEADOWISLAND_SANDHILL = "A areia formou um pequeno monte."
 WARLY.DESCRIBE.KYNO_MEADOWISLAND_MERMFISHER = "Você traz o mar consigo."
 
-WARLY.DESCRIBE.KYNO_SAMMYHAT = "Ainda é um pouco interessante."
-WARLY.DESCRIBE.KYNO_PIPTONHAT = "Ainda é um pouco interessante."
+WARLY.DESCRIBE.KYNO_SAMMYHAT = "Está um pouco molhado."
+WARLY.DESCRIBE.KYNO_PIPTONHAT = "Está um pouco molhado."
 
 WARLY.DESCRIBE.KINGFISHER = "O bico seria excelente para espetar comida."
 
@@ -1423,6 +1423,7 @@ WARLY.DESCRIBE.OPALPRECIOUSLOLLIPOP = "Um doce deslumbrante com uma surpresa esc
 WARLY.DESCRIBE.KYNO_ARDENTPOWDER = "Um ingrediente ousado! Use com moderação."
 WARLY.DESCRIBE.ARDENTCREAM = "Magnífico! Quente, defumado e audacioso."
 WARLY.DESCRIBE.ARDENTLOLLIPOP = "Um doce flamejante com uma surpresa escondida dentro."
+WARLY.DESCRIBE.JAWSBREAKER_ARDENT = "Um sabor explosivo. Literalmente."
 
 WARLY.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "Magnífico! Embora eu suspeite que esse brilho seja mais do que mera decoração."
 

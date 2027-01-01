@@ -14,7 +14,9 @@ Também concede +2 de Sorte por um certo período.
 STRINGS.UI.CRAFTING_FILTERS.MEALING = "Ingredientes Culinários"
 STRINGS.UI.CRAFTING_FILTERS.SERENITYSHOP = "Suprimentos do Ancião"
 STRINGS.UI.CRAFTING_FILTERS.MEADOWSHOP = "Empório do Sammy"
+STRINGS.UI.CRAFTING_FILTERS.MEADOWSHOP_PIPTON = "Empório do Pipton"
 STRINGS.UI.CRAFTING_FILTERS.DECIDUOUSSHOP = "Armazém do Partitio"
+STRINGS.UI.CRAFTING_FILTERS.DECIDUOUSSHOP_MARCUS = "Armazém do Marcus"
 
 STRINGS.UI.CRAFTING.NEEDSMEALING = "Use a Pedra de Preparação para produzir este ingrediente!"
 STRINGS.UI.CRAFTING.NEEDSMEALING_ONE = "Use a Pedra de Preparação para produzir este ingrediente!"
@@ -89,6 +91,7 @@ STRINGS.UI.COOKBOOK.FOOD_EFFECTS_DAMAGEREDUCTION = "Aumenta a defesa\nBeba com m
 STRINGS.UI.COOKBOOK.FOOD_EFFECTS_CLEAR = "Limpa todos os efeitos colaterais"
 STRINGS.UI.COOKBOOK.FOOD_EFFECTS_FROG = "Pacifica sapos próximos"
 STRINGS.UI.COOKBOOK.FOOD_EFFECTS_RUM = "Dano aumentado contra piratas" -- "O que há dentro?"
+STRINGS.UI.COOKBOOK.FOOD_EFFECTS_SAILING = "Dano aumentado ao navegar"
 STRINGS.UI.COOKBOOK.FOOD_EFFECTS_BONESOUP = "Dano aumentado contra minhocas"
 STRINGS.UI.COOKBOOK.FOOD_EFFECTS_ANTIVENOM = "Cura envenenamento"
 STRINGS.UI.COOKBOOK.FOOD_EFFECTS_TEQUILA = "Retorce o espaço-tempo"
@@ -107,6 +110,7 @@ STRINGS.UI.COOKBOOK.FOOD_EFFECTS_EATER = "Acelera a digestão"
 STRINGS.UI.COOKBOOK.FOOD_EFFECTS_ANTLION = "Sacia o monstro"
 STRINGS.UI.COOKBOOK.FOOD_EFFECTS_CRAB = "Dano aumentado contra caranguejos"
 STRINGS.UI.COOKBOOK.FOOD_EFFECTS_JAWSBREAKER = "Atrai criaturas do oceano"
+STRINGS.UI.COOKBOOK.FOOD_EFFECTS_JAWSBREAKER_ARDENT = "Explode se arremessado ou comido"
 STRINGS.UI.COOKBOOK.FOOD_EFFECTS_FIREIMMUNITY = "Garante imunidade contra dano de fogo"
 STRINGS.UI.COOKBOOK.FOOD_EFFECTS_AMPHIBIAN = "Dano aumentado contra sapos" -- "amphibians" is too large for Cookbook.
 STRINGS.UI.COOKBOOK.FOOD_EFFECTS_ENLIGHTENMENT = "Ilumina a mente"
@@ -613,6 +617,7 @@ STRINGS.KYNO_ARDENTLOLLIPOP_NAMES =
 }
 
 STRINGS.MEADOWISLANDTRADER = "Sammy\nO %s"
+STRINGS.MEADOWISLANDTRADER_PIPTON = "Pipton\nO %s"
 STRINGS.MEADOWISLANDTRADER_TITLES =
 {
 	"Mercador",
@@ -832,6 +837,7 @@ STRINGS.MEADOWISLANDTRADER_STARTDANCING_PIPTON =
 }
 
 STRINGS.DECIDUOUSFORESTTRADER = "Partitio\nO %s"
+STRINGS.DECIDUOUSFORESTTRADER_MARCUS = "Marcus\nO %s"
 STRINGS.DECIDUOUSFORESTTRADER_TITLES =
 {
 	"Mercador Orgulhoso",
@@ -1148,14 +1154,14 @@ STRINGS.FISHREGISTRY =
 	SEASON_WINTER = "Inverno",
 	SEASON_SPRING = "Primavera",
 	SEASON_SUMMER = "Verão",
-	SEASON_MILD = "Estação Amena",
-	SEASON_WET = "Estação dos Furacões",
-	SEASON_GREEN = "Estação das Monções",
-	SEASON_DRY = "Estação Seca",
+	SEASON_MILD = "Amena",
+	SEASON_WET = "Furacões",
+	SEASON_GREEN = "Monções",
+	SEASON_DRY = "Seca",
 
 	WORLD_FOREST = "Floresta",
 	WORLD_CAVE = "Cavernas",
-	WORLD_ISLAND = "Ilhas",
+	WORLD_ISLAND = "Ilha",
 	WORLD_VOLCANO = "Vulcão",
 
 	ROE_TIME = "Tempo da Ova",
@@ -1218,6 +1224,10 @@ STRINGS.CONTRIBUTORS =
 		GUIDECREATOR = "Criador de Guia",
 		GUIDECREATOR_DESC = "Concedido àqueles que criam guias para o Mod.",
 		GUIDECREATOR_RARITY = "Único",
+
+		HEATWAVES = "Desbravador Tropical",
+		HEATWAVES_DESC = "Concedido àqueles que contribuiram com a Beta Ondas de Calor.",
+		HEATWAVES_RARITY = "Legado",
 
 		LOC = "Tradutor",
 		LOC_DESC = "Concedido àqueles que contribuem com a localização do Mod.",
@@ -2021,9 +2031,13 @@ STRINGS.NAMES.KYNO_FISHERMERMHUT_WURT = "Barraco de Merm Pescador"
 STRINGS.RECIPE_DESC.KYNO_FISHERMERMHUT_WURT = "Uma casa digna de um Merm pescador."
 
 STRINGS.NAMES.KYNO_MEADOWISLAND_SHOP = "Empório do Sammy"
+STRINGS.NAMES.KYNO_MEADOWISLAND_SHOP_PIPTON = "Empório do Pipton"
 STRINGS.NAMES.KYNO_MEADOWISLAND_MERMCART = "Carroça do Sammy"
+STRINGS.NAMES.KYNO_MEADOWISLAND_MERMCART_PIPTON = "Carrinho do Pipton"
 STRINGS.NAMES.KYNO_MEADOWISLAND_SELLER = "Sammy\nO Mercante" -- Placeholder.
+STRINGS.NAMES.KYNO_MEADOWISLAND_SELLER_PIPTON = "Pipton\nO Mercante" -- Placeholder.
 STRINGS.NAMES.KYNO_MEADOWISLAND_SELLER_SCRAPBOOK = "Sammy"
+STRINGS.NAMES.KYNO_MEADOWISLAND_SELLER_SCRAPBOOK_PIPTON = "Pipton"
 STRINGS.NAMES.KYNO_MEADOWISLAND_POND = "Poça de Maré"
 STRINGS.NAMES.KYNO_MEADOWISLAND_PLANTY = "Planta"
 STRINGS.NAMES.KYNO_MEADOWISLAND_SANDHILL = "Pilha de Areia"
@@ -2039,6 +2053,7 @@ STRINGS.RECIPE_DESC.OCEANFISH_MEDIUM_8_INV_M = "Peixes raros das águas do inver
 STRINGS.RECIPE_DESC.OCEANFISH_SMALL_7_INV_M = "Peixes raros das águas da primavera."
 STRINGS.RECIPE_DESC.OCEANFISH_SMALL_8_INV_M = "Peixes raros das águas do verão."
 STRINGS.RECIPE_DESC.SUCCULENT_PICKED_M = "Plantas de verão."
+STRINGS.RECIPE_DESC.CACTUS_FLOWER_M = "A parte mais bonita de algo que quer te machucar."
 STRINGS.RECIPE_DESC.MOON_CAP_M = "Cogumelo infundidos com o poder da Lua."
 STRINGS.RECIPE_DESC.TRINKET_4_M = "Ele vai tomar conta do seu jardim por você."
 STRINGS.RECIPE_DESC.TRINKET_13_M = "Isso não é suborno! Eu juro!"
@@ -2406,7 +2421,7 @@ STRINGS.RECIPE_DESC.KYNO_ITEMSLICER = "Para cortar comidas em partes menores."
 STRINGS.NAMES.KYNO_ITEMSLICER_GOLD = "Cutelo Sublime"
 STRINGS.RECIPE_DESC.KYNO_ITEMSLICER_GOLD_M = "Este ótimo cutelo pode cortar rapidamente através de qualquer coisa!"
 
-STRINGS.NAMES.KYNO_ITEMSLICER_OBSIDIAN = "Cutelo de Obsidiana"
+STRINGS.NAMES.KYNO_ITEMSLICER_OBSIDIAN = "Cutelo Ardente"
 STRINGS.RECIPE_DESC.KYNO_ITEMSLICER_OBSIDIAN_M = "Vidro vulcânico, afiado o bastante para cortar qualquer coisa!"
 
 STRINGS.NAMES.COXINHA = "Coxinha"
@@ -2468,6 +2483,7 @@ STRINGS.NAMES.RICEANDBEANS = "Arroz com Feijão"
 
 STRINGS.NAMES.KYNO_DECIDUOUSFOREST_SHOP = "Casa Decrepita"
 STRINGS.NAMES.KYNO_DECIDUOUSFOREST_SHOP_REPAIRED = "Armazém do Partitio"
+STRINGS.NAMES.KYNO_DECIDUOUSFOREST_SHOP_REPAIRED_MARCUS = "Armazém do Marcus"
 
 STRINGS.NAMES.KYNO_TRUFFLES_GROUND = "Trufas"
 
@@ -2710,7 +2726,9 @@ STRINGS.NAMES.KYNO_DAILYRECIPE_SIGN_DECOR = "Quadro de Receita"
 STRINGS.RECIPE_DESC.KYNO_DAILYRECIPE_SIGN = "A maneira clássica de dizer às pessoas o que comer."
 
 STRINGS.NAMES.KYNO_DECIDUOUSFOREST_SELLER = "Partitio\nO Mercante" -- Placeholder.
+STRINGS.NAMES.KYNO_DECIDUOUSFOREST_SELLER_MARCUS = "Marcus\nO Mercante" -- Placeholder.
 STRINGS.NAMES.KYNO_DECIDUOUSFOREST_SELLER_SCRAPBOOK = "Partitio"
+STRINGS.NAMES.KYNO_DECIDUOUSFOREST_SELLER_SCRAPBOOK_MARCUS = "Marcus"
 
 STRINGS.NAMES.KYNO_CAVETUBERTREE = "Árvore de Tubérculo das Cavernas"
 STRINGS.NAMES.KYNO_CAVETUBERTREE_BLOOMING = "Árvore de Tubérculo das Cavernas Florescida"
@@ -2853,6 +2871,7 @@ STRINGS.NAMES.KYNO_ARDENTPOWDER = "Açúcar Ardente"
 STRINGS.RECIPE_DESC.KYNO_ARDENTPOWDER = "Um ingrediente poderoso que ainda queima."
 STRINGS.NAMES.ARDENTCREAM = "Chantilly Ardente"
 STRINGS.NAMES.ARDENTLOLLIPOP = "Pirulito Ardente"
+STRINGS.NAMES.JAWSBREAKER_ARDENT = "Quebra-queixo Ardente"
 STRINGS.NAMES.NUKACOLA_ARDENT = "Nuka-Cola Ardente"
 
 STRINGS.NAMES.KYNO_CONTRIBUTORSSTATUE = "Monumento dos Contribuidores"
@@ -2864,5 +2883,5 @@ STRINGS.RECIPE_DESC.KYNO_SPATULA = "Cozinhe mais rápido e com eficiência."
 STRINGS.NAMES.KYNO_SPATULA_GOLD = "Espátula Adornada"
 STRINGS.RECIPE_DESC.KYNO_SPATULA_GOLD = "Um chef precisa estar sempre em movimento."
 
-STRINGS.NAMES.KYNO_SPATULA_OBSIDIAN = "Espátula de Obsidiana"
+STRINGS.NAMES.KYNO_SPATULA_OBSIDIAN = "Espátula Ardente"
 STRINGS.RECIPE_DESC.KYNO_SPATULA_OBSIDIAN = "Forjada no vulcão, aperfeiçoada na cozinha."

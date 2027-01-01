@@ -130,12 +130,14 @@ local TRAWLNET_LOOT = require("prefabs/trawlnet_loot_defs")
 -- Chances: 1 = Very Low, 2 = Low, 4 = Medium, 8 = High.
 local TRAWLNET_CANS =
 {
-	{ "kyno_beancan",   2 },
-	{ "kyno_meatcan",   2 },
-	{ "kyno_tomatocan", 2 },
-	{ "kyno_cokecan",   1 },
-	{ "kyno_energycan", 1 },
-	{ "kyno_sodacan",   1 },
+	{ "kyno_beancan",         2 },
+	{ "kyno_meatcan",         2 },
+	{ "kyno_tomatocan",       2 },
+	{ "kyno_cokecan",         2 },
+	{ "kyno_energycan",       2 },
+	{ "kyno_sodacan",         2 },
+	{ "jawsbreaker",          1 },
+	{ "sugarbombs_explosive", 1 },
 }
 
 for depth, chance in pairs({ medium = 2, deep = 4 }) do
@@ -146,7 +148,26 @@ for depth, chance in pairs({ medium = 2, deep = 4 }) do
 	end
 end
 
+for _, depth in ipairs({ "deep" }) do
+	local loot = TRAWLNET_LOOT.DRY_LOOT ~= nil and TRAWLNET_LOOT.DRY_LOOT[depth]
+
+	if loot then
+		table.insert(loot, { "jawsbreaker_ardent", 1 })
+	end
+end
+
+-- There are no ponds with Live Eels in the islands.
+local TRAWLNET_EEL_CHANCE = TUNING.KYNO_EEL_TRAWL_CHANCE
+
 for _, season in ipairs({ "ISLANDS_LOOT", "HURRICANE_LOOT", "DRY_LOOT" }) do
+	for _, depth in ipairs({ "shallow", "medium", "deep" }) do
+		local loot = TRAWLNET_LOOT[season] ~= nil and TRAWLNET_LOOT[season][depth]
+
+		if loot then
+			table.insert(loot, { "pondeel", TRAWLNET_EEL_CHANCE })
+		end
+	end
+
 	for _, depth in ipairs({ "medium", "deep" }) do
 		local loot = TRAWLNET_LOOT[season] ~= nil and TRAWLNET_LOOT[season][depth]
 
@@ -157,20 +178,3 @@ for _, season in ipairs({ "ISLANDS_LOOT", "HURRICANE_LOOT", "DRY_LOOT" }) do
 		end
 	end
 end
-
--- The treasures near Pipton and Marcus are already marked, their loot can only be chosen here.
-AddPrefabPostInit("buriedtreasure", function(inst)
-	if not _G.TheWorld.ismastersim then
-		return inst
-	end
-
-	local _OnLoad = inst.OnLoad
-
-	inst.OnLoad = function(inst, data, ...)
-		if data ~= nil and data.hof_treasure then
-			inst:SetRandomTreasure()
-		elseif _OnLoad ~= nil then
-			_OnLoad(inst, data, ...)
-		end
-	end
-end)

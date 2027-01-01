@@ -95,7 +95,7 @@ AddNewVeggie("kyno_radish",
 	TUNING.PERISH_MED,
 	TUNING.KYNO_RADISH_COOKED_HEALTH,
 	TUNING.KYNO_RADISH_COOKED_HUNGER,
-	TUNING.KYNO_RADISH_COOOKED_SANITY,
+	TUNING.KYNO_RADISH_COOKED_SANITY,
 	TUNING.PERISH_FAST,
 	TUNING.SEED_CHANCE_COMMON,
 	false,
@@ -949,9 +949,20 @@ WEED_DEFS.weed_icenettle.plantregistryinfo         =
 }
 
 -- Custom Behaviour for Chilled Nettle.
+-- There's no snow in the IA worlds, it uses the Hurricane Season instead.
+local function CanIceNettleAttack()
+	local state = TheWorld.state
+
+	if HofIsIslandWorld() then
+		return state.season == SEASONS.WET
+	end
+
+	return state.snowlevel ~= nil and state.snowlevel > 0
+end
+
 local function WeedIceNettleBumped(inst, target)
 	if (inst.components.burnable == nil or not inst.components.burnable.burning)
-	and TheWorld.state.snowlevel ~= nil and TheWorld.state.snowlevel > 0
+	and CanIceNettleAttack()
 	and target ~= nil and not target:HasTag("plantkin") then
 		inst.AnimState:PlayAnimation("crop_full_atk", false)
 		inst.AnimState:PushAnimation("crop_full", true)

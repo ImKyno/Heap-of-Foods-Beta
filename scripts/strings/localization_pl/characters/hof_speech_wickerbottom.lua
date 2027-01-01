@@ -806,7 +806,13 @@ WICKERBOTTOM.DESCRIBE.KYNO_MEADOWISLAND_MERMCART =
 	EMPTY = "Wygląda na to, że jest pusty.",
 }
 
+WICKERBOTTOM.DESCRIBE.KYNO_MEADOWISLAND_MERMCART_PIPTON =
+{
+	GENERIC = "Wózek wypełniony towarami.",
+}
+
 WICKERBOTTOM.DESCRIBE.KYNO_MEADOWISLAND_SELLER = "Wygląda na to, że znowu się spotykamy, drogi Sammy."
+WICKERBOTTOM.DESCRIBE.KYNO_MEADOWISLAND_SELLER_PIPTON = "Wygląda na to, że znowu się spotykamy, drogi Piptonie."
 WICKERBOTTOM.DESCRIBE.KYNO_MEADOWISLAND_POND = "Przybrzeżne kałuże to fascynujące mikroekosystemy!"
 WICKERBOTTOM.DESCRIBE.KYNO_MEADOWISLAND_PLANTY = "Bagienny kłącz."
 WICKERBOTTOM.DESCRIBE.KYNO_MEADOWISLAND_SANDHILL = "Ikoniczny kształt wydmy uformowany przez wiatr."

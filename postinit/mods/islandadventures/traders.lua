@@ -96,75 +96,32 @@ end
 
 AddPrefabPostInit("kyno_deciduousforest_shop", MarcusHousePostInit)
 
--- Both of them talk about each other, so their names are swapped.
-local RENAMES =
-{
-	{ "Sammy",                                                "Pipton" },
-	{ STRINGS.NAMES.KYNO_MEADOWISLAND_SELLER_SCRAPBOOK,       "Pipton" },
-	{ "Partitio",                                             "Marcus" },
-	{ STRINGS.NAMES.KYNO_DECIDUOUSFOREST_SELLER_SCRAPBOOK,    "Marcus" },
-}
+-- Strings with these suffixes replace the ones without them inside the IA worlds.
+-- STRINGS.NAMES.KYNO_MEADOWISLAND_SHOP_PIPTON -> STRINGS.NAMES.KYNO_MEADOWISLAND_SHOP
+local SUFFIXES = { "_PIPTON", "_MARCUS" }
 
--- These items are still from Sammy and Partitio.
-local KEEP_NAMES = { "SAMMYHAT", "PARTITIOHAT", "PIPTONHAT", "MARCUSHAT" }
+local function ReplaceStrings(strings)
+	local replacements = {}
 
-local function Rename(text)
-	text = string.gsub(text, "Pipton", "\1")
-
-	for _, v in ipairs(RENAMES) do
-		text = string.gsub(text, v[1], v[2])
-	end
-
-	text = string.gsub(text, "Marcus's", "Marcus'")
-
-	return (string.gsub(text, "\1", "Sammy"))
-end
-
-local function CanRename(key)
-	for _, v in ipairs(KEEP_NAMES) do
-		if type(key) == "string" and string.find(key, v, 1, true) then
-			return false
-		end
-	end
-
-	return true
-end
-
-local function RenameStrings(strings)
 	for k, v in pairs(strings) do
-		if CanRename(k) then
-			if type(v) == "table" then
-				RenameStrings(v)
-			elseif type(v) == "string" then
-				strings[k] = Rename(v)
+		if type(k) == "string" then
+			for _, suffix in ipairs(SUFFIXES) do
+				if #k > #suffix and string.sub(k, -#suffix) == suffix then
+					replacements[string.sub(k, 1, -#suffix - 1)] = v
+				end
 			end
 		end
 	end
-end
 
-local function RenameOurs(strings, find)
-	for k, v in pairs(strings) do
-		if type(k) == "string" and string.find(k, find) and CanRename(k) then
-			if type(v) == "table" then
-				RenameStrings(v)
-			elseif type(v) == "string" then
-				strings[k] = Rename(v)
+	for k, v in pairs(replacements) do
+		-- Lists are replaced, the others only replace the lines they have.
+		if type(v) == "table" and type(strings[k]) == "table" and v[1] == nil then
+			for name, line in pairs(v) do
+				strings[k][name] = line
 			end
+		else
+			strings[k] = v
 		end
-	end
-end
-
-local function ReplaceLines(name, suffix)
-	local lines = {}
-
-	for k, v in pairs(STRINGS) do
-		if type(k) == "string" and string.find(k, "^"..name.."_.*"..suffix.."$") then
-			lines[string.sub(k, 1, -#suffix - 1)] = v
-		end
-	end
-
-	for k, v in pairs(lines) do
-		STRINGS[k] = v
 	end
 end
 
@@ -194,23 +151,18 @@ local function UpdateTabs()
 end
 
 local function IslandWorldPostInit(inst)
-	RenameOurs(STRINGS.NAMES,                 "^KYNO_")
-	RenameOurs(STRINGS.UI.CRAFTING_FILTERS,   "SHOP$")
-	RenameOurs(STRINGS.SCRAPBOOK.SPECIALINFO, "^SAMMY")
-	RenameOurs(STRINGS.SCRAPBOOK.SPECIALINFO, "^PARTITIO")
-	RenameOurs(STRINGS,                       "^MEADOWISLANDTRADER$")
-	RenameOurs(STRINGS,                       "^DECIDUOUSFORESTTRADER$")
+	ReplaceStrings(STRINGS)
+	ReplaceStrings(STRINGS.NAMES)
+	ReplaceStrings(STRINGS.UI.CRAFTING_FILTERS)
+	ReplaceStrings(STRINGS.SCRAPBOOK.SPECIALINFO)
 
 	for _, character in pairs(STRINGS.CHARACTERS) do
-		RenameOurs(character, "KYNO_")
+		ReplaceStrings(character)
 
 		if character.DESCRIBE ~= nil then
-			RenameOurs(character.DESCRIBE, "^KYNO_")
+			ReplaceStrings(character.DESCRIBE)
 		end
 	end
-
-	ReplaceLines("MEADOWISLANDTRADER",    "_PIPTON")
-	ReplaceLines("DECIDUOUSFORESTTRADER", "_MARCUS")
 
 	CONSTRUCTION_PLANS["kyno_deciduousforest_shop"] =
 	{

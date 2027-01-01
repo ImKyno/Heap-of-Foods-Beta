@@ -1423,6 +1423,7 @@ WANDA.DESCRIBE.OPALPRECIOUSLOLLIPOP = "Hopefully this little gamble pays off."
 WANDA.DESCRIBE.KYNO_ARDENTPOWDER = "It hasn't cooled down in ages."
 WANDA.DESCRIBE.ARDENTCREAM = "Best eaten before the moment burns out."
 WANDA.DESCRIBE.ARDENTLOLLIPOP = "I can already tell this will end in flames."
+WANDA.DESCRIBE.JAWSBREAKER_ARDENT = "I give it a few seconds. At most."
 
 WANDA.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "A few seconds of freedom from reality... I'll take it."
 

@@ -383,7 +383,7 @@ local function SetProductSymbol(inst, product, overridebuild)
 	product_image.AnimState:SetFinalOffset(6) -- Otherwise it will be on the back.
 	product_image.AnimState:PlayAnimation("product_oven", false)
 
-	product_image.AnimState:OverrideSymbol("product_image", GetInventoryItemAtlas(overridesymbol..".tex"), overridesymbol..".tex")
+	product_image.AnimState:OverrideSymbol("product_image", GetInventoryItemAtlas(HofGetIcon(overridesymbol)..".tex"), HofGetIcon(overridesymbol)..".tex")
 end
 
 local function spoilfn(inst)
