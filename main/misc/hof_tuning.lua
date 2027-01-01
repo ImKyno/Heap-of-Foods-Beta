@@ -31,14 +31,14 @@ TUNING.HOF_SCRAPBOOK_EXTRAS = GetModConfigData("SCRAPBOOK2")
 TUNING.HOF_WARLYSPICES = GetModConfigData("WARLYSPICES")
 TUNING.HOF_SPICEPACKREWORK = GetModConfigData("SPICEPACK")
 
-TUNING.HOF_IS_TAP_ENABLED = _G.KnownModIndex:IsModEnabled("workshop-2428854303") or _G.KnownModIndex:IsModEnabled("workshop-3631126354") -- Seppy's Architect Pack Mod.
-TUNING.HOF_IS_NET_ENABLED = _G.KnownModIndex:IsModEnabled("workshop-2528541304") -- Not Enough Turfs Mod.
-TUNING.HOF_IS_TCP_ENABLED = _G.KnownModIndex:IsModEnabled("workshop-2174681153") -- Apparels Overload Mod.
-TUNING.HOF_IS_DHD_ENABLED = _G.KnownModIndex:IsModEnabled("workshop-3004639365") -- Dehydrated Mod.
-TUNING.HOF_IS_OTT_ENABLED = _G.KnownModIndex:IsModEnabled("workshop-3282278569") -- On To Table Mod.
-TUNING.HOF_IS_CRF_ENABLED = _G.KnownModIndex:IsModEnabled("workshop-1289779251") -- Cherry Forest Mod.
-TUNING.HOF_IS_IAM_ENABLED = _G.KnownModIndex:IsModEnabled("workshop-1467214795") -- Island Adventures Mod.
-TUNING.HOF_IS_IAC_ENABLED = _G.KnownModIndex:IsModEnabled("workshop-3435352667") -- Island Adventures Core Mod.
+TUNING.HOF_IS_TAP_ENABLED = _G.KnownModIndex:IsModEnabledAny("workshop-2428854303") or _G.KnownModIndex:IsModEnabledAny("workshop-3631126354") -- Seppy's Architect Pack Mod.
+TUNING.HOF_IS_NET_ENABLED = _G.KnownModIndex:IsModEnabledAny("workshop-2528541304") -- Not Enough Turfs Mod.
+TUNING.HOF_IS_TCP_ENABLED = _G.KnownModIndex:IsModEnabledAny("workshop-2174681153") -- Apparels Overload Mod.
+TUNING.HOF_IS_DHD_ENABLED = _G.KnownModIndex:IsModEnabledAny("workshop-3004639365") -- Dehydrated Mod.
+TUNING.HOF_IS_OTT_ENABLED = _G.KnownModIndex:IsModEnabledAny("workshop-3282278569") -- On To Table Mod.
+TUNING.HOF_IS_CRF_ENABLED = _G.KnownModIndex:IsModEnabledAny("workshop-1289779251") -- Cherry Forest Mod.
+TUNING.HOF_IS_IAM_ENABLED = _G.KnownModIndex:IsModEnabledAny("workshop-1467214795") -- Island Adventures Mod.
+TUNING.HOF_IS_IAC_ENABLED = _G.KnownModIndex:IsModEnabledAny("workshop-3435352667") -- Island Adventures Core Mod.
 
 TUNING.PROTOTYPER_TREES.MEALING           = TechTree.Create({ MEALING       = 1 })
 TUNING.PROTOTYPER_TREES.MEALING_ONE       = TechTree.Create({ MEALING       = 1 })
@@ -1681,6 +1681,7 @@ TUNING.KYNO_CAVETUBERTREE_REGROWTH_TIME_MULT = 1
 TUNING.KYNO_CAVETUBERTREE_SHORT_WORKLEFT = 9
 TUNING.KYNO_CAVETUBERTREE_TALL_WORKLEFT = 12
 TUNING.KYNO_CAVETUBERTREE_BLOOMS = true
+TUNING.KYNO_CAVETUBERTREE_BLOOM_SEASON = "spring"
 
 TUNING.KYNO_CAVETUBER_HEALTH = -10
 TUNING.KYNO_CAVETUBER_HUNGER = 12.5

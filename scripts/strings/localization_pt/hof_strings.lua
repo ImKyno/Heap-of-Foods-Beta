@@ -35,6 +35,7 @@ STRINGS.UI.CRAFTING.NEEDSDECIDUOUSSHOP_TWO = "Procure o mercante excêntrico par
 STRINGS.UI.CRAFTING.NEEDSHOFBIRTHDAY = "Disponível durante o Aniversário do Mod Amontoado de Comidas!"
 
 STRINGS.UI.CRAFTING.NEEDSSHARKBOI = "Procure por uma criatura do mar amigável o suficiênte\npara fazer esta troca!"
+STRINGS.UI.CRAFTING.NEEDSTIGERSHARK = "Apenas o tubarão mais feroz destes mares guarda este segredo!"
 STRINGS.UI.CRAFTING.NEEDSFISHINGPOND = "Pesque vezes o suficiênte para descobrir mais sobre isto!"
 
 STRINGS.UI.CRAFTING.NEEDSCOOKINGRECIPE = "Domine a arte de cozinhar para desbloquear esta receita!"
@@ -89,6 +90,7 @@ STRINGS.UI.COOKBOOK.FOOD_EFFECTS_CLEAR = "Limpa todos os efeitos colaterais"
 STRINGS.UI.COOKBOOK.FOOD_EFFECTS_FROG = "Pacifica sapos próximos"
 STRINGS.UI.COOKBOOK.FOOD_EFFECTS_RUM = "Dano aumentado contra piratas" -- "O que há dentro?"
 STRINGS.UI.COOKBOOK.FOOD_EFFECTS_BONESOUP = "Dano aumentado contra minhocas"
+STRINGS.UI.COOKBOOK.FOOD_EFFECTS_ANTIVENOM = "Cura envenenamento"
 STRINGS.UI.COOKBOOK.FOOD_EFFECTS_TEQUILA = "Retorce o espaço-tempo"
 STRINGS.UI.COOKBOOK.FOOD_EFFECTS_CURSE = "Estimula a maldição"
 STRINGS.UI.COOKBOOK.FOOD_EFFECTS_FEAR = "Espanta o medo"
@@ -602,11 +604,28 @@ STRINGS.KYNO_OPALPRECIOUSLOLLIPOP_NAMES =
 	"Apostalito",
 }
 
+STRINGS.KYNO_ARDENTLOLLIPOP_NAMES =
+{
+	"Piruleta",
+	"Pirulito do Apostador",
+	"Pirulito Ardente",
+	"Apostalito",
+}
+
 STRINGS.MEADOWISLANDTRADER = "Sammy\nO %s"
 STRINGS.MEADOWISLANDTRADER_TITLES =
 {
 	"Mercador",
 	"Merm do Pântano Lúcido",
+	"Mercador Experiente",
+	"Mercador Exótico",
+	"Vendedor do Pântano",
+}
+
+STRINGS.MEADOWISLANDTRADER_TITLES_PIPTON =
+{
+	"Mercador",
+	"Merm Consciente do Brejo",
 	"Mercador Experiente",
 	"Mercador Exótico",
 	"Vendedor do Pântano",
@@ -712,6 +731,106 @@ STRINGS.MEADOWISLANDTRADER_STARTDANCING =
 	"Hora da festa!",
 }
 
+STRINGS.MEADOWISLANDTRADER_OUTOFSTOCK_PIPTON =
+{
+	"Prateleiras vazias, receio. Que vergonha.",
+	"Não sobrou nada! Culpe as marés, não a mim.",
+	"Paciência, querido. O próximo caixote ainda está no mar.",
+}
+
+STRINGS.MEADOWISLANDTRADER_OUTOFSTOCK_FROMTRADES_PIPTON =
+{
+	"Você comprou tudo! Maravilha. Agora xô.",
+	"Esgotado! Eu sabia que me vestir bem daria lucro.",
+	"Não sobrou nem uma bugiganga. Volte depois do próximo naufrágio.",
+	"Você me deixou sem nada! Me dê um tempo para pescar mais.",
+}
+
+STRINGS.MEADOWISLANDTRADER_STARTTRADING_PIPTON =
+{
+	"O Sammy te mandou? Ah, tanto faz. Compre alguma coisa!",
+	"Bem-vindo, bem-vindo! Cuidado com a areia nos sapatos.",
+	"As melhores mercadorias que já chegaram à praia!",
+	"Olhe à vontade, mas tocar custa mais caro.",
+	"Um cliente de bom gosto! Bem, um cliente.",
+	"Levemente úmido, totalmente autêntico!",
+	"Rápido, a maresia está acabando com o meu chapéu.",
+	"Ah, sinto falta de boa companhia. Você serve.",
+}
+
+STRINGS.MEADOWISLANDTRADER_ENDTRADING_NOTRADES_PIPTON =
+{
+	"Tanto olhar e nenhuma compra?",
+	"Hmpf. Só veio olhar a vitrine.",
+	"Azar o seu! Era edição limitada.",
+	"O Sammy teria implorado. Eu tenho classe.",
+	"Volte quando encontrar algum dinheiro.",
+	"O mar te trouxe, o mar pode te levar.",
+	"Não? Então pare de atrapalhar a vista.",
+}
+
+STRINGS.MEADOWISLANDTRADER_ENDTRADING_MADETRADE_PIPTON =
+{
+	"Um prazer, como sempre! A gente se conhece?",
+	"Esplêndido fazer negócios com você!",
+	"Conte aos seus amigos! Menos ao Sammy.",
+	"Mantenha longe da água. Ou não, eu já recebi mesmo.",
+	"Bons ventos, caro cliente!",
+	"Você acabou de melhorar a minha semana.",
+	"Boa viagem! Cuidado com os crocodogs.",
+}
+
+STRINGS.MEADOWISLANDTRADER_DOTRADE_PIPTON =
+{
+	"Escolha requintada! Quase fiquei com esse.",
+	"Ooh, indo direto nas coisas chiques!",
+	"Esse sobreviveu a três naufrágios. E a mim.",
+	"Vendido! Algo mais chamou sua atenção?",
+	"Ganhei isso do Sammy no baralho.",
+	"Um investimento, de verdade!",
+	"Maravilha! Meu alfaiate agradece.",
+	"Cuidado, é praticamente uma antiguidade.",
+	"Ha! Achei que ninguém compraria isso.",
+}
+
+STRINGS.MEADOWISLANDTRADER_DOTRADEHAT_PIPTON =
+{
+	"Meu chapéu?! ...Tudo bem. Você tem cabeça para ele.",
+	"Leve. Um cavalheiro merm sempre tem um reserva.",
+	"Roxo combina com você. Não tanto quanto comigo, claro.",
+	"Cuide bem dele, está mais bem-vestido que você.",
+	"Um chapéu, pouco usado por uma lenda!",
+	"Lá se vai. Minha cabeça precisava de sol mesmo.",
+}
+
+STRINGS.MEADOWISLANDTRADER_REFUSE_PIPTON =
+{
+	"O que eu faria com isso?",
+	"Eu tenho padrões, sabia?",
+	"Argh. Devolva isso ao mar.",
+	"Nem o Sammy aceitaria isso.",
+	"Não, obrigado. E lave as mãos, por favor.",
+}
+
+STRINGS.MEADOWISLANDTRADER_GOHOME_PIPTON =
+{
+	"Hora de fechar! Meu sono de beleza me espera.",
+	"Não vendo nada com essa luz horrível.",
+	"O empório está fechado. Xô, xô.",
+	"Até a próxima, querido.",
+	"Meus pés estão me matando. Passar bem!",
+	"Até um cavalheiro merm precisa descansar.",
+}
+
+STRINGS.MEADOWISLANDTRADER_STARTDANCING_PIPTON =
+{
+	"Finalmente, um pouco de cultura nesta ilha!",
+	"Cuidado com o terno! Ah, esqueça o terno!",
+	"Observe e aprenda, marinheiro de água doce!",
+	"Eu era a estrela de todos os bailes lá em casa!",
+	"Um, dois, três e splash!",
+}
+
 STRINGS.DECIDUOUSFORESTTRADER = "Partitio\nO %s"
 STRINGS.DECIDUOUSFORESTTRADER_TITLES =
 {
@@ -720,6 +839,15 @@ STRINGS.DECIDUOUSFORESTTRADER_TITLES =
 	"Grande Mercador",
 	"Porco Vendedor",
 	"Vendedor da Floresta Decídua",
+}
+
+STRINGS.DECIDUOUSFORESTTRADER_TITLES_MARCUS =
+{
+	"Mercador Orgulhoso",
+	"Javali Artesão Mestre",
+	"Grande Mercador",
+	"Javali Vendedor",
+	"Vendedor da Selva",
 }
 
 STRINGS.DECIDUOUSFORESTTRADER_OUTOFSTOCK =
@@ -853,6 +981,137 @@ STRINGS.DECIDUOUSFORESTTRADER_APPRECIATE =
 	"EU APRECIO SUA AJUDA!",
 }
 
+STRINGS.DECIDUOUSFORESTTRADER_OUTOFSTOCK_MARCUS =
+{
+	"ACABOU TUDO! MARCUS VAI CAVAR MAIS!",
+	"SEM MERCADORIA, MEU AMIGO! A SELVA TÁ DEVAGAR HOJE!",
+	"VAZIO! QUE NEM BARRIGA DO MARCUS!",
+}
+
+STRINGS.DECIDUOUSFORESTTRADER_OUTOFSTOCK_FROMTRADES_MARCUS =
+{
+	"VOCÊ COMPROU TUDO! MARCUS TÁ RICO!",
+	"NÃO SOBROU NADA! NEM RAIZ!",
+	"LOJA VAZIA, BOLSO CHEIO! VOLTE DEPOIS!",
+	"ESPERA, MEU AMIGO! PRECISO FAREJAR MAIS MERCADORIA!",
+}
+
+STRINGS.DECIDUOUSFORESTTRADER_STARTTRADING_MARCUS =
+{
+	"MARCUS TEM AS MELHORES COISAS DA SELVA TODA!",
+	"MOEDA PRIMEIRO, CONVERSA DEPOIS!",
+	"CHEIRO DE CLIENTE! RONC!",
+	"OLHA COM OS OLHOS, PAGA COM AS MOEDAS!",
+	"FRESQUINHO DA TERRA, MEU AMIGO!",
+	"AQUELE MERM CHIQUE VENDE LIXO! MARCUS VENDE COISA BOA!",
+	"TROUXE TRUFA? NÃO? ENTÃO COMPRA ALGUMA COISA!",
+	"NÃO TEM COBRA NA MERCADORIA! MARCUS CONFERIU!",
+}
+
+STRINGS.DECIDUOUSFORESTTRADER_ENDTRADING_NOTRADES_MARCUS =
+{
+	"VOCÊ GASTA O TEMPO DO MARCUS! RONC!",
+	"SEM MOEDA? SEM NEGÓCIO!",
+	"ENTÃO VAI INCOMODAR AS COBRAS!",
+	"HMPF! MARCUS FICA COM AS COISAS BOAS!",
+	"VOLTA COM O BOLSO PESADO!",
+	"OLHAR É DE GRAÇA. NA PRÓXIMA, NÃO É!",
+	"MARCUS LEMBRA DO SEU CHEIRO!",
+}
+
+STRINGS.DECIDUOUSFORESTTRADER_ENDTRADING_MADETRADE_MARCUS =
+{
+	"DUAS PALAVRAS, MEU AMIGO: SEM REEMBOLSO!",
+	"BOM NEGÓCIO! BOM PRO MARCUS, PRINCIPALMENTE!",
+	"MARCUS GOSTA DE VOCÊ! GOSTA MAIS DE MOEDA!",
+	"VOLTE QUANDO QUISER, MÃO ABERTA!",
+	"VAI LOGO, ANTES QUE MUDE DE IDEIA!",
+	"MUITAS MOEDAS! JAVALI FELIZ!",
+	"CUIDADO COM AS COBRAS NO CAMINHO DE CASA!",
+}
+
+STRINGS.DECIDUOUSFORESTTRADER_DOTRADE_MARCUS =
+{
+	"VENDIDO! SEM DEVOLUÇÃO!",
+	"BOA ESCOLHA! MARCUS MESMO QUE CAVOU!",
+	"ISSO! MAIS MOEDA! MAIS!",
+	"ESSE SÓ TÁ UM POUQUINHO MASTIGADO!",
+	"ESCOLHA FORTE PRA CLIENTE FORTE!",
+	"MARCUS QUASE COMEU ESSE!",
+	"PREÇO ESPECIAL! ESPECIALMENTE ALTO!",
+	"COMPRE DOIS, PAGUE DOIS!",
+	"HA! MARCUS NÃO PAGARIA TUDO ISSO!",
+}
+
+STRINGS.DECIDUOUSFORESTTRADER_DOTRADEHAT_MARCUS =
+{
+	"CHAPÉU DO MARCUS? HMM... TÁ BOM, PODE LEVAR!",
+	"CUIDADO! CARRAPATOS INCLUSOS!",
+	"CHAPÉU BOM! TEM CHEIRO DE MARCUS!",
+	"AGORA VOCÊ PARECE ESPERTO! QUASE COMO O MARCUS!",
+	"MARCUS TEM MAIS CHAPÉU QUE DENTE!",
+	"TOMA! CHUVA NÃO MOLHA MAIS SUA ORELHA!",
+}
+
+STRINGS.DECIDUOUSFORESTTRADER_REFUSE_MARCUS =
+{
+	"RONC! NÃO!",
+	"MARCUS NÃO TÁ COM TANTA FOME ASSIM!",
+	"ISSO CHEIRA PIOR QUE O MARCUS!",
+	"MOEDA! MARCUS QUER MOEDA!",
+	"FICA COM ISSO! BEM LONGE!",
+	"NEM AS COBRAS QUEREM ISSO!",
+}
+
+STRINGS.DECIDUOUSFORESTTRADER_REFUSE_RUNDOWN_MARCUS =
+{
+	"MEU AMIGO! A TEMPESTADE QUEBROU A CASA DO MARCUS!",
+	"CASA PRIMEIRO! DEPOIS LOJA!",
+	"TEM CALCÁRIO? MARCUS PRECISA DE CALCÁRIO!",
+	"CHOVE EM CIMA DA MERCADORIA! SOCORRO!",
+	"ARRUMA O TELHADO, GANHA BOM PREÇO! TALVEZ!",
+}
+
+STRINGS.DECIDUOUSFORESTTRADER_REFUSE_MERM_MARCUS =
+{
+	"NADA DE CLIENTE PEIXE! RONC!",
+	"VAI COMPRAR DO MERM CHIQUE!",
+	"MARCUS SENTE CHEIRO DE PEIXE! SAI!",
+	"AQUI É SELVA DE JAVALI! NÃO DE PEIXE!",
+	"MAIS UM PASSO E O MARCUS ATACA!",
+	"LEIA A PLACA! MARCUS NÃO SABE LER, MAS VOCÊ DEVIA!",
+}
+
+STRINGS.DECIDUOUSFORESTTRADER_GOHOME_MARCUS =
+{
+	"ESCURECEU! MARCUS VAI PRA DENTRO!",
+	"HORA DO BANHO DE LAMA!",
+	"LOJA FECHADA! SONHAR COM MOEDAS!",
+	"TEM OLHO DEMAIS NA SELVA DE NOITE!",
+	"MARCUS VAI DORMIR! NÃO BATA NA PORTA!",
+	"ATÉ AMANHÃ, MEU AMIGO!",
+}
+
+STRINGS.DECIDUOUSFORESTTRADER_STARTDANCING_MARCUS =
+{
+	"PISA! PISA! PISA!",
+	"MARCUS TEM OS MELHORES CASCOS DA SELVA!",
+	"DANÇA COMO SE UMA COBRA TIVESSE TE MORDIDO!",
+	"BALANÇA A SAIA! BALANÇA A SAIA!",
+	"FESTA! MARCUS TRAZ A LAMA!",
+}
+
+STRINGS.DECIDUOUSFORESTTRADER_APPRECIATE_MARCUS =
+{
+	"A CASA É CASA DE NOVO! RONC!",
+	"VOCÊ CONSERTOU! MARCUS NUNCA ESQUECE!",
+	"OLHA! NÃO CHOVE MAIS DENTRO!",
+	"A LOJA DO MARCUS ABRIU! ESPALHA A NOTÍCIA!",
+	"BOAS MÃOS, MEU AMIGO!",
+	"LINDO! MARCUS CHORA UM POUQUINHO!",
+	"PRIMEIRO CLIENTE! SEM DESCONTO!",
+}
+
 STRINGS.FISHREGISTRY =
 {
 	TAB_FISH = "Peixes",
@@ -889,9 +1148,15 @@ STRINGS.FISHREGISTRY =
 	SEASON_WINTER = "Inverno",
 	SEASON_SPRING = "Primavera",
 	SEASON_SUMMER = "Verão",
+	SEASON_MILD = "Estação Amena",
+	SEASON_WET = "Estação dos Furacões",
+	SEASON_GREEN = "Estação das Monções",
+	SEASON_DRY = "Estação Seca",
 
 	WORLD_FOREST = "Floresta",
 	WORLD_CAVE = "Cavernas",
+	WORLD_ISLAND = "Ilhas",
+	WORLD_VOLCANO = "Vulcão",
 
 	ROE_TIME = "Tempo da Ova",
 	PRODUCT_TIME = "Tempo do Produto",
@@ -1703,6 +1968,9 @@ STRINGS.RECIPE_DESC.KYNO_BUCKET_METAL_M = "Um balde de metal que pode aguentar a
 
 STRINGS.NAMES.KYNO_BUCKET_WATER = "Balde de Água"
 
+STRINGS.NAMES.KYNO_BUCKET_BAMBOO = "Balde de Bambu"
+STRINGS.RECIPE_DESC.KYNO_BUCKET_BAMBOO = "Para armazenar líquidos, no estilo das ilhas."
+
 STRINGS.NAMES.KYNO_MILK_BEEFALO = "Leite de Bífalo"
 STRINGS.NAMES.KYNO_MILK_KOALEFANT = "Leite de Coalefante"
 
@@ -1785,6 +2053,7 @@ STRINGS.NAMES.KYNO_BOOK_GARDENING = "Horticultura, Masterizada"
 STRINGS.RECIPE_DESC.KYNO_BOOK_GARDENING = "Adquira o poder da botânica e controle as plantas à sua vontade."
 
 STRINGS.NAMES.KYNO_SAMMYHAT = "Chapéu do Sammy"
+STRINGS.NAMES.KYNO_PIPTONHAT = "Chapéu do Pipton"
 
 STRINGS.NAMES.KINGFISHER = "Martim-pescador"
 
@@ -2137,6 +2406,9 @@ STRINGS.RECIPE_DESC.KYNO_ITEMSLICER = "Para cortar comidas em partes menores."
 STRINGS.NAMES.KYNO_ITEMSLICER_GOLD = "Cutelo Sublime"
 STRINGS.RECIPE_DESC.KYNO_ITEMSLICER_GOLD_M = "Este ótimo cutelo pode cortar rapidamente através de qualquer coisa!"
 
+STRINGS.NAMES.KYNO_ITEMSLICER_OBSIDIAN = "Cutelo de Obsidiana"
+STRINGS.RECIPE_DESC.KYNO_ITEMSLICER_OBSIDIAN_M = "Vidro vulcânico, afiado o bastante para cortar qualquer coisa!"
+
 STRINGS.NAMES.COXINHA = "Coxinha"
 
 STRINGS.NAMES.LAZYDESSERT = "Sobremesa Preguiçosa"
@@ -2401,6 +2673,8 @@ STRINGS.NAMES.KYNO_HOFBIRTHDAY_6HAT = "Anniversary Hat - Ametista"
 
 STRINGS.NAMES.KYNO_HOFBIRTHDAY_SAMMYHAT = "Chapéu de Aniversário do Sammy"
 STRINGS.NAMES.KYNO_HOFBIRTHDAY_PARTITIOHAT = "Chapéu de Aniversário do Partitio"
+STRINGS.NAMES.KYNO_HOFBIRTHDAY_PIPTONHAT = "Chapéu de Aniversário do Pipton"
+STRINGS.NAMES.KYNO_HOFBIRTHDAY_MARCUSHAT = "Chapéu de Aniversário do Marcus"
 
 STRINGS.NAMES.KYNO_FISHREGISTRYHAT = "Chapéu de Pescador"
 STRINGS.RECIPE_DESC.KYNO_FISHREGISTRYHAT = "Aprimore sua experiência em pesca."
@@ -2448,6 +2722,19 @@ STRINGS.NAMES.KYNO_CAVETUBER_BLOOMING = "Tubérculo das Cavernas Florescido"
 STRINGS.NAMES.KYNO_CAVETUBER_BLOOMING_COOKED = "Tubérculo das Cavernas Florescido Frito"
 
 STRINGS.NAMES.CAVETUBERTEA = "Chá de Tubérculo das Cavernas"
+
+-- Island Adventures.
+STRINGS.NAMES.KYNO_ARDENTTUBERTREE = "Árvore de Tubérculo Ardente"
+STRINGS.NAMES.KYNO_ARDENTTUBERTREE_BLOOMING = "Árvore de Tubérculo Ardente Florescente"
+STRINGS.NAMES.KYNO_ARDENTTUBER = "Tubérculo Ardente"
+STRINGS.NAMES.KYNO_ARDENTTUBER_COOKED = "Tubérculo Ardente Frito"
+STRINGS.NAMES.KYNO_ARDENTTUBER_BLOOMING = "Tubérculo Ardente Florescente"
+STRINGS.NAMES.KYNO_ARDENTTUBER_BLOOMING_COOKED = "Tubérculo Ardente Florescente Frito"
+STRINGS.NAMES.ARDENTTUBERTEA = "Chá de Tubérculo Ardente"
+STRINGS.NAMES.PICKLES_ARDENTTUBER = "Picles de Tubérculo Ardente"
+STRINGS.NAMES.PICKLES_ARDENTTUBER_BLOOMING = "Picles de Tubérculo Ardente Florescente"
+STRINGS.NAMES.JUICE_ARDENTTUBER = "Suco de Tubérculo Ardente"
+STRINGS.NAMES.JUICE_ARDENTTUBER_BLOOMING = "Suco de Tubérculo Ardente Florescente"
 
 STRINGS.NAMES.KYNO_ELDERMANDRAKEHOUSE = "Colina das Mandrágoras"
 STRINGS.RECIPE_DESC.KYNO_ELDERMANDRAKEHOUSE = "Abriga um tubérculo gigante."
@@ -2516,6 +2803,7 @@ STRINGS.NAMES.KYNO_WX78_INVENTORYDRYER = "Unidade de Secagem Portátil Colapsada
 
 STRINGS.NAMES.KYNO_PIGGYBANK = "Cofrinho"
 STRINGS.NAMES.KYNO_PIGGYBANK_UPGRADED = "Cofrinho Sem Fundo"
+STRINGS.NAMES.KYNO_PIGGYBANK_OBSIDIAN = "Cofrinho de Obsidiana"
 STRINGS.RECIPE_DESC.KYNO_PIGGYBANK = "Uma pequena casa para sua fortuna em constante crescimento."
 
 STRINGS.NAMES.MARSHMALLOWS = "Marshmallows"
@@ -2561,6 +2849,12 @@ STRINGS.RECIPE_DESC.KYNO_OPALPRECIOUSAPPLE_M = "Transborda com um poder místico
 
 STRINGS.NAMES.NUKACOLA_BRAMBLE = "Nuka-Cola Espinhosa"
 
+STRINGS.NAMES.KYNO_ARDENTPOWDER = "Açúcar Ardente"
+STRINGS.RECIPE_DESC.KYNO_ARDENTPOWDER = "Um ingrediente poderoso que ainda queima."
+STRINGS.NAMES.ARDENTCREAM = "Chantilly Ardente"
+STRINGS.NAMES.ARDENTLOLLIPOP = "Pirulito Ardente"
+STRINGS.NAMES.NUKACOLA_ARDENT = "Nuka-Cola Ardente"
+
 STRINGS.NAMES.KYNO_CONTRIBUTORSSTATUE = "Monumento dos Contribuidores"
 STRINGS.RECIPE_DESC.KYNO_CONTRIBUTORSSTATUE = "Uma homenagem duradoura àqueles que fizeram a diferença."
 
@@ -2569,3 +2863,6 @@ STRINGS.RECIPE_DESC.KYNO_SPATULA = "Cozinhe mais rápido e com eficiência."
 
 STRINGS.NAMES.KYNO_SPATULA_GOLD = "Espátula Adornada"
 STRINGS.RECIPE_DESC.KYNO_SPATULA_GOLD = "Um chef precisa estar sempre em movimento."
+
+STRINGS.NAMES.KYNO_SPATULA_OBSIDIAN = "Espátula de Obsidiana"
+STRINGS.RECIPE_DESC.KYNO_SPATULA_OBSIDIAN = "Forjada no vulcão, aperfeiçoada na cozinha."

@@ -721,6 +721,7 @@ WENDY.DESCRIBE.KYNO_GHOST_PIRATE = "A future friend of Abigail's?"
 WENDY.DESCRIBE.KYNO_BUCKET_EMPTY = "A tool to aid me."
 WENDY.DESCRIBE.KYNO_BUCKET_METAL = "A bucket to aid me."
 WENDY.DESCRIBE.KYNO_BUCKET_WATER = "Even water eventually fades away..."
+WENDY.DESCRIBE.KYNO_BUCKET_BAMBOO = "Hollow on the inside. We have that in common."
 
 WENDY.DESCRIBE.KYNO_MILK_BEEFALO = "Is it safe?"
 WENDY.DESCRIBE.KYNO_MILK_KOALEFANT = "Is it safe?"
@@ -813,6 +814,7 @@ WENDY.DESCRIBE.KYNO_MEADOWISLAND_SANDHILL = "This looks impermanent."
 WENDY.DESCRIBE.KYNO_MEADOWISLAND_MERMFISHER = "I commend this creature's commitment to cannibalism."
 
 WENDY.DESCRIBE.KYNO_SAMMYHAT = "Its dusty."
+WENDY.DESCRIBE.KYNO_PIPTONHAT = "Its dusty."
 
 WENDY.DESCRIBE.KINGFISHER = "Thy sharp beak might impale me from the depths of the sea."
 
@@ -1238,6 +1240,8 @@ WENDY.DESCRIBE.KYNO_HOFBIRTHDAY_POPCORN = "It pops... then gets eaten... like al
 WENDY.DESCRIBE.KYNO_HOFBIRTHDAY_HAT = "A symbol of forced joy... how fitting."
 WENDY.DESCRIBE.KYNO_HOFBIRTHDAY_SAMMYHAT = "For Sammy... the one who stands apart..."
 WENDY.DESCRIBE.KYNO_HOFBIRTHDAY_PARTITIOHAT = "For Partitio... the one who stands apart..."
+WENDY.DESCRIBE.KYNO_HOFBIRTHDAY_PIPTONHAT = "For Pipton... the one who stands apart..."
+WENDY.DESCRIBE.KYNO_HOFBIRTHDAY_MARCUSHAT = "For Marcus... the one who stands apart..."
 
 WENDY.DESCRIBE.KYNO_FISHREGISTRYHAT = "It records the lives that drift silently beneath the waves."
 
@@ -1300,6 +1304,17 @@ WENDY.DESCRIBE.KYNO_CAVETUBER_BLOOMING = "Pretty flower."
 WENDY.DESCRIBE.KYNO_CAVETUBER_BLOOMING_COOKED = "Should I eat the flower too?"
 
 WENDY.DESCRIBE.CAVETUBERTEA = "A chilled comfort in a joyless world."
+
+WENDY.DESCRIBE.KYNO_ARDENTTUBERTREE =
+{
+	GENERIC = "It feeds on the mountain's wrath.",
+	BLOOMING = "Beauty, at the edge of ruin.",
+}
+
+WENDY.DESCRIBE.KYNO_ARDENTTUBER = "It burns from within. I understand."
+WENDY.DESCRIBE.KYNO_ARDENTTUBER_COOKED = "The fire outside matches the one within."
+WENDY.DESCRIBE.KYNO_ARDENTTUBER_BLOOMING = "It bloomed where everything else perished."
+WENDY.DESCRIBE.KYNO_ARDENTTUBER_BLOOMING_COOKED = "Even its flower could not escape the flames."
 
 WENDY.DESCRIBE.KYNO_ELDERMANDRAKEHOUSE =
 {
@@ -1405,9 +1420,14 @@ WENDY.DESCRIBE.CATFISHSTICK = "Even the river's creatures end up on the grill."
 
 WENDY.DESCRIBE.OPALPRECIOUSLOLLIPOP = "A beautiful sweetness hiding an uncertain fate."
 
+WENDY.DESCRIBE.KYNO_ARDENTPOWDER = "The ashes of something sweet."
+WENDY.DESCRIBE.ARDENTCREAM = "It smolders softly, like an old grief."
+WENDY.DESCRIBE.ARDENTLOLLIPOP = "A small ember to gamble with fate."
+
 WENDY.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "It shields me with a radiant light capable of fending off every enemy."
 
 WENDY.DESCRIBE.KYNO_CONTRIBUTORSSTATUE = "Some leave footprints in the world. Others leave something that time cannot take away."
 
 WENDY.DESCRIBE.KYNO_SPATULA = "A tool for turning things over. If only life were so simple."
 WENDY.DESCRIBE.KYNO_SPATULA_GOLD = "Even the finest tools cannot turn back time."
+WENDY.DESCRIBE.KYNO_SPATULA_OBSIDIAN = "Born from fire, condemned to flip breakfast."

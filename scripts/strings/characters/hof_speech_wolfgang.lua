@@ -721,6 +721,7 @@ WOLFGANG.DESCRIBE.KYNO_GHOST_PIRATE = "Aaaaaaaaaahrrrr!!"
 WOLFGANG.DESCRIBE.KYNO_BUCKET_EMPTY = "Tiny bucket helps Wolfgang do tasks."
 WOLFGANG.DESCRIBE.KYNO_BUCKET_METAL = "Tiny metal bucket helps Wolfgang do tasks."
 WOLFGANG.DESCRIBE.KYNO_BUCKET_WATER = "Is full of water! Wolfgang careful not to spill."
+WOLFGANG.DESCRIBE.KYNO_BUCKET_BAMBOO = "Little green bucket is strong, like Wolfgang!"
 
 WOLFGANG.DESCRIBE.KYNO_MILK_BEEFALO = "Milk for muscles!"
 WOLFGANG.DESCRIBE.KYNO_MILK_KOALEFANT = "Milk for muscles!"
@@ -813,6 +814,7 @@ WOLFGANG.DESCRIBE.KYNO_MEADOWISLAND_SANDHILL = "Tiny, crushable hill!"
 WOLFGANG.DESCRIBE.KYNO_MEADOWISLAND_MERMFISHER = "Let us fight!"
 
 WOLFGANG.DESCRIBE.KYNO_SAMMYHAT = "Little cap to protect Wolfgang head."
+WOLFGANG.DESCRIBE.KYNO_PIPTONHAT = "Little cap to protect Wolfgang head."
 
 WOLFGANG.DESCRIBE.KINGFISHER = "Skinny bird is big beak."
 
@@ -1238,6 +1240,8 @@ WOLFGANG.DESCRIBE.KYNO_HOFBIRTHDAY_POPCORN = "Tiny popping food for Wolfgang!"
 WOLFGANG.DESCRIBE.KYNO_HOFBIRTHDAY_HAT = "Hat of celebration for strong Wolfgang!"
 WOLFGANG.DESCRIBE.KYNO_HOFBIRTHDAY_SAMMYHAT = "Sammy must be mighty to wear special hat!"
 WOLFGANG.DESCRIBE.KYNO_HOFBIRTHDAY_PARTITIOHAT = "Partitio must be mighty to wear special hat!"
+WOLFGANG.DESCRIBE.KYNO_HOFBIRTHDAY_PIPTONHAT = "Pipton must be mighty to wear special hat!"
+WOLFGANG.DESCRIBE.KYNO_HOFBIRTHDAY_MARCUSHAT = "Marcus must be mighty to wear special hat!"
 
 WOLFGANG.DESCRIBE.KYNO_FISHREGISTRYHAT = "Hat makes Wolfgang smarter about tiny fishes!"
 
@@ -1300,6 +1304,17 @@ WOLFGANG.DESCRIBE.KYNO_CAVETUBER_BLOOMING = "Wolfgang like little flower."
 WOLFGANG.DESCRIBE.KYNO_CAVETUBER_BLOOMING_COOKED = "Wolfgang eat."
 
 WOLFGANG.DESCRIBE.CAVETUBERTEA = "Tiny drink for mighty muscles!"
+
+WOLFGANG.DESCRIBE.KYNO_ARDENTTUBERTREE =
+{
+	GENERIC = "Hot tree is tough! Wolfgang needs hot blade.",
+	BLOOMING = "Tough tree wears pretty flowers.",
+}
+
+WOLFGANG.DESCRIBE.KYNO_ARDENTTUBER = "Potato is angry and red!"
+WOLFGANG.DESCRIBE.KYNO_ARDENTTUBER_COOKED = "Wolfgang's tongue is brave."
+WOLFGANG.DESCRIBE.KYNO_ARDENTTUBER_BLOOMING = "Angry potato is happy now!"
+WOLFGANG.DESCRIBE.KYNO_ARDENTTUBER_BLOOMING_COOKED = "Flower makes belly warm!"
 
 WOLFGANG.DESCRIBE.KYNO_ELDERMANDRAKEHOUSE =
 {
@@ -1405,9 +1420,14 @@ WOLFGANG.DESCRIBE.CATFISHSTICK = "Big fish makes big snack!"
 
 WOLFGANG.DESCRIBE.OPALPRECIOUSLOLLIPOP = "Pretty candy may make Wolfgang strong!"
 
+WOLFGANG.DESCRIBE.KYNO_ARDENTPOWDER = "Hot sugar makes Wolfgang sweat!"
+WOLFGANG.DESCRIBE.ARDENTCREAM = "Cream is warm like belly!"
+WOLFGANG.DESCRIBE.ARDENTLOLLIPOP = "Hot candy for mighty tongue!"
+
 WOLFGANG.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "Magic apple makes Wolfgang strong and safe!"
 
 WOLFGANG.DESCRIBE.KYNO_CONTRIBUTORSSTATUE = "Mighty people! They deserve big honor!"
 
 WOLFGANG.DESCRIBE.KYNO_SPATULA = "Is good for making Wolfgang tummy happy!"
 WOLFGANG.DESCRIBE.KYNO_SPATULA_GOLD = "Fancy spatula for making fancy Wolfgang food!"
+WOLFGANG.DESCRIBE.KYNO_SPATULA_OBSIDIAN = "Is hot rock for flipping food! Wolfgang is careful."

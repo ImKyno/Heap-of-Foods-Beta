@@ -107,9 +107,9 @@ end
 local function OnShine(inst)
 	inst.shinetask = nil
 
-	if not inst.AnimState:IsCurrentAnimation("sparkle") then
-		inst.AnimState:PlayAnimation("sparkle")
-		inst.AnimState:PushAnimation("idle", false)
+	if not inst.AnimState:IsCurrentAnimation(inst.shineanim) then
+		inst.AnimState:PlayAnimation(inst.shineanim)
+		inst.AnimState:PushAnimation(inst.idleanim, false)
 	end
 
 	if not inst:IsAsleep() then
@@ -360,6 +360,9 @@ local function MakePreparedFood(data)
 		end
 
 		if data.shine ~= nil then
+			inst.shineanim = data.shineanim or "sparkle"
+			inst.idleanim = data.anim or "idle"
+
 			OnShine(inst)
 			inst.OnEntityWake = OnEntityWake
 		end
@@ -382,6 +385,12 @@ end
 
 for k, v in pairs(require("hof_foodrecipes_warly")) do
 	table.insert(prefs, MakePreparedFood(v))
+end
+
+if TUNING.HOF_IS_IAM_ENABLED and TUNING.HOF_IS_IAC_ENABLED then
+	for k, v in pairs(require("hof_foodrecipes_ia")) do
+		table.insert(prefs, MakePreparedFood(v))
+	end
 end
 
 for k, v in pairs(require("hof_spicedfoods")) do

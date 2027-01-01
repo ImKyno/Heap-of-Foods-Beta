@@ -29,6 +29,12 @@ local SOUNDS =
 	close = "meta5/wendy/basket_close",
 }
 
+local function SetWidgetBuild(container)
+	if container.widget ~= nil then
+		container.widget.animbuild_upgraded = HofGetBuild("ui_piggybank_upgraded_3x2")
+	end
+end
+
 local function OnHammered(inst, worker)
 	if inst.components.container ~= nil then
 		inst.components.container:DropEverything()
@@ -106,6 +112,8 @@ local function OnUpgraded(inst)
 		return
 	end
 
+	local build = HofGetBuild("kyno_piggybank_upgraded")
+
 	inst._chestupgrade_stacksize = true
 
 	if inst.components.container ~= nil then
@@ -121,19 +129,19 @@ local function OnUpgraded(inst)
 	end
 
 	if inst.components.inventoryitem ~= nil then
-		inst.components.inventoryitem:ChangeImageName("kyno_piggybank_upgraded")
+		inst.components.inventoryitem:ChangeImageName(build)
 	end
 
 	if inst.components.named ~= nil then
-		inst.components.named:SetName(STRINGS.NAMES.KYNO_PIGGYBANK_UPGRADED)
+		inst.components.named:SetName(STRINGS.NAMES[string.upper(build)])
 	end
 
 	if inst.MiniMapEntity ~= nil then
-		inst.MiniMapEntity:SetIcon("kyno_piggybank_upgraded.tex")
+		inst.MiniMapEntity:SetIcon(build..".tex")
 	end
 
 	inst.AnimState:SetBank("kyno_piggybank_upgraded")
-	inst.AnimState:SetBuild("kyno_piggybank_upgraded")
+	inst.AnimState:SetBuild(build)
 end
 
 local function OnUpgrade(inst, performer, upgraded_from_item)
@@ -215,6 +223,7 @@ local function fn()
 	if not TheWorld.ismastersim then
 		inst.OnEntityReplicated = function(inst)
 			inst.replica.container:WidgetSetup("piggybank")
+			SetWidgetBuild(inst.replica.container)
 		end
 
 		return inst
@@ -241,6 +250,7 @@ local function fn()
 
 	inst:AddComponent("container")
 	inst.components.container:WidgetSetup("piggybank")
+	SetWidgetBuild(inst.components.container)
 	inst.components.container.onopenfn = OnOpen
 	inst.components.container.onclosefn = OnClose
 	inst.components.container.skipclosesnd = true

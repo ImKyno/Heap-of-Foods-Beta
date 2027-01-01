@@ -1,7 +1,34 @@
 local _G = GLOBAL
 
--- Island Adventures Mod Support for the Living Sandwich.
 if TUNING.HOF_IS_IAM_ENABLED and TUNING.HOF_IS_IAC_ENABLED then
+	local INIT_ISLANDADVENTURES =
+	{
+		"items",
+		"recolors",
+		"veggies",
+		"seasons",
+		"foods",
+		"ingredients",
+		"recipes",
+		"recipes_sorting",
+		"plants",
+		"fishes",
+		"creatures",
+		"traders",
+		"economy",
+		"antivenom",
+		"structures",
+		"loots",
+		"mermcart",
+		"world",
+		"scrapbook", -- Needs to load after everything above.
+	}
+
+	for _, v in ipairs(INIT_ISLANDADVENTURES) do
+		modimport("postinit/mods/islandadventures/"..v)
+	end
+
+	-- Living Sandwich: Lucky Woodcutter buff.
 	local function IslandAdventuresTreePostInit(inst)
 		if not _G.TheWorld.ismastersim then
 			return inst

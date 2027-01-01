@@ -1,0 +1,12 @@
+<Atlas>
+    <Texture filename="hof_scrapbookimages_ia.tex" />
+    <Elements>
+        <Element name="kyno_cavetubertree_ardent.tex" u1="0.00048828125" v1="0.00390625" u2="0.11669921875" v2="0.96484375" />
+        <Element name="kyno_contributorsstatue_limestone.tex" u1="0.12548828125" v1="0.00390625" u2="0.24169921875" v2="0.96484375" />
+        <Element name="kyno_deciduousforest_seller_marcus.tex" u1="0.25048828125" v1="0.00390625" u2="0.36669921875" v2="0.96484375" />
+        <Element name="kyno_deciduousforest_shop_tudor.tex" u1="0.37548828125" v1="0.00390625" u2="0.49169921875" v2="0.96484375" />
+        <Element name="kyno_meadowisland_seller_pipton.tex" u1="0.50048828125" v1="0.00390625" u2="0.61669921875" v2="0.96484375" />
+        <Element name="kyno_mealgrinder_limestone.tex" u1="0.62548828125" v1="0.00390625" u2="0.74169921875" v2="0.96484375" />
+        <Element name="kyno_meadowisland_mermcart_pipton.tex" u1="0.75048828125" v1="0.00390625" u2="0.86669921875" v2="0.96484375" />
+    </Elements>
+</Atlas>

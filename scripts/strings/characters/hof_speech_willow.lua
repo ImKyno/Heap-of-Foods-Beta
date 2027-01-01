@@ -723,6 +723,7 @@ WILLOW.DESCRIBE.KYNO_GHOST_PIRATE = "What \"arrr\" you?"
 WILLOW.DESCRIBE.KYNO_BUCKET_EMPTY = "Just a stupid wooden bucket, that looks burnable!"
 WILLOW.DESCRIBE.KYNO_BUCKET_METAL = "No fun, I can't burnt it."
 WILLOW.DESCRIBE.KYNO_BUCKET_WATER = "Ugh, water... my mortal enemy."
+WILLOW.DESCRIBE.KYNO_BUCKET_BAMBOO = "Would burn nicely. Too bad I need it."
 
 WILLOW.DESCRIBE.KYNO_MILK_BEEFALO = "Finally, some normal milk around here..."
 WILLOW.DESCRIBE.KYNO_MILK_KOALEFANT = "Finally, some normal milk around here..."
@@ -815,6 +816,7 @@ WILLOW.DESCRIBE.KYNO_MEADOWISLAND_SANDHILL = "Oh, look! It's some sand."
 WILLOW.DESCRIBE.KYNO_MEADOWISLAND_MERMFISHER = "Ugh, bet you never get that fish smell out."
 
 WILLOW.DESCRIBE.KYNO_SAMMYHAT = "I had my own cap, dunno where it went though."
+WILLOW.DESCRIBE.KYNO_PIPTONHAT = "I had my own cap, dunno where it went though."
 
 WILLOW.DESCRIBE.KINGFISHER = "What's wrong with your face?"
 
@@ -1240,6 +1242,8 @@ WILLOW.DESCRIBE.KYNO_HOFBIRTHDAY_POPCORN = "Fire made these go pop! My kind of s
 WILLOW.DESCRIBE.KYNO_HOFBIRTHDAY_HAT = "It's more fun if it catches fire."
 WILLOW.DESCRIBE.KYNO_HOFBIRTHDAY_SAMMYHAT = "Sammy gets his own hat? Hmph. Fine. It's cute."
 WILLOW.DESCRIBE.KYNO_HOFBIRTHDAY_PARTITIOHAT = "Partitio gets his own hat? Hmph. Fine. It's cute."
+WILLOW.DESCRIBE.KYNO_HOFBIRTHDAY_PIPTONHAT = "Pipton gets his own hat? Hmph. Fine. It's cute."
+WILLOW.DESCRIBE.KYNO_HOFBIRTHDAY_MARCUSHAT = "Marcus gets his own hat? Hmph. Fine. It's cute."
 
 WILLOW.DESCRIBE.KYNO_FISHREGISTRYHAT = "Guess I gotta know my fish before I burn them."
 
@@ -1302,6 +1306,17 @@ WILLOW.DESCRIBE.KYNO_CAVETUBER_BLOOMING = "The flower means it's ripe."
 WILLOW.DESCRIBE.KYNO_CAVETUBER_BLOOMING_COOKED = "Aw. The flower didn't even burn."
 
 WILLOW.DESCRIBE.CAVETUBERTEA = "Cold tea? Needs more fire."
+
+WILLOW.DESCRIBE.KYNO_ARDENTTUBERTREE =
+{
+	GENERIC = "A tree that likes the heat. We'd get along.",
+	BLOOMING = "Look at it glow! So pretty.",
+}
+
+WILLOW.DESCRIBE.KYNO_ARDENTTUBER = "It's warm! I'm keeping it."
+WILLOW.DESCRIBE.KYNO_ARDENTTUBER_COOKED = "Burnt the burning thing. Perfect."
+WILLOW.DESCRIBE.KYNO_ARDENTTUBER_BLOOMING = "A flower that loves fire, just like me!"
+WILLOW.DESCRIBE.KYNO_ARDENTTUBER_BLOOMING_COOKED = "Crispy, hot and pretty."
 
 WILLOW.DESCRIBE.KYNO_ELDERMANDRAKEHOUSE =
 {
@@ -1407,9 +1422,14 @@ WILLOW.DESCRIBE.CATFISHSTICK = "Fish on a stick. Nice."
 
 WILLOW.DESCRIBE.OPALPRECIOUSLOLLIPOP = "Ooooh, shiny! I wonder what it'll do."
 
+WILLOW.DESCRIBE.KYNO_ARDENTPOWDER = "Sugar that burns! Best idea ever!"
+WILLOW.DESCRIBE.ARDENTCREAM = "It's whipped fire! Finally!"
+WILLOW.DESCRIBE.ARDENTLOLLIPOP = "A lollipop on fire! Dibs!"
+
 WILLOW.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "Ooh, shiny! And apparently impossible to burn with."
 
 WILLOW.DESCRIBE.KYNO_CONTRIBUTORSSTATUE = "Some people actually deserve to be remembered."
 
 WILLOW.DESCRIBE.KYNO_SPATULA = "Good for flipping things. Even better for flipping things into the fire."
 WILLOW.DESCRIBE.KYNO_SPATULA_GOLD = "Ooh, shiny! I wonder if it can flip burning things."
+WILLOW.DESCRIBE.KYNO_SPATULA_OBSIDIAN = "It's still hot! I love it!"

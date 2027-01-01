@@ -721,6 +721,7 @@ WANDA.DESCRIBE.KYNO_GHOST_PIRATE = "Era tudo que eu precisava."
 WANDA.DESCRIBE.KYNO_BUCKET_EMPTY = "Ótimo!"
 WANDA.DESCRIBE.KYNO_BUCKET_METAL = "Uma ferramenta útil."
 WANDA.DESCRIBE.KYNO_BUCKET_WATER = "Útil... contanto que não derrame na hora errada."
+WANDA.DESCRIBE.KYNO_BUCKET_BAMBOO = "É só questão de tempo até ele ressecar."
 
 WANDA.DESCRIBE.KYNO_MILK_BEEFALO = "Tem um sabor agradável."
 WANDA.DESCRIBE.KYNO_MILK_KOALEFANT = "Tem um sabor agradável."
@@ -813,6 +814,7 @@ WANDA.DESCRIBE.KYNO_MEADOWISLAND_SANDHILL = "Me pergunto o que pode estar se esc
 WANDA.DESCRIBE.KYNO_MEADOWISLAND_MERMFISHER = "Ele é um profissional em perder tempo."
 
 WANDA.DESCRIBE.KYNO_SAMMYHAT = "Acho que ele não vai sentir falta."
+WANDA.DESCRIBE.KYNO_PIPTONHAT = "Acho que ele não vai sentir falta."
 
 WANDA.DESCRIBE.KINGFISHER = "Você é um bom caçador de peixes, não é?"
 
@@ -1238,6 +1240,8 @@ WANDA.DESCRIBE.KYNO_HOFBIRTHDAY_POPCORN = "Melhor comer antes de ficar velha... 
 WANDA.DESCRIBE.KYNO_HOFBIRTHDAY_HAT = "Bem... até viajantes do tempo podem comemorar."
 WANDA.DESCRIBE.KYNO_HOFBIRTHDAY_SAMMYHAT = "O tempo favorece quem tem estilo exclusivo, como o Sammy."
 WANDA.DESCRIBE.KYNO_HOFBIRTHDAY_PARTITIOHAT = "O tempo favorece quem tem estilo exclusivo, como o Partitio."
+WANDA.DESCRIBE.KYNO_HOFBIRTHDAY_PIPTONHAT = "O tempo favorece quem tem estilo exclusivo, como o Pipton."
+WANDA.DESCRIBE.KYNO_HOFBIRTHDAY_MARCUSHAT = "O tempo favorece quem tem estilo exclusivo, como o Marcus."
 
 WANDA.DESCRIBE.KYNO_FISHREGISTRYHAT = "Pelo menos isso me ajuda a lembrar do que já aprendi."
 
@@ -1300,6 +1304,17 @@ WANDA.DESCRIBE.KYNO_CAVETUBER_BLOOMING = "Tempo perfeito!"
 WANDA.DESCRIBE.KYNO_CAVETUBER_BLOOMING_COOKED = "Cozinhei bem na hora certa."
 
 WANDA.DESCRIBE.CAVETUBERTEA = "Gelado, rápido, eficiente."
+
+WANDA.DESCRIBE.KYNO_ARDENTTUBERTREE =
+{
+	GENERIC = "Vai durar mais que eu se eu não achar uma lâmina melhor.",
+	BLOOMING = "Ela esperou o momento certo.",
+}
+
+WANDA.DESCRIBE.KYNO_ARDENTTUBER = "Dê tempo a ele, ou ele me dará dor de cabeça."
+WANDA.DESCRIBE.KYNO_ARDENTTUBER_COOKED = "Apressei as coisas, como sempre."
+WANDA.DESCRIBE.KYNO_ARDENTTUBER_BLOOMING = "Bem na hora!"
+WANDA.DESCRIBE.KYNO_ARDENTTUBER_BLOOMING_COOKED = "Um momento caloroso para saborear."
 
 WANDA.DESCRIBE.KYNO_ELDERMANDRAKEHOUSE =
 {
@@ -1405,9 +1420,14 @@ WANDA.DESCRIBE.CATFISHSTICK = "Recém-pescado, recém-grelhado. Uma vida tão cu
 
 WANDA.DESCRIBE.OPALPRECIOUSLOLLIPOP = "Espero que essa pequena aposta dê certo."
 
+WANDA.DESCRIBE.KYNO_ARDENTPOWDER = "Não esfria há eras."
+WANDA.DESCRIBE.ARDENTCREAM = "Melhor comer antes que o momento se apague."
+WANDA.DESCRIBE.ARDENTLOLLIPOP = "Já dá para prever que isso vai acabar em chamas."
+
 WANDA.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "Alguns segundos de liberdade da realidade... Eu aceito."
 
 WANDA.DESCRIBE.KYNO_CONTRIBUTORSSTATUE = "O tempo pode passar, mas um legado significativo permanece."
 
 WANDA.DESCRIBE.KYNO_SPATULA = "Uma ferramenta útil. Nada de perder tempo virando coisas com as mãos."
 WANDA.DESCRIBE.KYNO_SPATULA_GOLD = "Um pouco de extravagância nunca fez mal a ninguém."
+WANDA.DESCRIBE.KYNO_SPATULA_OBSIDIAN = "Esfriou num instante, e fica afiada por séculos."

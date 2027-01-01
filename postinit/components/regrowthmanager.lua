@@ -108,7 +108,7 @@ AddComponentPostInit("regrowthmanager", function(self)
 	end)
 
 	self:SetRegrowthForType("kyno_pineapplebush", TUNING.KYNO_PINEAPPLEBUSH_REGROWTH_TIME, "kyno_pineapplebush", function()
-		return ((_worldstate.issummer or _worldstate.isspring) and TUNING.KYNO_PINEAPPLEBUSH_REGROWTH_TIME_MULT or 0)
+		return ((_G.HofIsSeason("summer") or _G.HofIsSeason("spring")) and TUNING.KYNO_PINEAPPLEBUSH_REGROWTH_TIME_MULT or 0)
 	end)
 
 	self:SetRegrowthForType("kyno_meadowisland_sandhill", TUNING.KYNO_MEADOWISLAND_SAND_REGROWTH_TIME, "kyno_meadowisland_sandhill", function()

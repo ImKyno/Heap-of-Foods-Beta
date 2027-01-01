@@ -45,6 +45,9 @@ Assets =
 	Asset("IMAGE", "images/customizationimages/hof_customizationimages_worldsettings.tex"),
 	Asset("ATLAS", "images/customizationimages/hof_customizationimages_worldsettings.xml"),
 
+	Asset("IMAGE", "images/customizationimages/hof_customizationimages_ia.tex"),
+	Asset("ATLAS", "images/customizationimages/hof_customizationimages_ia.xml"),
+
 	Asset("IMAGE", "images/colourcubesimages/meadow_day_cc.tex"),
 	Asset("IMAGE", "images/colourcubesimages/meadow_dusk_cc.tex"),
 	Asset("IMAGE", "images/colourcubesimages/meadow_night_cc.tex"),
@@ -951,6 +954,10 @@ local HOF_ICONS =
 	-- "strawberrygrinder",
 	-- "succulent_picked",
 }
+
+if TUNING.HOF_IS_IAM_ENABLED and TUNING.HOF_IS_IAC_ENABLED then
+	_G.table.removearrayvalue(HOF_ICONS, "turf_tidalmarsh")
+end
 
 for k, v in pairs(HOF_ICONS) do
 	RegisterInventoryItemAtlas(resolvefilepath("images/inventoryimages/hof_inventoryimages.xml"), v..".tex")

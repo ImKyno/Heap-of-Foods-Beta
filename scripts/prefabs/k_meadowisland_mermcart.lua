@@ -160,23 +160,33 @@ local LOOT =
 	},
 }
 
-local WEIGHTED_CRITTER_TABLE = {}
-local WEIGHTED_ITEM_TABLE = {}
+local function MakeWeightedTable(loots)
+	local weighted_table = {}
 
-for _, critter in ipairs(LOOT.CRITTERS) do
-	WEIGHTED_CRITTER_TABLE[critter] = critter.weight
+	for _, loot in ipairs(loots) do
+		weighted_table[loot] = loot.weight
 
-	if critter.prefab ~= EMPTY_PREFAB then
-		table.insert(prefabs, critter.prefab)
+		if loot.prefab ~= EMPTY_PREFAB then
+			table.insert(prefabs, loot.prefab)
+		end
 	end
+
+	return weighted_table
 end
 
-for _, item in ipairs(LOOT.ITEMS) do
-	WEIGHTED_ITEM_TABLE[item] = item.weight
+local WEIGHTED_CRITTER_TABLE = MakeWeightedTable(LOOT.CRITTERS)
+local WEIGHTED_ITEM_TABLE = MakeWeightedTable(LOOT.ITEMS)
 
-	if item.prefab ~= EMPTY_PREFAB then
-		table.insert(prefabs, item.prefab)
+local ISLAND_LOOT = TUNING.KYNO_MERMCART_ISLAND_LOOT
+local ISLAND_WEIGHTED_CRITTER_TABLE = ISLAND_LOOT ~= nil and MakeWeightedTable(ISLAND_LOOT.CRITTERS) or nil
+local ISLAND_WEIGHTED_ITEM_TABLE = ISLAND_LOOT ~= nil and MakeWeightedTable(ISLAND_LOOT.ITEMS) or nil
+
+local function GetWeightedTables()
+	if ISLAND_LOOT ~= nil and HofIsIslandWorld() then
+		return ISLAND_WEIGHTED_CRITTER_TABLE, ISLAND_WEIGHTED_ITEM_TABLE
 	end
+
+	return WEIGHTED_CRITTER_TABLE, WEIGHTED_ITEM_TABLE
 end
 
 local function ModifyWeightByLuck(loot, base_weight, luck)
@@ -207,7 +217,7 @@ local function ModifyWeightByLuck(loot, base_weight, luck)
 end
 
 local function OnSeasonChange(inst, season)
-	return TheWorld.state.season
+	return HofGetSeason()
 end
 
 local function SetWagonArt(inst, season)
@@ -230,7 +240,7 @@ local function IsCorrectSeason(loot)
 		return true
 	end
 	
-	return TheWorld.state.season == loot.season
+	return HofIsSeason(loot.season)
 end
 
 -- This is ugly as hell. from "scenarios/random_damage.lua"
@@ -248,13 +258,13 @@ local function ApplyRandomCondition(inst)
 	elseif inst.components.perishable ~= nil then
 		local min, max = 0.33, 1.0
 				
-		if TheWorld.state.season == "autumn" then
+		if HofIsSeason("autumn") then
 			min, max = 0.33, 1.0
-		elseif TheWorld.state.season == "winter" then
+		elseif HofIsSeason("winter") then
 			min, max = 0.66, 1.0
-		elseif TheWorld.state.season == "spring" then
+		elseif HofIsSeason("spring") then
 			min, max = 0.45, 1.0
-		elseif TheWorld.state.season == "summer" then
+		elseif HofIsSeason("summer") then
 			min, max = 0.33, 0.7
 		end
 				
@@ -264,8 +274,10 @@ local function ApplyRandomCondition(inst)
 end
 
 local function SpawnWagonLoot(inst, picker, nopickup)
+	local critter_table, item_table = GetWeightedTables()
+
 	if math.random() <= TUNING.KYNO_MERMCART_CRITTER_CHANCE then
-		local choice = weighted_random_choice(WEIGHTED_CRITTER_TABLE)
+		local choice = weighted_random_choice(critter_table)
 		local enabled = choice.tuning and TUNING[choice.tuning]
         
 		if (enabled == nil or enabled) and choice.prefab ~= nil and choice.prefab ~= EMPTY_PREFAB and IsCorrectSeason(choice) then
@@ -289,7 +301,7 @@ local function SpawnWagonLoot(inst, picker, nopickup)
 	local luck = picker.components.luckuser ~= nil and picker.components.luckuser:GetLuck() or 0
 	local modified_table = {}
 
-	for loot, weight in pairs(WEIGHTED_ITEM_TABLE) do
+	for loot, weight in pairs(item_table) do
 		modified_table[loot] = ModifyWeightByLuck(loot, weight, luck)
 	end
 

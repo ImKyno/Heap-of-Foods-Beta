@@ -330,6 +330,12 @@ for k, v in pairs(require("hof_brewrecipes_keg")) do
 	table.insert(prefs, MakePreparedBrew(v))
 end
 
+if TUNING.HOF_IS_IAM_ENABLED and TUNING.HOF_IS_IAC_ENABLED then
+	for k, v in pairs(require("hof_brewrecipes_ia")) do
+		table.insert(prefs, MakePreparedBrew(v))
+	end
+end
+
 for k, v in pairs(require("hof_brewrecipes_jar")) do
 	table.insert(prefs, MakePreparedBrew(v))
 end

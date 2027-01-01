@@ -721,6 +721,7 @@ WILSON.DESCRIBE.KYNO_GHOST_PIRATE = "Ele teve um fim terrível. E eu também, se
 WILSON.DESCRIBE.KYNO_BUCKET_EMPTY = "Um balde."
 WILSON.DESCRIBE.KYNO_BUCKET_METAL = "Um balde resistente, melhor que os de madeira."
 WILSON.DESCRIBE.KYNO_BUCKET_WATER = "Apenas um balde cheio de boa e velha água."
+WILSON.DESCRIBE.KYNO_BUCKET_BAMBOO = "Um balde, agora com um toque tropical."
 
 WILSON.DESCRIBE.KYNO_MILK_BEEFALO = "Leite fresco!"
 WILSON.DESCRIBE.KYNO_MILK_KOALEFANT = "Leite fresco!"
@@ -813,6 +814,7 @@ WILSON.DESCRIBE.KYNO_MEADOWISLAND_SANDHILL = "É melhor não pisar nos meus sapa
 WILSON.DESCRIBE.KYNO_MEADOWISLAND_MERMFISHER = "Mais vale não tentar nada suspeito."
 
 WILSON.DESCRIBE.KYNO_SAMMYHAT = "Me faz sentir como um mercador."
+WILSON.DESCRIBE.KYNO_PIPTONHAT = "Me faz sentir como um mercador."
 
 WILSON.DESCRIBE.KINGFISHER = "Que bico pontudo!"
 
@@ -1238,6 +1240,8 @@ WILSON.DESCRIBE.KYNO_HOFBIRTHDAY_POPCORN = "Pipoca para uma grande celebração!
 WILSON.DESCRIBE.KYNO_HOFBIRTHDAY_HAT = "Nada diz festa como um chapéu pontudo!"
 WILSON.DESCRIBE.KYNO_HOFBIRTHDAY_SAMMYHAT = "Ei! Por que só ele ganha um chapéu especial?"
 WILSON.DESCRIBE.KYNO_HOFBIRTHDAY_PARTITIOHAT = "Ei! Por que só ele ganha um chapéu especial?"
+WILSON.DESCRIBE.KYNO_HOFBIRTHDAY_PIPTONHAT = "Ei! Por que só ele ganha um chapéu especial?"
+WILSON.DESCRIBE.KYNO_HOFBIRTHDAY_MARCUSHAT = "Ei! Por que só ele ganha um chapéu especial?"
 
 WILSON.DESCRIBE.KYNO_FISHREGISTRYHAT = "É um chapéu prático para um pescador dedicado."
 
@@ -1300,6 +1304,17 @@ WILSON.DESCRIBE.KYNO_CAVETUBER_BLOOMING = "É um tubérculo florescendo!"
 WILSON.DESCRIBE.KYNO_CAVETUBER_BLOOMING_COOKED = "Será que cozinhei a flor também?"
 
 WILSON.DESCRIBE.CAVETUBERTEA = "Uma bebida refrescante com sabor terroso."
+
+WILSON.DESCRIBE.KYNO_ARDENTTUBERTREE =
+{
+	GENERIC = "Ele prospera em solo vulcânico. Preciso de uma lâmina mais quente.",
+	BLOOMING = "O calor faz ela florescer. Fascinante!",
+}
+
+WILSON.DESCRIBE.KYNO_ARDENTTUBER = "Esse tubérculo está com febre."
+WILSON.DESCRIBE.KYNO_ARDENTTUBER_COOKED = "Um pouco menos provável de queimar minhas entranhas."
+WILSON.DESCRIBE.KYNO_ARDENTTUBER_BLOOMING = "Floresceu no calor em vez de murchar!"
+WILSON.DESCRIBE.KYNO_ARDENTTUBER_BLOOMING_COOKED = "Picante, com notas florais."
 
 WILSON.DESCRIBE.KYNO_ELDERMANDRAKEHOUSE =
 {
@@ -1405,9 +1420,14 @@ WILSON.DESCRIBE.CATFISHSTICK = "Um bagre negro grelhado no espeto."
 
 WILSON.DESCRIBE.OPALPRECIOUSLOLLIPOP = "Um doce com consequências imprevisíveis."
 
+WILSON.DESCRIBE.KYNO_ARDENTPOWDER = "Calor em pó. A química é deliciosa."
+WILSON.DESCRIBE.ARDENTCREAM = "Chantilly que brilha como brasa. Fascinante."
+WILSON.DESCRIBE.ARDENTLOLLIPOP = "Um doce ardente com consequências imprevisíveis."
+
 WILSON.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "A ciência ainda não explicou esse brilho cintilante."
 
 WILSON.DESCRIBE.KYNO_CONTRIBUTORSSTATUE = "Um monumento àqueles cujas contribuições fizeram a diferença."
 
 WILSON.DESCRIBE.KYNO_SPATULA = "Um ótimo instrumento para experimentos culinários."
 WILSON.DESCRIBE.KYNO_SPATULA_GOLD = "Uma peça verdadeiramente requintada de equipamento culinário!"
+WILSON.DESCRIBE.KYNO_SPATULA_OBSIDIAN = "Cozinhando em temperaturas vulcânicas. Pela ciência!"

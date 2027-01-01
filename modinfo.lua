@@ -38,13 +38,13 @@ local STRINGS =
 󰀠 Also features brand-new Biomes somewhere in the Ocean!
 󰀦 Learn how to cook every recipe at: https://heap-of-foods.com
 
-󰀏 Featuring the Between Courses Update:
-This is an intermission update that brings some new content, quality of life improvements and tweaks to existing features.
+󰀏 Featuring the Heat Waves Update:
+The survivors have had enough of the boring seas of the Constant. It's time for a change of pace. Let's travel somewhere more tropical! Pack your luggage and set sail to the islands.
 
-Nocturnal birds can now be found during the night and will fly away at dawn. When caged they will sleep during the day and dusk.
+Sail and discover familiar places and faces, experiment with the local catch and ingredients. Cook using sizzling and blazing hot cookware, just don't get caught inside a hurricane!
 
-󰀌 Mod Version: 8.4-B
-󰀧 Update: Heap of Foods 6th Anniversary
+󰀌 Beta Version: 2.2-B
+󰀧 Update: Heat Waves
 ]],
 		zh  =
 [[
@@ -53,13 +53,13 @@ Nocturnal birds can now be found during the night and will fly away at dawn. Whe
 󰀠 还新增了海洋中的全新生物群系！
 󰀦 学习如何制作所有食谱：https://heap-of-foods.com
 
-󰀏 介绍「餐间时光」更新：
-这是一次间歇性更新，带来了一些新内容、生活质量改进，以及对现有功能的调整。
+󰀏 介绍「热浪」更新：
+幸存者们已经受够了永恒领域那乏味的海洋。是时候换换节奏了。让我们去更有热带风情的地方吧！
 
-夜行鸟现在可以在夜间找到，并会在黎明时飞走。被关在鸟笼中时，它们会在白天和黄昏时睡觉。
+带上你的锅铲，与 Island Adventures（岛屿冒险）模组一起扬帆起航！在海难的海域中探索我们的岛屿，用当地的渔获烹饪美食，打造黑曜石厨具。只是别让虎鲨抢走你的午餐！
 
-󰀌 Mod 版本： 8.4-B
-󰀧 更新内容： "更多料理六周年"
+󰀌 测试版本： 2.2-B
+󰀧 更新内容： 热浪
 ]],
 		zht =
 [[
@@ -68,13 +68,13 @@ Nocturnal birds can now be found during the night and will fly away at dawn. Whe
 󰀠 還新增了海洋中的全新生物群系！
 󰀦 學習如何製作所有食譜：https://heap-of-foods.com
 
-󰀏 介紹「餐間時光」更新：
-這是一次間歇性更新，帶來了一些新內容、生活品質改進，以及對現有功能的調整。
+󰀏 介紹「熱浪」更新：
+倖存者們已經受夠了永恆領域那乏味的海洋。是時候換換步調了。讓我們去更有熱帶風情的地方吧！
 
-夜行鳥現在可以在夜間找到，並會在黎明時飛走。被關在鳥籠中時，牠們會在白天和黃昏時睡覺。
+帶上你的鍋鏟，與 Island Adventures（島嶼冒險）模組一起揚帆啟航！在海難的海域中探索我們的島嶼，用當地的漁獲烹飪美食，打造黑曜石廚具。只是別讓虎鯊搶走你的午餐！
 
-󰀌 Mod 版本： 8.4-B
-󰀧 更新內容： 食物堆積六週年
+󰀌 測試版本： 2.2-B
+󰀧 更新內容： 熱浪
 ]],
 		pt  =
 [[
@@ -83,13 +83,13 @@ Nocturnal birds can now be found during the night and will fly away at dawn. Whe
 󰀠 Também acrescenta novos biomas em algum lugar do alto mar!
 󰀦 Aprenda a cozinhar todas as receitas em: https://heap-of-foods.com
 
-󰀏 Apresentando a Atualização Entre os Pratos:
-Esta é uma atualização de intermissão que traz novos conteúdos, melhorias de qualidade de vida e ajustes em recursos existentes.
+󰀏 Apresentando a Atualização Ondas de Calor:
+Os sobreviventes já se cansaram dos mares sem graça da Constante. É hora de mudar de ares. Vamos viajar para um lugar mais tropical!
 
-Pássaros noturnos agora podem ser encontrados durante a noite e voarão para longe ao amanhecer. Quando estiverem em gaiolas, eles dormirão durante o dia e ao anoitecer.
+Pegue sua espátula e zarpe com o mod Island Adventures! Descubra nossas ilhas nos mares de Shipwrecked, cozinhe com a pesca local e forje utensílios de obsidiana. Só não deixe o Tubarão-Tigre roubar o seu almoço!
 
-󰀌 Versão do Mod: 8.4-B
-󰀧 Atualização: 6º Aniversário do Amontoado de Comidas
+󰀌 Versão Beta: 2.2-B
+󰀧 Atualização: Ondas de Calor
 ]],
 		pl  =
 [[
@@ -98,13 +98,13 @@ Pássaros noturnos agora podem ser encontrados durante a noite e voarão para lo
 󰀠 Zawiera również zupełnie nowe biomasy gdzieś na Oceanie!
 󰀦 Naucz się gotować wszystkie przepisy na: https://heap-of-foods.com
 
-󰀏 Przedstawiamy Aktualizację Między Danami:
-Jest to aktualizacja przejściowa, która wprowadza nową zawartość, usprawnienia poprawiające komfort rozgrywki oraz zmiany w istniejących funkcjach.
+󰀏 Przedstawiamy Aktualizację Fale Upałów:
+Ocaleni mają już dość nudnych mórz Stałej. Czas na zmianę klimatu. Wyruszmy w jakieś bardziej tropikalne miejsce!
 
-Nocne ptaki można teraz spotkać w nocy i odlatują one o świcie. Zamknięte w klatkach będą spać w ciągu dnia oraz o zmierzchu.
+Spakuj łopatkę i postaw żagle z modem Island Adventures! Odkryj nasze wyspy na morzach Shipwrecked, gotuj z lokalnych połowów i wykuwaj obsydianowe przybory kuchenne. Tylko nie pozwól, by Rekin Tygrysi ukradł ci obiad!
 
-󰀌 Wersja Moda: 8.4-B
-󰀧 Aktualizacja: 6. rocznica Stos jedzenia
+󰀌 Wersja Beta: 2.2-B
+󰀧 Aktualizacja: Fale Upałów
 ]],
 		es  =
 [[
@@ -113,13 +113,13 @@ Nocne ptaki można teraz spotkać w nocy i odlatują one o świcie. Zamknięte w
 󰀠 ¡También incluye nuevos biomas en algún lugar del mar abierto!
 󰀦 Aprende a cocinar todas las recetas en: https://heap-of-foods.com
 
-󰀏 Presentando la Actualización Entre Platos:
-Esta es una actualización de transición que trae nuevo contenido, mejoras de calidad de vida y ajustes a las funciones existentes.
+󰀏 Presentando la Actualización Olas de Calor:
+Los supervivientes ya se han hartado de los aburridos mares de la Constante. Es hora de cambiar de aires. ¡Viajemos a un lugar más tropical!
 
-Ahora se pueden encontrar aves nocturnas durante la noche, y volarán al amanecer. Cuando estén enjauladas, dormirán durante el día y al anochecer.
+¡Prepara tu espátula y zarpa con el mod Island Adventures! Descubre nuestras islas en los mares de Shipwrecked, cocina con la pesca local y forja utensilios de obsidiana. ¡Pero no dejes que el Tiburón Tigre te robe el almuerzo!
 
-󰀌 Versión del Mod: 8.4-B
-󰀧 Actualización: Montón de Alimentos 6º Aniversario
+󰀌 Versión Beta: 2.2-B
+󰀧 Actualización: Olas de Calor
 ]],
 		vi  =
 [[
@@ -128,13 +128,13 @@ Ahora se pueden encontrar aves nocturnas durante la noche, y volarán al amanece
 󰀠 Bổ sung thêm các Quần Xã sinh vật mới nằm ẩn mình đâu đó giữa Đại Dương!
 󰀦 Tham khảo công thức nấu ăn tại: https://heap-of-foods.com
 
-󰀏 Giới thiệu bản cập nhật Giữa Các Món Ăn:
-Đây là một bản cập nhật xen kẽ, mang đến một số nội dung mới, các cải tiến về chất lượng trải nghiệm và điều chỉnh cho những tính năng hiện có.
+󰀏 Giới thiệu bản cập nhật Sóng Nhiệt:
+Những người sống sót đã chán ngấy vùng biển tẻ nhạt của Constant. Đã đến lúc đổi gió rồi. Hãy cùng đến một nơi nhiệt đới hơn nào!
 
-Các loài chim sống về đêm giờ đây có thể được tìm thấy vào ban đêm và sẽ bay đi khi bình minh. Khi được nhốt trong lồng, chúng sẽ ngủ vào ban ngày và lúc chạng vạng.
+Mang theo chiếc xẻng nấu ăn và giương buồm cùng mod Island Adventures! Khám phá các hòn đảo của chúng tôi giữa vùng biển Shipwrecked, nấu ăn bằng hải sản địa phương và rèn dụng cụ bếp bằng đá vỏ chai. Chỉ cần đừng để Cá Mập Hổ cướp mất bữa trưa của bạn!
 
-󰀌 Phiên bản Mod: 8.4-B
-󰀧 Cập nhật: Kỷ niệm 6 năm Vua Đầu Bếp
+󰀌 Phiên bản Beta: 2.2-B
+󰀧 Cập nhật: Sóng Nhiệt
 ]],
 		kr =
 [[
@@ -143,13 +143,13 @@ Các loài chim sống về đêm giờ đây có thể được tìm thấy và
 󰀠 바다 어딘가에 생성되는 완전히 새로운 바이옴도 만나볼 수 있습니다!
 󰀦 모든 레시피 요리법 알아보기: https://heap-of-foods.com
 
-󰀏 「식사 사이」 업데이트를 소개합니다:
-이번 업데이트는 새로운 콘텐츠와 편의성 개선 사항을 추가하고 기존 기능을 일부 조정하는 중간 업데이트입니다.
+󰀏 「폭염」 업데이트를 소개합니다:
+생존자들은 이제 콘스탄트의 지루한 바다에 질렸습니다. 분위기를 바꿀 때입니다. 더 열대적인 곳으로 떠나 봅시다!
 
-이제 밤에 야행성 새를 만날 수 있으며, 새벽이 되면 날아가 버립니다. 새장에 가두면 낮과 해질녘에 잠을 잡니다.
+뒤집개를 챙기고 Island Adventures 모드와 함께 돛을 올리세요! Shipwrecked의 바다에서 우리의 섬을 발견하고, 현지에서 잡은 해산물로 요리하고, 흑요석 주방 도구를 만들어 보세요. 타이거 샤크에게 점심을 빼앗기지만 마세요!
 
-󰀌 Mod Version: 8.4-B
-󰀧 Update: 풍족한 요리 6주년
+󰀌 베타 버전: 2.2-B
+󰀧 업데이트: 폭염
 ]],
 		ua =
 [[
@@ -158,13 +158,13 @@ Các loài chim sống về đêm giờ đây có thể được tìm thấy và
 󰀠 Також додає нові біоми десь посеред океану!
 󰀦 Дізнайтеся, як приготувати кожну страву, тут: https://heap-of-foods.com
 
-󰀏 Оновлення Між стравами:
-Це проміжне оновлення, що додає новий контент, покращення ігрового процесу та коригування вже наявних функцій.
+󰀏 Оновлення Хвилі Спеки:
+Ті, хто вижив, уже втомилися від нудних морів Константи. Час змінити обстановку. Вирушаймо кудись у тропіки!
 
-Тепер уночі можна зустріти нічних птахів; на світанку вони відлітають. Якщо такого птаха посадити в клітку, він спатиме вдень і в сутінках.
+Беріть лопатку та піднімайте вітрила разом із модом Island Adventures! Відкривайте наші острови в морях Shipwrecked, готуйте страви з місцевого улову та куйте обсидіанове кухонне приладдя. Тільки не дайте Тигровій Акулі вкрасти ваш обід!
 
-Версія моду: 8.4-B
-Оновлення: 6-та річниця Купа Їжі
+󰀌 Бета-версія: 2.2-B
+󰀧 Оновлення: Хвилі Спеки
 ]],
 	},
 
@@ -2131,8 +2131,8 @@ Các loài chim sống về đêm giờ đây có thể được tìm thấy và
 	},
 }
 
-name                         = ChooseTranslationTable(STRINGS.NAME)
-version                      = "8.4-B"
+name                         = ChooseTranslationTable(STRINGS.NAME_BETA)
+version                      = "2.2-B"
 
 description                  = ChooseTranslationTable(STRINGS.DESCRIPTION)
 
@@ -2146,8 +2146,8 @@ client_only_mod              = false
 
 server_filter_tags           = {"Heap of Foods", "HoF", "Cooking", "Entertainment", "Kyno"}
 
-icon                         = "ModiconHOF.tex"
-icon_atlas                   = "ModiconHOF.xml"
+icon                         = "ModiconHOFB.tex"
+icon_atlas                   = "ModiconHOFB.xml"
 
 local NONE_LABEL             = ""
 local NONE_OPTIONS           =

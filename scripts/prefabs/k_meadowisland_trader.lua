@@ -248,7 +248,7 @@ local function RerollWares(inst)
 		inst:AddWares(inst.WARES.RANDOM_ULTRARARES[math.random(#inst.WARES.RANDOM_ULTRARARES)])
 	end
 
-	local seasonalwares = inst.WARES.SEASONAL[TheWorld.state.season]
+	local seasonalwares = inst.WARES.SEASONAL[HofGetSeason()]
 
 	if seasonalwares then
 		inst:AddWares(seasonalwares)
@@ -375,7 +375,7 @@ local function OnWorldInit(inst)
 	-- Anniversary Event.
 	if IsSpecialEventActive(SPECIAL_EVENTS.HOFBIRTHDAY) then
 		-- inst.AnimState:AddOverrideBuild("kyno_hofbirthday_merm_trader_build")
-		inst.AnimState:OverrideSymbol("swap_hat", "hat_hofbirthday_sammy", "swap_hat")
+		inst.AnimState:OverrideSymbol("swap_hat", inst.birthdayhatbuild, "swap_hat")
 	end
 end
 
@@ -427,7 +427,7 @@ local function ShouldAcceptItem(inst, item)
 end
 
 local function GetHatPrefab(inst)
-	return IsSpecialEventActive(SPECIAL_EVENTS.HOFBIRTHDAY) and "kyno_hofbirthday_sammyhat" or "kyno_sammyhat"
+	return IsSpecialEventActive(SPECIAL_EVENTS.HOFBIRTHDAY) and inst.birthdayhat or inst.hat
 end
 
 -- Sammy gives his hat to the player when gifted.
@@ -499,6 +499,11 @@ local function fn()
 	inst:RemoveTag("_named")
 
 	inst.sounds = sounds
+
+	inst.hat = "kyno_sammyhat"
+	inst.birthdayhat = "kyno_hofbirthday_sammyhat"
+	inst.birthdayhatbuild = "hat_hofbirthday_sammy"
+
 	inst.WARES = WARES
 	inst.FORGETABLE_RECIPES = FORGETABLE_RECIPES
 

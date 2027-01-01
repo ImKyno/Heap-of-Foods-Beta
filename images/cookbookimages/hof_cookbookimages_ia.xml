@@ -1,0 +1,13 @@
+<Atlas>
+    <Texture filename="hof_cookbookimages_ia.tex" />
+    <Elements>
+        <Element name="ardentcream.tex" u1="0.0009765625" v1="0.001953125" u2="0.2412109375" v2="0.482421875" />
+        <Element name="ardentlollipop.tex" u1="0.2509765625" v1="0.001953125" u2="0.4951171875" v2="0.498046875" />
+        <Element name="nukacola_ardent.tex" u1="0.5009765625" v1="0.001953125" u2="0.7412109375" v2="0.482421875" />
+        <Element name="juice_cavetuber_ardent.tex" u1="0.7509765625" v1="0.001953125" u2="0.9912109375" v2="0.482421875" />
+        <Element name="juice_cavetuber_blooming_ardent.tex" u1="0.0009765625" v1="0.501953125" u2="0.2412109375" v2="0.982421875" />
+        <Element name="cavetubertea_ardent.tex" u1="0.2509765625" v1="0.501953125" u2="0.4912109375" v2="0.982421875" />
+        <Element name="pickles_cavetuber_ardent.tex" u1="0.5009765625" v1="0.501953125" u2="0.7412109375" v2="0.982421875" />
+        <Element name="pickles_cavetuber_blooming_ardent.tex" u1="0.7509765625" v1="0.501953125" u2="0.9912109375" v2="0.982421875" />
+    </Elements>
+</Atlas>

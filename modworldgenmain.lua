@@ -18,3 +18,8 @@ for _, v in pairs(INIT_WORLDGEN) do
 end
 
 modimport("postinit/map/terrain") -- Terrain filter needs to load after hof_worldtiledefs.
+
+-- Island Adventures worldgen, needs to load after everything above.
+if TUNING.HOF_IS_IAM_ENABLED and TUNING.HOF_IS_IAC_ENABLED then
+	modimport("postinit/mods/islandadventures/worldgen")
+end

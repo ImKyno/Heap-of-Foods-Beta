@@ -7,9 +7,15 @@ local assets =
 	Asset("ATLAS_BUILD", "images/inventoryimages/hof_inventoryimages.xml", 256),
 }
 
+local ISLAND_ADVENTURES = TUNING.HOF_IS_IAM_ENABLED and TUNING.HOF_IS_IAC_ENABLED
+
+if ISLAND_ADVENTURES then
+	table.insert(assets, Asset("ANIM", "anim/hat_pipton.zip"))
+end
+
 local function OnEquip(inst, owner, from_ground)
 	if owner ~= nil then
-		owner.AnimState:OverrideSymbol("swap_hat", "hat_sammy", "swap_hat")
+		owner.AnimState:OverrideSymbol("swap_hat", inst.hatbuild, "swap_hat")
 	
 		owner.AnimState:Show("HAT")
 		owner.AnimState:Show("HAIR_HAT")
@@ -100,7 +106,7 @@ local function OnUnequipVanity(inst, owner)
 	end
 end
 
-local function fn()
+local function MakeHat(bank, build)
 	local inst = CreateEntity()
 
 	inst.entity:AddTransform()
@@ -111,8 +117,8 @@ local function fn()
 	MakeInventoryPhysics(inst)
 	MakeInventoryFloatable(inst)
 
-	inst.AnimState:SetBank("sammyhat")
-	inst.AnimState:SetBuild("hat_sammy")
+	inst.AnimState:SetBank(bank)
+	inst.AnimState:SetBuild(build)
 	inst.AnimState:PlayAnimation("anim")
 
 	inst:AddTag("hat")
@@ -129,6 +135,8 @@ local function fn()
 		return inst
 	end
 	
+	inst.hatbuild = build
+
 	inst.onequipvanity = OnEquipVanity
 	inst.onunequipvanity = OnUnequipVanity
 		
@@ -160,6 +168,20 @@ local function fn()
 	MakeHauntableLaunch(inst)
 
 	return inst
+end
+
+local function fn()
+	return MakeHat("sammyhat", "hat_sammy")
+end
+
+-- Pipton replaces Sammy in the IA worlds.
+local function piptonfn()
+	return MakeHat("piptonhat", "hat_pipton")
+end
+
+if ISLAND_ADVENTURES then
+	return Prefab("kyno_sammyhat", fn, assets),
+	Prefab("kyno_piptonhat", piptonfn, assets)
 end
 
 return Prefab("kyno_sammyhat", fn, assets)

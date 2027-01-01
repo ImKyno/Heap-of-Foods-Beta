@@ -9,6 +9,13 @@ local assets =
 	Asset("ATLAS_BUILD", "images/inventoryimages/hof_inventoryimages.xml", 256),
 }
 
+local ISLAND_ADVENTURES = TUNING.HOF_IS_IAM_ENABLED and TUNING.HOF_IS_IAC_ENABLED
+
+if ISLAND_ADVENTURES then
+	table.insert(assets, Asset("ANIM", "anim/kyno_spatula_obsidian.zip"))
+	table.insert(assets, Asset("ANIM", "anim/swap_spatula_obsidian.zip"))
+end
+
 local function OnSetModifyUseConsumption(uses, action, doer, target, item)
 	if doer ~= nil and doer.prefab == "warly" then
 		return uses * TUNING.KYNO_SPATULA_USES_MULT
@@ -46,7 +53,7 @@ local function OnUnequip(inst, owner)
 	end
 end
 
-local function main(swap_build)
+local function main(swap_build, build)
 	local inst = CreateEntity()
 
 	inst.entity:AddTransform()
@@ -60,7 +67,7 @@ local function main(swap_build)
 	MakeInventoryFloatable(inst, "med", 0.02, { 0.85, 0.45, 0.85 }, true, 1, swap_data)
 
 	inst.AnimState:SetBank("kyno_spatulas")
-	inst.AnimState:SetBuild("kyno_spatulas")
+	inst.AnimState:SetBuild(build or "kyno_spatulas")
 
 	inst:AddTag("weapon")
 	inst:AddTag("spatula")
@@ -109,8 +116,8 @@ local function fn()
 	return inst
 end
 
-local function goldfn()
-	local inst = main("swap_spatula_gold")
+local function goldmain(swap_build, build)
+	local inst = main(swap_build, build)
 
 	inst.AnimState:PlayAnimation("idle_gold", true)
 
@@ -120,7 +127,7 @@ local function goldfn()
 		return inst
 	end
 
-	inst.swap_spatula = "swap_spatula_gold"
+	inst.swap_spatula = swap_build
 	inst.spatula_cooktime_mult = TUNING.KYNO_SPATULA_GOLD_COOKTIME_MULT
 
 	inst.components.weapon:SetDamage(TUNING.KYNO_SPATULA_GOLD_DAMAGE)
@@ -131,5 +138,23 @@ local function goldfn()
 	return inst
 end
 
-return Prefab("kyno_spatula", fn, assets),
-Prefab("kyno_spatula_gold", goldfn, assets)
+local function goldfn()
+	return goldmain("swap_spatula_gold")
+end
+
+-- Same as the Gilded Spatula, but for the IA worlds.
+local function obsidianfn()
+	return goldmain("swap_spatula_obsidian", "kyno_spatula_obsidian")
+end
+
+local prefabs =
+{
+	Prefab("kyno_spatula", fn, assets),
+	Prefab("kyno_spatula_gold", goldfn, assets),
+}
+
+if ISLAND_ADVENTURES then
+	table.insert(prefabs, Prefab("kyno_spatula_obsidian", obsidianfn, assets))
+end
+
+return unpack(prefabs)

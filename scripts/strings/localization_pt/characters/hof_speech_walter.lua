@@ -721,6 +721,7 @@ WALTER.DESCRIBE.KYNO_GHOST_PIRATE = "Arrr, você é desse navio? Acho que sim."
 WALTER.DESCRIBE.KYNO_BUCKET_EMPTY = "Agora posso carregar algo dentro dele."
 WALTER.DESCRIBE.KYNO_BUCKET_METAL = "Agora posso carregar algo dentro dele."
 WALTER.DESCRIBE.KYNO_BUCKET_WATER = "Perfeito pra acampamentos e limpeza!"
+WALTER.DESCRIBE.KYNO_BUCKET_BAMBOO = "Fizemos um igualzinho no acampamento! Bom, quase."
 
 WALTER.DESCRIBE.KYNO_MILK_BEEFALO = "Quer um pouco de leite, Woby?"
 WALTER.DESCRIBE.KYNO_MILK_KOALEFANT = "Quer um pouco de leite, Woby?"
@@ -813,6 +814,7 @@ WALTER.DESCRIBE.KYNO_MEADOWISLAND_SANDHILL = "Um monte de grãos de areia unifor
 WALTER.DESCRIBE.KYNO_MEADOWISLAND_MERMFISHER = "Nascido para pescar."
 
 WALTER.DESCRIBE.KYNO_SAMMYHAT = "Eu já tenho meu próprio chapéu."
+WALTER.DESCRIBE.KYNO_PIPTONHAT = "Eu já tenho meu próprio chapéu."
 
 WALTER.DESCRIBE.KINGFISHER = "Que bico aerodinâmico!"
 
@@ -1238,6 +1240,8 @@ WALTER.DESCRIBE.KYNO_HOFBIRTHDAY_POPCORN = "Ótima para festas e histórias na f
 WALTER.DESCRIBE.KYNO_HOFBIRTHDAY_HAT = "Perfeito para uma reunião animada!"
 WALTER.DESCRIBE.KYNO_HOFBIRTHDAY_SAMMYHAT = "Equipamento especial pro nosso amiguinho especial!"
 WALTER.DESCRIBE.KYNO_HOFBIRTHDAY_PARTITIOHAT = "Equipamento especial pro nosso amiguinho especial!"
+WALTER.DESCRIBE.KYNO_HOFBIRTHDAY_PIPTONHAT = "Equipamento especial pro nosso amiguinho especial!"
+WALTER.DESCRIBE.KYNO_HOFBIRTHDAY_MARCUSHAT = "Equipamento especial pro nosso amiguinho especial!"
 
 WALTER.DESCRIBE.KYNO_FISHREGISTRYHAT = "Ótimo para anotar que tipo de peixe você encontra."
 
@@ -1300,6 +1304,17 @@ WALTER.DESCRIBE.KYNO_CAVETUBER_BLOOMING = "Hmph. Acho que agora é seguro comer,
 WALTER.DESCRIBE.KYNO_CAVETUBER_BLOOMING_COOKED = "Tem gosto de batata-doce!"
 
 WALTER.DESCRIBE.CAVETUBERTEA = "Isso seria ótimo numa viagem de acampamento."
+
+WALTER.DESCRIBE.KYNO_ARDENTTUBERTREE =
+{
+	GENERIC = "Meu guia não fala nada sobre árvores de vulcão!",
+	BLOOMING = "Só floresce quando está super quente. Legal!",
+}
+
+WALTER.DESCRIBE.KYNO_ARDENTTUBER = "Woby, não! Está quente!"
+WALTER.DESCRIBE.KYNO_ARDENTTUBER_COOKED = "Comida de fogueira, direto do vulcão!"
+WALTER.DESCRIBE.KYNO_ARDENTTUBER_BLOOMING = "Está maduro! Eu li que dá para saber pela flor."
+WALTER.DESCRIBE.KYNO_ARDENTTUBER_BLOOMING_COOKED = "Melhor lanche de vulcão que já comi!"
 
 WALTER.DESCRIBE.KYNO_ELDERMANDRAKEHOUSE =
 {
@@ -1405,9 +1420,14 @@ WALTER.DESCRIBE.CATFISHSTICK = "Um peixe no espeto! Comida clássica de acampame
 
 WALTER.DESCRIBE.OPALPRECIOUSLOLLIPOP = "É como uma aventura surpresa, só que comestível!"
 
+WALTER.DESCRIBE.KYNO_ARDENTPOWDER = "Cuidado, ainda está quente!"
+WALTER.DESCRIBE.ARDENTCREAM = "Parece um marshmallow esquecido na fogueira!"
+WALTER.DESCRIBE.ARDENTLOLLIPOP = "É como uma aventura perigosa, só que comestível!"
+
 WALTER.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "Uau! Isso me deixa invencível?"
 
 WALTER.DESCRIBE.KYNO_CONTRIBUTORSSTATUE = "Uma grande aventura nunca é obra de uma pessoa só!"
 
 WALTER.DESCRIBE.KYNO_SPATULA = "Um bom escoteiro sabe se virar na cozinha ao redor da fogueira!"
 WALTER.DESCRIBE.KYNO_SPATULA_GOLD = "Equipamento de acampamento de primeira classe!"
+WALTER.DESCRIBE.KYNO_SPATULA_OBSIDIAN = "Uma espátula feita de vulcão! Woby, não lambe!"

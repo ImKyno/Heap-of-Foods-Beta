@@ -891,6 +891,11 @@ function c_hofrecipe(recipename)
 		"hof_brewrecipes_jar",
 	}
 
+	if TUNING.HOF_IS_IAM_ENABLED and TUNING.HOF_IS_IAC_ENABLED then
+		table.insert(recipe_sources, "hof_foodrecipes_ia")
+		table.insert(recipe_sources, "hof_brewrecipes_ia")
+	end
+
 	local recipe
 	local source_name
 
@@ -1039,4 +1044,59 @@ function c_hofunlockpartitio()
 
 		TheNet:Announce("Repaired Partitio's Warehouse and unlocked all trades!")
 	end
+end
+
+function c_hofunlockmarcus()
+	if not HofIsIslandWorld() then
+		return
+	end
+
+	local player = ConsoleCommandPlayer()
+	local house = TheSim:FindFirstEntityWithTag("deciduousforestshop")
+	local marcus = TheSim:FindFirstEntityWithTag("deciduousforesttrader")
+
+	if player ~= nil then
+		if house ~= nil then
+			house:SetRepaired(true)
+			house:PushEvent("onbuilt")
+		end
+
+		for i = 1, TUNING.KYNO_DECIDUOUSFORESTTRADER_OVERSIZED_CROP_AMOUNT do
+			TheWorld:PushEvent("ms_oversizedcropgrown", { plant = "farm_plant_carrot" })
+		end
+
+		if marcus ~= nil then
+			marcus:RerollWares()
+		end
+
+		TheNet:Announce("Repaired Marcus' Warehouse and unlocked all trades!")
+	end
+end
+
+function c_hofunlockplantregistry()
+	if ThePlantRegistry == nil then
+		return
+	end
+
+	local PLANT_DEFS = require("prefabs/farm_plant_defs").PLANT_DEFS
+	local WEED_DEFS = require("prefabs/weed_defs").WEED_DEFS
+	local FERTILIZER_DEFS = require("prefabs/fertilizer_nutrient_defs").FERTILIZER_DEFS
+
+	local save_enabled = ThePlantRegistry.save_enabled
+	ThePlantRegistry.save_enabled = false -- Saves only once.
+
+	for _, defs in ipairs({ PLANT_DEFS, WEED_DEFS }) do
+		for plant, def in pairs(defs) do
+			for stage in pairs(def.plantregistryinfo or {}) do
+				ThePlantRegistry:LearnPlantStage(plant, stage)
+			end
+		end
+	end
+
+	for fertilizer in pairs(FERTILIZER_DEFS) do
+		ThePlantRegistry:LearnFertilizer(fertilizer)
+	end
+
+	ThePlantRegistry.save_enabled = save_enabled
+	ThePlantRegistry:Save(true)
 end

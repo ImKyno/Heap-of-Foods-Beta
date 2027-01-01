@@ -15,7 +15,7 @@ local BODIES   = { "statue_body_spoon", "statue_body_fue", "statue_body_spatula"
 
 local function OnSetBody(inst, body)
 	inst.body = body
-	inst.AnimState:OverrideSymbol("statue_body", "kyno_contributorsstatue", body)
+	inst.AnimState:OverrideSymbol("statue_body", HofGetBuild("kyno_contributorsstatue"), body)
 end
 
 local function OnUpdateAnim(inst, workleft)
@@ -101,7 +101,7 @@ local function fn()
 	MakeObstaclePhysics(inst, .66)
 
 	inst.AnimState:SetBank("kyno_contributorsstatue")
-	inst.AnimState:SetBuild("kyno_contributorsstatue")
+	inst.AnimState:SetBuild(HofGetBuild("kyno_contributorsstatue"))
 	inst.AnimState:PlayAnimation("full_A", true)
 
 	inst:AddTag("statue")
@@ -149,7 +149,10 @@ local function fn()
 end
 
 local function placerfn(inst)
-	inst.AnimState:OverrideSymbol("statue_body", "kyno_contributorsstatue", "statue_body_spatula")
+	local build = HofGetBuild("kyno_contributorsstatue")
+
+	inst.AnimState:SetBuild(build)
+	inst.AnimState:OverrideSymbol("statue_body", build, "statue_body_spatula")
 end
 
 return Prefab("kyno_contributorsstatue", fn, assets, prefabs),

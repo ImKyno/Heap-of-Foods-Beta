@@ -69,6 +69,7 @@ function FishRegistryFishPage:BuildFishScrollGrid()
 	local fish_icon_size  = 64
 	local small_icon_size = 24
 	local icon_spacing    = 26
+	local icons_width     = 140
 
 	local function ScrollWidgetsCtor(context, index)
 		local w = Widget("fish-cell-"..index)
@@ -159,13 +160,16 @@ function FishRegistryFishPage:BuildFishScrollGrid()
 			return
 		end
 
+		-- Makes them smaller if there's too many.
 		local count = #list
-		local spacing = 26
+		local spacing = math.min(icon_spacing, icons_width / count)
+		local size = small_icon_size * spacing / icon_spacing
 		local start_x = -(count - 1) * spacing * 0.5
 
 		for i, id in ipairs(list) do
 			for _, icon in ipairs(icons) do
 				if icon.id == id then
+					icon.img:ScaleToSize(size, size)
 					icon.img:SetPosition(start_x + (i - 1) * spacing, 0)
 					icon.img:Show()
 				end

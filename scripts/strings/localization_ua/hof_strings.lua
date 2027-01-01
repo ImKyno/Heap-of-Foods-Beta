@@ -35,6 +35,7 @@ STRINGS.UI.CRAFTING.NEEDSDECIDUOUSSHOP_TWO = "Шукайте ексцентри�
 STRINGS.UI.CRAFTING.NEEDSHOFBIRTHDAY = "Доступно під час річниці Heap of Foods!"
 
 STRINGS.UI.CRAFTING.NEEDSSHARKBOI = "Знайдіть морську істоту, достатньо приязну, щоб піти на такий обмін!"
+STRINGS.UI.CRAFTING.NEEDSTIGERSHARK = "Only the fiercest shark of these seas holds this secret!"
 STRINGS.UI.CRAFTING.NEEDSFISHINGPOND = "Знайдіть морську істоту, достатньо приязну, щоб піти на такий обмін!"
 
 STRINGS.UI.CRAFTING.NEEDSCOOKINGRECIPE = "Master the art of cooking to unlock this recipe!"
@@ -887,9 +888,15 @@ STRINGS.FISHREGISTRY =
 	SEASON_WINTER = "Зима",
 	SEASON_SPRING = "Весна",
 	SEASON_SUMMER = "Літо",
+	SEASON_MILD = "Mild Season",
+	SEASON_WET = "Hurricane Season",
+	SEASON_GREEN = "Monsoon Season",
+	SEASON_DRY = "Dry Season",
 
 	WORLD_FOREST = "Наземний світ",
 	WORLD_CAVE = "Печери",
+	WORLD_ISLAND = "Islands",
+	WORLD_VOLCANO = "Volcano",
 
 	ROE_TIME = "Час появи ікри",
 	PRODUCT_TIME = "Час появи продукту",
@@ -1701,6 +1708,9 @@ STRINGS.NAMES.KYNO_BUCKET_METAL = "Витривале відро"
 STRINGS.RECIPE_DESC.KYNO_BUCKET_METAL_M = "Металеве відро, що витримає найважчі завдання."
 
 STRINGS.NAMES.KYNO_BUCKET_WATER = "Відро з водою"
+
+STRINGS.NAMES.KYNO_BUCKET_BAMBOO = "Bamboo Bucket"
+STRINGS.RECIPE_DESC.KYNO_BUCKET_BAMBOO = "For storing liquids, island style."
 
 STRINGS.NAMES.KYNO_MILK_BEEFALO = "Молоко біффало"
 STRINGS.NAMES.KYNO_MILK_KOALEFANT = "Молоко коалефанта"
@@ -2515,6 +2525,7 @@ STRINGS.NAMES.KYNO_WX78_INVENTORYDRYER = "Складений Пристрій О
 
 STRINGS.NAMES.KYNO_PIGGYBANK = "Свинка-Скарбничка"
 STRINGS.NAMES.KYNO_PIGGYBANK_UPGRADED = "Бездонна Свинка-Скарбничка"
+STRINGS.NAMES.KYNO_PIGGYBANK_OBSIDIAN = "Obsidian Piggy Bank"
 STRINGS.RECIPE_DESC.KYNO_PIGGYBANK = "Маленька домівка для ваших статків, що невпинно ростуть."
 
 STRINGS.NAMES.MARSHMALLOWS = "Маршмелоу"
@@ -2565,3 +2576,6 @@ STRINGS.RECIPE_DESC.KYNO_SPATULA = "Cook faster and with efficiency."
 
 STRINGS.NAMES.KYNO_SPATULA_GOLD = "Gilded Spatula"
 STRINGS.RECIPE_DESC.KYNO_SPATULA_GOLD = "A chef needs to be always on the run."
+
+STRINGS.NAMES.KYNO_SPATULA_OBSIDIAN = "Obsidian Spatula"
+STRINGS.RECIPE_DESC.KYNO_SPATULA_OBSIDIAN = "Forged in the volcano, perfected in the kitchen."

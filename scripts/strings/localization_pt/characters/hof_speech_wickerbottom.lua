@@ -721,6 +721,7 @@ WICKERBOTTOM.DESCRIBE.KYNO_GHOST_PIRATE = "Atividade paranormal marítima."
 WICKERBOTTOM.DESCRIBE.KYNO_BUCKET_EMPTY = "Um balde de madeira para ajudar nas tarefas diárias."
 WICKERBOTTOM.DESCRIBE.KYNO_BUCKET_METAL = "Um balde mais resistente para tarefas diárias."
 WICKERBOTTOM.DESCRIBE.KYNO_BUCKET_WATER = "Um simples recipiente metálico cheio de di-hidrogênio monóxido."
+WICKERBOTTOM.DESCRIBE.KYNO_BUCKET_BAMBOO = "Bambu é uma gramínea, sabia? E uma bem resistente."
 
 WICKERBOTTOM.DESCRIBE.KYNO_MILK_BEEFALO = "Tentador!"
 WICKERBOTTOM.DESCRIBE.KYNO_MILK_KOALEFANT = "Tentador!"
@@ -813,6 +814,7 @@ WICKERBOTTOM.DESCRIBE.KYNO_MEADOWISLAND_SANDHILL = "A forma icônica da duna é 
 WICKERBOTTOM.DESCRIBE.KYNO_MEADOWISLAND_MERMFISHER = "Este possui habilidades sofisticadas de pesca."
 
 WICKERBOTTOM.DESCRIBE.KYNO_SAMMYHAT = "Um chapéu simples e antigo."
+WICKERBOTTOM.DESCRIBE.KYNO_PIPTONHAT = "Um chapéu simples e antigo."
 
 WICKERBOTTOM.DESCRIBE.KINGFISHER = "Que querido Chlorocerlye Amazona!"
 
@@ -1238,6 +1240,8 @@ WICKERBOTTOM.DESCRIBE.KYNO_HOFBIRTHDAY_POPCORN = "O calor faz a umidade expandir
 WICKERBOTTOM.DESCRIBE.KYNO_HOFBIRTHDAY_HAT = "Um acessório festivo tradicional, em formato cônico."
 WICKERBOTTOM.DESCRIBE.KYNO_HOFBIRTHDAY_SAMMYHAT = "Um acessório de festa feito sob medida."
 WICKERBOTTOM.DESCRIBE.KYNO_HOFBIRTHDAY_PARTITIOHAT = "Um acessório de festa feito sob medida."
+WICKERBOTTOM.DESCRIBE.KYNO_HOFBIRTHDAY_PIPTONHAT = "Um acessório de festa feito sob medida."
+WICKERBOTTOM.DESCRIBE.KYNO_HOFBIRTHDAY_MARCUSHAT = "Um acessório de festa feito sob medida."
 
 WICKERBOTTOM.DESCRIBE.KYNO_FISHREGISTRYHAT = "Um acessório útil para o estudo sistemático das espécies de peixes."
 
@@ -1300,6 +1304,17 @@ WICKERBOTTOM.DESCRIBE.KYNO_CAVETUBER_BLOOMING = "Ainda deve ser cozido."
 WICKERBOTTOM.DESCRIBE.KYNO_CAVETUBER_BLOOMING_COOKED = "Tubérculos cozidos são básicos em muitas culturas."
 
 WICKERBOTTOM.DESCRIBE.CAVETUBERTEA = "Uma agradável infusão gelada de tubérculo."
+
+WICKERBOTTOM.DESCRIBE.KYNO_ARDENTTUBERTREE =
+{
+	GENERIC = "Uma espécie tuberosa adaptada ao solo vulcânico. Só uma lâmina de obsidiana serve.",
+	BLOOMING = "A estação seca provoca sua floração.",
+}
+
+WICKERBOTTOM.DESCRIBE.KYNO_ARDENTTUBER = "O calor concentra suas toxinas. Melhor deixar amadurecer."
+WICKERBOTTOM.DESCRIBE.KYNO_ARDENTTUBER_COOKED = "Fritar reduz as toxinas, mas não totalmente."
+WICKERBOTTOM.DESCRIBE.KYNO_ARDENTTUBER_BLOOMING = "Totalmente maduro e bem seguro para consumo."
+WICKERBOTTOM.DESCRIBE.KYNO_ARDENTTUBER_BLOOMING_COOKED = "Uma iguaria vulcânica, com flor e tudo."
 
 WICKERBOTTOM.DESCRIBE.KYNO_ELDERMANDRAKEHOUSE =
 {
@@ -1405,9 +1420,14 @@ WICKERBOTTOM.DESCRIBE.CATFISHSTICK = "Um bagre negro, grelhado até ficar bastan
 
 WICKERBOTTOM.DESCRIBE.OPALPRECIOUSLOLLIPOP = "Um doce incomum com efeitos bastante imprevisíveis."
 
+WICKERBOTTOM.DESCRIBE.KYNO_ARDENTPOWDER = "Açúcar de confeiteiro com obsidiana finamente moída."
+WICKERBOTTOM.DESCRIBE.ARDENTCREAM = "Chantilly que retém uma quantidade curiosa de calor geotérmico."
+WICKERBOTTOM.DESCRIBE.ARDENTLOLLIPOP = "Um doce vulcânico com efeitos bastante imprevisíveis."
+
 WICKERBOTTOM.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "Uma fruta extraordinária que apresenta propriedades taumatúrgicas altamente incomuns."
 
 WICKERBOTTOM.DESCRIBE.KYNO_CONTRIBUTORSSTATUE = "Uma homenagem merecida àqueles cujos esforços ajudaram a moldar o mundo."
 
 WICKERBOTTOM.DESCRIBE.KYNO_SPATULA = "Um utensílio essencial para virar e servir diversos pratos."
 WICKERBOTTOM.DESCRIBE.KYNO_SPATULA_GOLD = "Um utensílio bastante elegante. Embora seu material ofereça pouca vantagem prática."
+WICKERBOTTOM.DESCRIBE.KYNO_SPATULA_OBSIDIAN = "Vidro vulcânico. Cuidado com o fio, é bastante afiado."

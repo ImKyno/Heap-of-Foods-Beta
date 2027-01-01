@@ -10,7 +10,7 @@ local function FirePitPostInit(inst)
 			inst.firepit = nil
 
 			for k, v in pairs(ents) do
-				if v.prefab == "firepit" then
+				if v:HasTag("cookware_installable") then
 					inst.firepit = v
 					break
 				end
@@ -308,3 +308,6 @@ local function FirePitPostInit(inst)
 end
 
 AddPrefabPostInit("firepit", FirePitPostInit)
+
+-- Lets compatibility files install the cookware on fire pits from other mods.
+HofFirePitPostInit = FirePitPostInit

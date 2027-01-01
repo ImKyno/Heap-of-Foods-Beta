@@ -1,0 +1,7 @@
+<Atlas>
+    <Texture filename="hof_tabimages_ia.tex" />
+    <Elements>
+        <Element name="kyno_tab_meadow_pipton.tex" u1="0.0009765625" v1="0.001953125" u2="0.4931640625" v2="0.994140625" />
+        <Element name="kyno_tab_deciduous_marcus.tex" u1="0.5009765625" v1="0.001953125" u2="0.9931640625" v2="0.994140625" />
+    </Elements>
+</Atlas>

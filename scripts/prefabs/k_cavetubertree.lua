@@ -104,7 +104,7 @@ local function OnUpdateArt(inst)
 end
 
 local function OnUpdateBuild(inst)
-	inst.AnimState:SetBuild(OnGetBuild(inst).file)
+	inst.AnimState:SetBuild(HofGetBuild(OnGetBuild(inst).file))
 	OnUpdateArt(inst)
 end
 
@@ -137,7 +137,7 @@ local function OnUpdateBloom(inst, season)
 		return
 	end
 
-	if season == "spring" then
+	if season == TUNING.KYNO_CAVETUBERTREE_BLOOM_SEASON then
 		OnDoBloom(inst)
 	else
 		OnDoUnbloom(inst)
@@ -294,7 +294,7 @@ local function OnSetStump(inst, push_anim)
 		inst.AnimState:PlayAnimation(inst.anims.stump)
 	end
 
-	inst.MiniMapEntity:SetIcon("kyno_cavetubertree_stump.tex")
+	inst.MiniMapEntity:SetIcon(HofGetBuild("kyno_cavetubertree_stump")..".tex")
 
 	inst:AddTag("stump")
 
@@ -575,13 +575,13 @@ local function makefn(build, stage, data)
 		inst.entity:AddNetwork()
 
 		local minimap = inst.entity:AddMiniMapEntity()
-		minimap:SetIcon("kyno_cavetubertree.tex")
+		minimap:SetIcon(HofGetBuild("kyno_cavetubertree")..".tex")
 
 		MakeObstaclePhysics(inst, .25)
 
 		inst.build = build
 		inst.AnimState:SetBank("kyno_tubertree")
-		inst.AnimState:SetBuild(OnGetBuild(inst).file)
+		inst.AnimState:SetBuild(HofGetBuild(OnGetBuild(inst).file))
 
 		inst:AddTag("plant")
 		inst:AddTag("tree")

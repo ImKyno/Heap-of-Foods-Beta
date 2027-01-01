@@ -721,6 +721,7 @@ WEBBER.DESCRIBE.KYNO_GHOST_PIRATE = "As if normal pirates weren't scary enough!"
 WEBBER.DESCRIBE.KYNO_BUCKET_EMPTY = "We used to grab buckets of water everyday, back at home."
 WEBBER.DESCRIBE.KYNO_BUCKET_METAL = "We used to grab buckets of water everyday, back at home."
 WEBBER.DESCRIBE.KYNO_BUCKET_WATER = "We could splash around in it!"
+WEBBER.DESCRIBE.KYNO_BUCKET_BAMBOO = "It smells like a fresh forest!"
 
 WEBBER.DESCRIBE.KYNO_MILK_BEEFALO = "A glass of milk."
 WEBBER.DESCRIBE.KYNO_MILK_KOALEFANT = "A glass of milk."
@@ -813,6 +814,7 @@ WEBBER.DESCRIBE.KYNO_MEADOWISLAND_SANDHILL = "Wish we had a bucket and a shovel.
 WEBBER.DESCRIBE.KYNO_MEADOWISLAND_MERMFISHER = "Half-human, half-animal. Too weird."
 
 WEBBER.DESCRIBE.KYNO_SAMMYHAT = "Yay! We got Sammy's hat for cheap!"
+WEBBER.DESCRIBE.KYNO_PIPTONHAT = "Yay! We got Pipton's hat for cheap!"
 
 WEBBER.DESCRIBE.KINGFISHER = "For such a small bird he sure does have a big beak."
 
@@ -1238,6 +1240,8 @@ WEBBER.DESCRIBE.KYNO_HOFBIRTHDAY_POPCORN = "It pops in our mouth! Fun!"
 WEBBER.DESCRIBE.KYNO_HOFBIRTHDAY_HAT = "We love party hats!"
 WEBBER.DESCRIBE.KYNO_HOFBIRTHDAY_SAMMYHAT = "Just for Sammy!"
 WEBBER.DESCRIBE.KYNO_HOFBIRTHDAY_PARTITIOHAT = "Just for Partitio!"
+WEBBER.DESCRIBE.KYNO_HOFBIRTHDAY_PIPTONHAT = "Just for Pipton!"
+WEBBER.DESCRIBE.KYNO_HOFBIRTHDAY_MARCUSHAT = "Just for Marcus!"
 
 WEBBER.DESCRIBE.KYNO_FISHREGISTRYHAT = "We can learn all about fish with this!"
 
@@ -1300,6 +1304,17 @@ WEBBER.DESCRIBE.KYNO_CAVETUBER_BLOOMING = "Does this look ripe to you?"
 WEBBER.DESCRIBE.KYNO_CAVETUBER_BLOOMING_COOKED = "Remember french fries?"
 
 WEBBER.DESCRIBE.CAVETUBERTEA = "It's cold and kinda yummy!"
+
+WEBBER.DESCRIBE.KYNO_ARDENTTUBERTREE =
+{
+	GENERIC = "It's warm like a hug! A very tough hug.",
+	BLOOMING = "The hot tree made flowers for us!",
+}
+
+WEBBER.DESCRIBE.KYNO_ARDENTTUBER = "It's blushing!"
+WEBBER.DESCRIBE.KYNO_ARDENTTUBER_COOKED = "We should blow on it first."
+WEBBER.DESCRIBE.KYNO_ARDENTTUBER_BLOOMING = "Now it's blushing and wearing a flower!"
+WEBBER.DESCRIBE.KYNO_ARDENTTUBER_BLOOMING_COOKED = "Warm and flowery!"
 
 WEBBER.DESCRIBE.KYNO_ELDERMANDRAKEHOUSE =
 {
@@ -1405,9 +1420,14 @@ WEBBER.DESCRIBE.CATFISHSTICK = "It's a whole fish on a stick!"
 
 WEBBER.DESCRIBE.OPALPRECIOUSLOLLIPOP = "Ooh! It's so pretty! Hope we get something good!"
 
+WEBBER.DESCRIBE.KYNO_ARDENTPOWDER = "It tickles and burns our tongue!"
+WEBBER.DESCRIBE.ARDENTCREAM = "It looks like a sunset cloud!"
+WEBBER.DESCRIBE.ARDENTLOLLIPOP = "Ooh! It's a tiny swirly volcano!"
+
 WEBBER.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "It's so sparkly and bright!"
 
 WEBBER.DESCRIBE.KYNO_CONTRIBUTORSSTATUE = "It's nice to see people being appreciated!"
 
 WEBBER.DESCRIBE.KYNO_SPATULA = "We can both help flip the pancakes!"
 WEBBER.DESCRIBE.KYNO_SPATULA_GOLD = "Wow! It's almost too pretty to cook with!"
+WEBBER.DESCRIBE.KYNO_SPATULA_OBSIDIAN = "It's really pretty, but we shouldn't touch the blade!"

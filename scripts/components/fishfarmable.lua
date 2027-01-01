@@ -44,9 +44,10 @@ end
 
 function FishFarmable:IsSeasonValid()
 	local season = TheWorld.state.season
+	local equivalent = HofGetSeason()
 	
 	for _, s in ipairs(self.valid_seasons) do
-		if s == season then
+		if s == season or s == equivalent then
 			return true
 		end
 	end

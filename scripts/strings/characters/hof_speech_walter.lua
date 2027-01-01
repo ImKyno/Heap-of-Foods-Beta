@@ -721,6 +721,7 @@ WALTER.DESCRIBE.KYNO_GHOST_PIRATE = "Arrr you from this crew? I suppose so."
 WALTER.DESCRIBE.KYNO_BUCKET_EMPTY = "Now I can carry something inside it."
 WALTER.DESCRIBE.KYNO_BUCKET_METAL = "Now I can carry something inside it."
 WALTER.DESCRIBE.KYNO_BUCKET_WATER = "Perfect for camping and cleaning!"
+WALTER.DESCRIBE.KYNO_BUCKET_BAMBOO = "We made one just like this at camp! Well, almost."
 
 WALTER.DESCRIBE.KYNO_MILK_BEEFALO = "Do you want some milk, Woby?"
 WALTER.DESCRIBE.KYNO_MILK_KOALEFANT = "Do you want some milk, Woby?"
@@ -813,6 +814,7 @@ WALTER.DESCRIBE.KYNO_MEADOWISLAND_SANDHILL = "A pile of uniform grains of sand."
 WALTER.DESCRIBE.KYNO_MEADOWISLAND_MERMFISHER = "Born to fish."
 
 WALTER.DESCRIBE.KYNO_SAMMYHAT = "I already have my own hat."
+WALTER.DESCRIBE.KYNO_PIPTONHAT = "I already have my own hat."
 
 WALTER.DESCRIBE.KINGFISHER = "What an aerodynamic beak!"
 
@@ -1238,6 +1240,8 @@ WALTER.DESCRIBE.KYNO_HOFBIRTHDAY_POPCORN = "Great for campfire stories and parti
 WALTER.DESCRIBE.KYNO_HOFBIRTHDAY_HAT = "Perfect for a cheerful gathering!"
 WALTER.DESCRIBE.KYNO_HOFBIRTHDAY_SAMMYHAT = "Special gear from our special little buddy!"
 WALTER.DESCRIBE.KYNO_HOFBIRTHDAY_PARTITIOHAT = "Special gear from our special little buddy!"
+WALTER.DESCRIBE.KYNO_HOFBIRTHDAY_PIPTONHAT = "Special gear from our special little buddy!"
+WALTER.DESCRIBE.KYNO_HOFBIRTHDAY_MARCUSHAT = "Special gear from our special little buddy!"
 
 WALTER.DESCRIBE.KYNO_FISHREGISTRYHAT = "Great for writing down what kind of fish you find."
 
@@ -1300,6 +1304,17 @@ WALTER.DESCRIBE.KYNO_CAVETUBER_BLOOMING = "Hmph. I think it's safe to eat now, W
 WALTER.DESCRIBE.KYNO_CAVETUBER_BLOOMING_COOKED = "Tastes like sweet potatoes!"
 
 WALTER.DESCRIBE.CAVETUBERTEA = "This'd be great on a camping trip."
+
+WALTER.DESCRIBE.KYNO_ARDENTTUBERTREE =
+{
+	GENERIC = "My guidebook says nothing about volcano trees!",
+	BLOOMING = "It only blooms when it's super hot. Cool!",
+}
+
+WALTER.DESCRIBE.KYNO_ARDENTTUBER = "Woby, no! It's hot!"
+WALTER.DESCRIBE.KYNO_ARDENTTUBER_COOKED = "Campfire food from a volcano!"
+WALTER.DESCRIBE.KYNO_ARDENTTUBER_BLOOMING = "It's ripe! I read you can tell by the flower."
+WALTER.DESCRIBE.KYNO_ARDENTTUBER_BLOOMING_COOKED = "Best volcano snack I've ever had!"
 
 WALTER.DESCRIBE.KYNO_ELDERMANDRAKEHOUSE =
 {
@@ -1405,9 +1420,14 @@ WALTER.DESCRIBE.CATFISHSTICK = "A fish on a stick! Classic camp food."
 
 WALTER.DESCRIBE.OPALPRECIOUSLOLLIPOP = "It's like a surprise adventure, but edible!"
 
+WALTER.DESCRIBE.KYNO_ARDENTPOWDER = "Careful, it's still warm!"
+WALTER.DESCRIBE.ARDENTCREAM = "It's like a marshmallow someone left on the campfire!"
+WALTER.DESCRIBE.ARDENTLOLLIPOP = "It's like a dangerous adventure, but edible!"
+
 WALTER.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "Whoa! Does this make me invincible?"
 
 WALTER.DESCRIBE.KYNO_CONTRIBUTORSSTATUE = "A great adventure is never the work of just one person!"
 
 WALTER.DESCRIBE.KYNO_SPATULA = "A good scout knows his way around a campfire kitchen!"
 WALTER.DESCRIBE.KYNO_SPATULA_GOLD = "First-class piece of camping equipment!"
+WALTER.DESCRIBE.KYNO_SPATULA_OBSIDIAN = "A spatula made out of a volcano! Woby, don't lick it!"

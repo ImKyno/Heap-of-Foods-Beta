@@ -1,10 +1,20 @@
 local _G           = GLOBAL
 local MAX_ATTEMPTS = 5
 
+local function KnowsAllSpatulas(builder)
+	for recname in pairs(TUNING.HOF_SPATULA_UNLOCKS) do
+		if not builder:KnowsRecipe(recname) then
+			return false
+		end
+	end
+
+	return true
+end
+
 local function OnPlayerJoined(player, attempt)
 	local builder = player.replica.builder
 
-	if builder ~= nil and builder:KnowsRecipe("kyno_spatula") and builder:KnowsRecipe("kyno_spatula_gold") then
+	if builder ~= nil and KnowsAllSpatulas(builder) then
 		return
 	end
 

@@ -86,6 +86,14 @@ require("worldtiledefs").turf[WORLD_TILES.QUAGMIRE_CITYSTONE] =
 	roadways    = true,
 }
 
+-- It sounds like a carpet by default.
+for _, data in ipairs(require("worldtiledefs").ground) do
+	if data[1] == WORLD_TILES.QUAGMIRE_PARKFIELD then
+		data[2].runsound  = "dontstarve/movement/run_grass"
+		data[2].walksound = "dontstarve/movement/walk_grass"
+	end
+end
+
 ChangeTileRenderOrder(WORLD_TILES.QUAGMIRE_PARKFIELD,        WORLD_TILES.DECIDUOUS,      true)
 ChangeTileRenderOrder(WORLD_TILES.QUAGMIRE_CITYSTONE,        WORLD_TILES.ROCKY,          true)
 ChangeTileRenderOrder(WORLD_TILES.HOF_TIDALMARSH,            WORLD_TILES.MARSH,          true)

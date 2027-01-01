@@ -613,7 +613,7 @@ local function GetFirepit(inst)
 		inst.firepit = nil
 
 		for _, v in ipairs(ents) do
-			if v.prefab == "firepit" then
+			if v:HasTag("cookware_installable") then
 				inst.firepit = v
 				break
 			end

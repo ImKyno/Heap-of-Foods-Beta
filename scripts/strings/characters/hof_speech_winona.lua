@@ -721,6 +721,7 @@ WINONA.DESCRIBE.KYNO_GHOST_PIRATE = "Aw. He could've had an eternal nap, but he 
 WINONA.DESCRIBE.KYNO_BUCKET_EMPTY = "Surely, this can come in handy!"
 WINONA.DESCRIBE.KYNO_BUCKET_METAL = "A fine metalurgic work."
 WINONA.DESCRIBE.KYNO_BUCKET_WATER = "Good for cooling off machines—or people."
+WINONA.DESCRIBE.KYNO_BUCKET_BAMBOO = "Lightweight and watertight. Good materials, good work."
 
 WINONA.DESCRIBE.KYNO_MILK_BEEFALO = "It feels tingly going down."
 WINONA.DESCRIBE.KYNO_MILK_KOALEFANT = "It feels tingly going down."
@@ -813,6 +814,7 @@ WINONA.DESCRIBE.KYNO_MEADOWISLAND_SANDHILL = "If this was bigger I could sand bo
 WINONA.DESCRIBE.KYNO_MEADOWISLAND_MERMFISHER = "You don't mind working for a living."
 
 WINONA.DESCRIBE.KYNO_SAMMYHAT = "Oh! I used to own one of those."
+WINONA.DESCRIBE.KYNO_PIPTONHAT = "Oh! I used to own one of those."
 
 WINONA.DESCRIBE.KINGFISHER = "Gnarly beak, dude."
 
@@ -1238,6 +1240,8 @@ WINONA.DESCRIBE.KYNO_HOFBIRTHDAY_POPCORN = "Now this is real party fuel!"
 WINONA.DESCRIBE.KYNO_HOFBIRTHDAY_HAT = "Time to get the party started!"
 WINONA.DESCRIBE.KYNO_HOFBIRTHDAY_SAMMYHAT = "Custom-made! Sammy really is part of the team, huh?"
 WINONA.DESCRIBE.KYNO_HOFBIRTHDAY_PARTITIOHAT = "Custom-made! Partitio really is part of the team, huh?"
+WINONA.DESCRIBE.KYNO_HOFBIRTHDAY_PIPTONHAT = "Custom-made! Pipton really is part of the team, huh?"
+WINONA.DESCRIBE.KYNO_HOFBIRTHDAY_MARCUSHAT = "Custom-made! Marcus really is part of the team, huh?"
 
 WINONA.DESCRIBE.KYNO_FISHREGISTRYHAT = "Good for learning patterns. Fish got plenty of 'em."
 
@@ -1300,6 +1304,17 @@ WINONA.DESCRIBE.KYNO_CAVETUBER_BLOOMING = "This is the season for tubers."
 WINONA.DESCRIBE.KYNO_CAVETUBER_BLOOMING_COOKED = "Oh. I was hoping for some fries."
 
 WINONA.DESCRIBE.CAVETUBERTEA = "Not bad for cave tea."
+
+WINONA.DESCRIBE.KYNO_ARDENTTUBERTREE =
+{
+	GENERIC = "That thing's tougher than furnace brick.",
+	BLOOMING = "Runs better hot. I respect that.",
+}
+
+WINONA.DESCRIBE.KYNO_ARDENTTUBER = "Straight out of the boiler room."
+WINONA.DESCRIBE.KYNO_ARDENTTUBER_COOKED = "Overheated, but serviceable."
+WINONA.DESCRIBE.KYNO_ARDENTTUBER_BLOOMING = "Hit full production in the dry season."
+WINONA.DESCRIBE.KYNO_ARDENTTUBER_BLOOMING_COOKED = "Hot lunch, with decoration."
 
 WINONA.DESCRIBE.KYNO_ELDERMANDRAKEHOUSE =
 {
@@ -1405,9 +1420,14 @@ WINONA.DESCRIBE.CATFISHSTICK = "Not fancy, but it'll fill you up."
 
 WINONA.DESCRIBE.OPALPRECIOUSLOLLIPOP = "Shiny candy with unpredictable results. Sounds about right."
 
+WINONA.DESCRIBE.KYNO_ARDENTPOWDER = "Feels like it came straight out of a furnace."
+WINONA.DESCRIBE.ARDENTCREAM = "Cream with the boiler still on."
+WINONA.DESCRIBE.ARDENTLOLLIPOP = "Hot candy, risky results. I've had worse shifts."
+
 WINONA.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "That's an unusual kind of apple."
 
 WINONA.DESCRIBE.KYNO_CONTRIBUTORSSTATUE = "A little recognition goes a long way."
 
 WINONA.DESCRIBE.KYNO_SPATULA = "Simple, sturdy, and gets the job done."
 WINONA.DESCRIBE.KYNO_SPATULA_GOLD = "Now that's some fancy craftsmanship!"
+WINONA.DESCRIBE.KYNO_SPATULA_OBSIDIAN = "Glass blade on a good handle. I've seen worse ideas."

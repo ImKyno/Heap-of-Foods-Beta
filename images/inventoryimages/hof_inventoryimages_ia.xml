@@ -1,0 +1,28 @@
+<Atlas>
+    <Texture filename="hof_inventoryimages_ia.tex" />
+    <Elements>
+        <Element name="kyno_bucket_bamboo.tex" u1="0.0009765625" v1="0.001953125" u2="0.1240234375" v2="0.248046875" />
+        <Element name="kyno_ardentpowder.tex" u1="0.1259765625" v1="0.001953125" u2="0.2490234375" v2="0.248046875" />
+        <Element name="kyno_cavetuber_ardent.tex" u1="0.2509765625" v1="0.001953125" u2="0.3740234375" v2="0.248046875" />
+        <Element name="kyno_hofbirthday_piptonhat.tex" u1="0.3759765625" v1="0.001953125" u2="0.4990234375" v2="0.248046875" />
+        <Element name="kyno_itemslicer_obsidian.tex" u1="0.5009765625" v1="0.001953125" u2="0.6240234375" v2="0.248046875" />
+        <Element name="kyno_contributorsstatue_limestone.tex" u1="0.6259765625" v1="0.001953125" u2="0.7490234375" v2="0.248046875" />
+        <Element name="kyno_spatula_obsidian.tex" u1="0.7509765625" v1="0.001953125" u2="0.8740234375" v2="0.248046875" />
+        <Element name="ardentlollipop.tex" u1="0.8759765625" v1="0.001953125" u2="0.9990234375" v2="0.248046875" />
+        <Element name="kyno_piptonhat.tex" u1="0.0009765625" v1="0.251953125" u2="0.1240234375" v2="0.498046875" />
+        <Element name="kyno_piggybank_obsidian.tex" u1="0.1259765625" v1="0.251953125" u2="0.2490234375" v2="0.498046875" />
+        <Element name="kyno_mealgrinder_limestone.tex" u1="0.2509765625" v1="0.251953125" u2="0.3740234375" v2="0.498046875" />
+        <Element name="nukacola_ardent.tex" u1="0.3759765625" v1="0.251953125" u2="0.4990234375" v2="0.498046875" />
+        <Element name="kyno_cavetuber_blooming_ardent.tex" u1="0.5009765625" v1="0.251953125" u2="0.6240234375" v2="0.498046875" />
+        <Element name="kyno_hofbirthday_marcushat.tex" u1="0.6259765625" v1="0.251953125" u2="0.7490234375" v2="0.498046875" />
+        <Element name="kyno_cavetuber_cooked_ardent.tex" u1="0.7509765625" v1="0.251953125" u2="0.8740234375" v2="0.498046875" />
+        <Element name="kyno_cavetuber_blooming_cooked_ardent.tex" u1="0.8759765625" v1="0.251953125" u2="0.9990234375" v2="0.498046875" />
+        <Element name="kyno_foodsack_gills.tex" u1="0.0009765625" v1="0.501953125" u2="0.1240234375" v2="0.748046875" />
+        <Element name="ardentcream.tex" u1="0.1259765625" v1="0.501953125" u2="0.2490234375" v2="0.748046875" />
+        <Element name="juice_cavetuber_ardent.tex" u1="0.2509765625" v1="0.501953125" u2="0.3740234375" v2="0.748046875" />
+        <Element name="juice_cavetuber_blooming_ardent.tex" u1="0.3759765625" v1="0.501953125" u2="0.4990234375" v2="0.748046875" />
+        <Element name="cavetubertea_ardent.tex" u1="0.5009765625" v1="0.501953125" u2="0.6240234375" v2="0.748046875" />
+        <Element name="pickles_cavetuber_ardent.tex" u1="0.6259765625" v1="0.501953125" u2="0.7490234375" v2="0.748046875" />
+        <Element name="pickles_cavetuber_blooming_ardent.tex" u1="0.7509765625" v1="0.501953125" u2="0.8740234375" v2="0.748046875" />
+    </Elements>
+</Atlas>

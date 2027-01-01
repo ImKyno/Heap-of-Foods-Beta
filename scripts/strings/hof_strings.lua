@@ -35,6 +35,7 @@ STRINGS.UI.CRAFTING.NEEDSDECIDUOUSSHOP_TWO = "Seek out the eccentric merchant to
 STRINGS.UI.CRAFTING.NEEDSHOFBIRTHDAY = "Available during Heap of Foods Anniversary!"
 
 STRINGS.UI.CRAFTING.NEEDSSHARKBOI = "Find a sea creature friendly enough to make this trade!"
+STRINGS.UI.CRAFTING.NEEDSTIGERSHARK = "Only the fiercest shark of these seas holds this secret!"
 STRINGS.UI.CRAFTING.NEEDSFISHINGPOND = "Fish enough times to discover more about this!"
 
 STRINGS.UI.CRAFTING.NEEDSCOOKINGRECIPE = "Master the art of cooking to unlock this recipe!"
@@ -89,6 +90,7 @@ STRINGS.UI.COOKBOOK.FOOD_EFFECTS_CLEAR = "Cleanses all side effects"
 STRINGS.UI.COOKBOOK.FOOD_EFFECTS_FROG = "Pacifies nearby frogs"
 STRINGS.UI.COOKBOOK.FOOD_EFFECTS_RUM = "Increased damage to pirates"
 STRINGS.UI.COOKBOOK.FOOD_EFFECTS_BONESOUP = "Increased damage to worms"
+STRINGS.UI.COOKBOOK.FOOD_EFFECTS_ANTIVENOM = "Cures poison"
 STRINGS.UI.COOKBOOK.FOOD_EFFECTS_TEQUILA = "Twists the spacetime"
 STRINGS.UI.COOKBOOK.FOOD_EFFECTS_CURSE = "Stimulates the curse"
 STRINGS.UI.COOKBOOK.FOOD_EFFECTS_FEAR = "Wards off fear"
@@ -602,11 +604,28 @@ STRINGS.KYNO_OPALPRECIOUSLOLLIPOP_NAMES =
 	"Gamblinpop",
 }
 
+STRINGS.KYNO_ARDENTLOLLIPOP_NAMES =
+{
+	"Roulettepop",
+	"Gambler's Lollipop",
+	"Ardent Lollipop",
+	"Gamblinpop",
+}
+
 STRINGS.MEADOWISLANDTRADER = "Sammy\nThe %s"
 STRINGS.MEADOWISLANDTRADER_TITLES =
 {
 	"Merchant",
 	"Lucid Bog Merm",
+	"Seasoned Merchant",
+	"Exotic Merchant",
+	"Swamp Vendor",
+}
+
+STRINGS.MEADOWISLANDTRADER_TITLES_PIPTON =
+{
+	"Merchant",
+	"Cognizant Bog Merm",
 	"Seasoned Merchant",
 	"Exotic Merchant",
 	"Swamp Vendor",
@@ -712,6 +731,106 @@ STRINGS.MEADOWISLANDTRADER_STARTDANCING =
 	"It's party time!",
 }
 
+STRINGS.MEADOWISLANDTRADER_OUTOFSTOCK_PIPTON =
+{
+	"Empty shelves, I'm afraid. How embarrassing.",
+	"Nothing left! Blame the tides, not me.",
+	"Patience, darling. The next crate is still at sea.",
+}
+
+STRINGS.MEADOWISLANDTRADER_OUTOFSTOCK_FROMTRADES_PIPTON =
+{
+	"You bought it all! Marvelous. Now shoo.",
+	"Sold out! I knew dressing well would pay off.",
+	"Not a single trinket left. Come back after the next shipwreck.",
+	"You've emptied me out! Give me time to fish for more.",
+}
+
+STRINGS.MEADOWISLANDTRADER_STARTTRADING_PIPTON =
+{
+	"Did Sammy sent you? Ah, whatever. Buy something!",
+	"Welcome, welcome! Mind the sand on your shoes.",
+	"Finest goods to ever wash ashore!",
+	"Look all you want, but touching costs extra.",
+	"A customer with taste! Well, a customer.",
+	"Slightly damp, entirely authentic!",
+	"Hurry up, the salt is ruining my hat.",
+	"Ah, I miss proper company. You'll do.",
+}
+
+STRINGS.MEADOWISLANDTRADER_ENDTRADING_NOTRADES_PIPTON =
+{
+	"All that staring and not one purchase?",
+	"Hmph. Window shoppers.",
+	"Your loss! It was a limited edition.",
+	"Sammy would have begged. I have standards.",
+	"Do come back when you find some money.",
+	"The sea brought you, the sea can take you away.",
+	"No? Then stop blocking the view.",
+}
+
+STRINGS.MEADOWISLANDTRADER_ENDTRADING_MADETRADE_PIPTON =
+{
+	"A pleasure, as always! Have we met?",
+	"Splendid doing business with you!",
+	"Tell your friends! Not Sammy, though.",
+	"Keep it away from water. Or don't, I get paid either way.",
+	"Fair winds, dear customer!",
+	"You have just improved my whole week.",
+	"Safe travels! Watch out for the crocodogs.",
+}
+
+STRINGS.MEADOWISLANDTRADER_DOTRADE_PIPTON =
+{
+	"Exquisite choice! I nearly kept that one.",
+	"Ooh, going for the fancy stuff!",
+	"That one survived three shipwrecks. And me.",
+	"Sold! Anything else catch your eye?",
+	"I won that from Sammy in a card game.",
+	"An investment, truly!",
+	"Wonderful! My tailor thanks you.",
+	"Careful, it's practically an antique.",
+	"Ha! I thought nobody would ever buy that.",
+}
+
+STRINGS.MEADOWISLANDTRADER_DOTRADEHAT_PIPTON =
+{
+	"My hat?! ...Fine. You do have the head for it.",
+	"Take it. A gentlemerm always has a spare.",
+	"Purple suits you. Not as much as me, of course.",
+	"Treat it kindly, it's better dressed than you.",
+	"One hat, lightly worn by a legend!",
+	"Off it goes. My head needed some sun anyway.",
+}
+
+STRINGS.MEADOWISLANDTRADER_REFUSE_PIPTON =
+{
+	"What am I supposed to do with that?",
+	"I have standards, you know.",
+	"Ugh. Put it back in the sea.",
+	"Even Sammy wouldn't take that.",
+	"No, thank you. And please wash your hands.",
+}
+
+STRINGS.MEADOWISLANDTRADER_GOHOME_PIPTON =
+{
+	"Closing time! Beauty sleep awaits.",
+	"I don't sell in this dreadful light.",
+	"The emporium is closed. Shoo, shoo.",
+	"Until next time, darling.",
+	"My feet are killing me. Good day!",
+	"Even a gentlemerm needs rest.",
+}
+
+STRINGS.MEADOWISLANDTRADER_STARTDANCING_PIPTON =
+{
+	"Finally, some culture on this island!",
+	"Mind the suit! Oh, forget the suit!",
+	"Watch and learn, landlubber!",
+	"I was the star of every ball back home!",
+	"One, two, three, and splash!",
+}
+
 STRINGS.DECIDUOUSFORESTTRADER = "Partitio\nThe %s"
 STRINGS.DECIDUOUSFORESTTRADER_TITLES =
 {
@@ -720,6 +839,15 @@ STRINGS.DECIDUOUSFORESTTRADER_TITLES =
 	"Great Merchant",
 	"Salespig",
 	"Deciduous Forest Vendor",
+}
+
+STRINGS.DECIDUOUSFORESTTRADER_TITLES_MARCUS =
+{
+	"Proud Merchant",
+	"Masterwork Boar",
+	"Great Merchant",
+	"Salesboar",
+	"Jungle Vendor",
 }
 
 STRINGS.DECIDUOUSFORESTTRADER_OUTOFSTOCK =
@@ -853,6 +981,137 @@ STRINGS.DECIDUOUSFORESTTRADER_APPRECIATE =
 	"ME APPRECIATE YOUR HELP!",
 }
 
+STRINGS.DECIDUOUSFORESTTRADER_OUTOFSTOCK_MARCUS =
+{
+	"ALL GONE! MARCUS GO DIG FOR MORE!",
+	"NO GOODS, MY FRIEND! JUNGLE IS SLOW TODAY!",
+	"EMPTY! LIKE MARCUS BELLY!",
+}
+
+STRINGS.DECIDUOUSFORESTTRADER_OUTOFSTOCK_FROMTRADES_MARCUS =
+{
+	"YOU BUY EVERYTHING! MARCUS IS RICH!",
+	"NOTHING LEFT! NOT EVEN ROOTS!",
+	"SHOP EMPTY, POCKETS FULL! COME BACK LATER!",
+	"WAIT, MY FRIEND! NEED TO SNIFF OUT MORE GOODS!",
+}
+
+STRINGS.DECIDUOUSFORESTTRADER_STARTTRADING_MARCUS =
+{
+	"MARCUS HAS BEST STUFF IN WHOLE JUNGLE!",
+	"COINS FIRST, TALK LATER!",
+	"SMELLS LIKE A CUSTOMER! SNORT!",
+	"LOOK WITH EYES, PAY WITH COINS!",
+	"FRESH FROM THE DIRT, MY FRIEND!",
+	"THAT FANCY MERM SELLS JUNK! MARCUS SELLS GOOD STUFF!",
+	"YOU BRING TRUFFLES? NO? BUY SOMETHING THEN!",
+	"NO SNAKES IN THE MERCHANDISE! MARCUS CHECKED!",
+}
+
+STRINGS.DECIDUOUSFORESTTRADER_ENDTRADING_NOTRADES_MARCUS =
+{
+	"YOU WASTE MARCUS TIME! SNORT!",
+	"NO COINS? NO BUSINESS!",
+	"GO BOTHER THE SNAKES THEN!",
+	"HMPH! MARCUS KEEPS THE GOOD STUFF!",
+	"COME BACK WITH HEAVY POCKETS!",
+	"LOOKING IS FREE. NEXT TIME, NOT FREE!",
+	"MARCUS REMEMBERS YOUR SMELL!",
+}
+
+STRINGS.DECIDUOUSFORESTTRADER_ENDTRADING_MADETRADE_MARCUS =
+{
+	"TWO WORDS MY FRIEND: NO REFUNDS!",
+	"GOOD DEAL! GOOD FOR MARCUS, MOSTLY!",
+	"MARCUS LIKES YOU! MARCUS LIKES COINS MORE!",
+	"YOU ARE WELCOME BACK ANYTIME, BIG SPENDER!",
+	"GO NOW, BEFORE YOU CHANGE YOUR MIND!",
+	"MANY COINS! HAPPY BOAR!",
+	"WATCH FOR SNAKES ON THE WAY HOME!",
+}
+
+STRINGS.DECIDUOUSFORESTTRADER_DOTRADE_MARCUS =
+{
+	"SOLD! NO TAKING BACK!",
+	"GOOD PICK! MARCUS DUG THAT HIMSELF!",
+	"YES! MORE COINS! MORE!",
+	"THAT ONE IS ONLY A LITTLE CHEWED!",
+	"STRONG CHOICE FOR STRONG CUSTOMER!",
+	"MARCUS ALMOST ATE THAT ONE!",
+	"SPECIAL PRICE! SPECIALLY HIGH!",
+	"BUY TWO, PAY FOR TWO!",
+	"HA! MARCUS WOULD NOT PAY THAT MUCH!",
+}
+
+STRINGS.DECIDUOUSFORESTTRADER_DOTRADEHAT_MARCUS =
+{
+	"MARCUS HAT? HMM... OKAY, TAKE IT!",
+	"CAREFUL! TICKS INCLUDED!",
+	"GOOD HAT! SMELLS LIKE MARCUS!",
+	"NOW YOU LOOK SMART! ALMOST LIKE MARCUS!",
+	"MARCUS HAS MORE HATS THAN TEETH!",
+	"TAKE! RAIN WILL NOT GET YOUR EARS NOW!",
+}
+
+STRINGS.DECIDUOUSFORESTTRADER_REFUSE_MARCUS =
+{
+	"SNORT! NO!",
+	"MARCUS IS NOT THAT HUNGRY!",
+	"THAT SMELLS WORSE THAN MARCUS!",
+	"COINS! MARCUS WANTS COINS!",
+	"KEEP IT! FAR AWAY!",
+	"EVEN THE SNAKES DON'T WANT THAT!",
+}
+
+STRINGS.DECIDUOUSFORESTTRADER_REFUSE_RUNDOWN_MARCUS =
+{
+	"MY FRIEND! STORM BROKE MARCUS HOUSE!",
+	"HOUSE FIRST! THEN SHOP!",
+	"YOU HAVE LIMESTONE? MARCUS NEEDS LIMESTONE!",
+	"RAIN FALLS ON THE GOODS! HELP!",
+	"FIX ROOF, GET GOOD DEALS! MAYBE!",
+}
+
+STRINGS.DECIDUOUSFORESTTRADER_REFUSE_MERM_MARCUS =
+{
+	"NO FISHY CUSTOMERS! SNORT!",
+	"GO BUY FROM THE FANCY MERM!",
+	"MARCUS SMELLS FISH! GO AWAY!",
+	"THIS IS BOAR JUNGLE! NOT FISH JUNGLE!",
+	"ONE MORE STEP AND MARCUS CHARGES!",
+	"READ THE SIGN! MARCUS CAN'T, BUT YOU SHOULD!",
+}
+
+STRINGS.DECIDUOUSFORESTTRADER_GOHOME_MARCUS =
+{
+	"DARK NOW! MARCUS GOES INSIDE!",
+	"MUD BATH TIME!",
+	"SHOP CLOSED! DREAM OF COINS!",
+	"TOO MANY EYES IN THE JUNGLE AT NIGHT!",
+	"MARCUS SLEEPS! DON'T KNOCK!",
+	"TOMORROW, MY FRIEND!",
+}
+
+STRINGS.DECIDUOUSFORESTTRADER_STARTDANCING_MARCUS =
+{
+	"STOMP! STOMP! STOMP!",
+	"MARCUS HAS THE BEST HOOVES IN THE JUNGLE!",
+	"DANCE LIKE A SNAKE BIT YOU!",
+	"SHAKE THE SKIRT! SHAKE THE SKIRT!",
+	"PARTY! MARCUS BRINGS THE MUD!",
+}
+
+STRINGS.DECIDUOUSFORESTTRADER_APPRECIATE_MARCUS =
+{
+	"HOUSE IS HOUSE AGAIN! SNORT!",
+	"YOU FIX IT! MARCUS NEVER FORGETS!",
+	"LOOK! NO MORE RAIN INSIDE!",
+	"MARCUS SHOP IS OPEN! SPREAD THE WORD!",
+	"GOOD HANDS, MY FRIEND!",
+	"BEAUTIFUL! MARCUS CRIES A LITTLE!",
+	"FIRST CUSTOMER! NO DISCOUNT!",
+}
+
 STRINGS.FISHREGISTRY =
 {
 	TAB_FISH = "Fishes",
@@ -889,9 +1148,15 @@ STRINGS.FISHREGISTRY =
 	SEASON_WINTER = "Winter",
 	SEASON_SPRING = "Spring",
 	SEASON_SUMMER = "Summer",
+	SEASON_MILD = "Mild Season",
+	SEASON_WET = "Hurricane Season",
+	SEASON_GREEN = "Monsoon Season",
+	SEASON_DRY = "Dry Season",
 
 	WORLD_FOREST = "Forest",
 	WORLD_CAVE = "Caves",
+	WORLD_ISLAND = "Islands",
+	WORLD_VOLCANO = "Volcano",
 
 	ROE_TIME = "Roe Time",
 	PRODUCT_TIME = "Product Time",
@@ -1703,6 +1968,9 @@ STRINGS.RECIPE_DESC.KYNO_BUCKET_METAL_M = "A metal bucket that can endure the ha
 
 STRINGS.NAMES.KYNO_BUCKET_WATER = "Water Bucket"
 
+STRINGS.NAMES.KYNO_BUCKET_BAMBOO = "Bamboo Bucket"
+STRINGS.RECIPE_DESC.KYNO_BUCKET_BAMBOO = "For storing liquids, island style."
+
 STRINGS.NAMES.KYNO_MILK_BEEFALO = "Beefalo Milk"
 STRINGS.NAMES.KYNO_MILK_KOALEFANT = "Koalefant Milk"
 
@@ -1785,6 +2053,7 @@ STRINGS.NAMES.KYNO_BOOK_GARDENING = "Horticulture, Mastered"
 STRINGS.RECIPE_DESC.KYNO_BOOK_GARDENING = "Harness the power of botany and bend plants to your will."
 
 STRINGS.NAMES.KYNO_SAMMYHAT = "Sammy's Cap"
+STRINGS.NAMES.KYNO_PIPTONHAT = "Pipton's Hat"
 
 STRINGS.NAMES.KINGFISHER = "Kingfisher"
 
@@ -2137,6 +2406,9 @@ STRINGS.RECIPE_DESC.KYNO_ITEMSLICER = "For slicing off objects into smaller piec
 STRINGS.NAMES.KYNO_ITEMSLICER_GOLD = "Grand Cleaver"
 STRINGS.RECIPE_DESC.KYNO_ITEMSLICER_GOLD_M = "This fine cleaver can quickly cut through anything!"
 
+STRINGS.NAMES.KYNO_ITEMSLICER_OBSIDIAN = "Ardent Cleaver"
+STRINGS.RECIPE_DESC.KYNO_ITEMSLICER_OBSIDIAN_M = "Volcanic glass, sharp enough to slice through anything!"
+
 STRINGS.NAMES.COXINHA = "Chicken Croquet"
 
 STRINGS.NAMES.LAZYDESSERT = "The Lazy Dessert"
@@ -2401,6 +2673,8 @@ STRINGS.NAMES.KYNO_HOFBIRTHDAY_6HAT = "Anniversary Hat - Amethyst"
 
 STRINGS.NAMES.KYNO_HOFBIRTHDAY_SAMMYHAT = "Sammy's Anniversary Hat"
 STRINGS.NAMES.KYNO_HOFBIRTHDAY_PARTITIOHAT = "Partitio's Anniversary Hat"
+STRINGS.NAMES.KYNO_HOFBIRTHDAY_PIPTONHAT = "Pipton's Anniversary Hat"
+STRINGS.NAMES.KYNO_HOFBIRTHDAY_MARCUSHAT = "Marcus' Anniversary Hat"
 
 STRINGS.NAMES.KYNO_FISHREGISTRYHAT = "Angler Hat"
 STRINGS.RECIPE_DESC.KYNO_FISHREGISTRYHAT = "Reel in your fishing expertise and get to know more about fish."
@@ -2448,6 +2722,18 @@ STRINGS.NAMES.KYNO_CAVETUBER_BLOOMING = "Blooming Cave Tuber"
 STRINGS.NAMES.KYNO_CAVETUBER_BLOOMING_COOKED = "Fried Blooming Cave Tuber"
 
 STRINGS.NAMES.CAVETUBERTEA = "Cave Tuber Tea"
+
+STRINGS.NAMES.KYNO_ARDENTTUBERTREE = "Ardent Tuber Tree"
+STRINGS.NAMES.KYNO_ARDENTTUBERTREE_BLOOMING = "Flourishing Ardent Tuber Tree"
+STRINGS.NAMES.KYNO_ARDENTTUBER = "Ardent Tuber"
+STRINGS.NAMES.KYNO_ARDENTTUBER_COOKED = "Fried Ardent Tuber"
+STRINGS.NAMES.KYNO_ARDENTTUBER_BLOOMING = "Flourishing Ardent Tuber"
+STRINGS.NAMES.KYNO_ARDENTTUBER_BLOOMING_COOKED = "Fried Flourishing Ardent Tuber"
+STRINGS.NAMES.ARDENTTUBERTEA = "Ardent Tuber Tea"
+STRINGS.NAMES.PICKLES_ARDENTTUBER = "Pickled Ardent Tuber"
+STRINGS.NAMES.PICKLES_ARDENTTUBER_BLOOMING = "Pickled Flourishing Ardent Tuber"
+STRINGS.NAMES.JUICE_ARDENTTUBER = "Ardent Tuber Juice"
+STRINGS.NAMES.JUICE_ARDENTTUBER_BLOOMING = "Flourishing Ardent Tuber Juice"
 
 STRINGS.NAMES.KYNO_ELDERMANDRAKEHOUSE = "Mandrake Hill"
 STRINGS.RECIPE_DESC.KYNO_ELDERMANDRAKEHOUSE = "Houses a giant root vegetable."
@@ -2516,6 +2802,7 @@ STRINGS.NAMES.KYNO_WX78_INVENTORYDRYER = "Collapsed Desiccant Unit"
 
 STRINGS.NAMES.KYNO_PIGGYBANK = "Piggy Bank"
 STRINGS.NAMES.KYNO_PIGGYBANK_UPGRADED = "Bottomless Piggy Bank"
+STRINGS.NAMES.KYNO_PIGGYBANK_OBSIDIAN = "Obsidian Piggy Bank"
 STRINGS.RECIPE_DESC.KYNO_PIGGYBANK = "A tiny home for your ever growing fortune."
 
 STRINGS.NAMES.MARSHMALLOWS = "Marshmallows"
@@ -2561,6 +2848,12 @@ STRINGS.RECIPE_DESC.KYNO_OPALPRECIOUSAPPLE_M = "It overflows with a mystic and u
 
 STRINGS.NAMES.NUKACOLA_BRAMBLE = "Nuka-Cola Bramble"
 
+STRINGS.NAMES.KYNO_ARDENTPOWDER = "Ardent Sugar"
+STRINGS.RECIPE_DESC.KYNO_ARDENTPOWDER = "A powerful ingredient that still burns."
+STRINGS.NAMES.ARDENTCREAM = "Ardent Whipped Cream"
+STRINGS.NAMES.ARDENTLOLLIPOP = "Ardent Lollipop"
+STRINGS.NAMES.NUKACOLA_ARDENT = "Nuka-Cola Ardent"
+
 STRINGS.NAMES.KYNO_CONTRIBUTORSSTATUE = "Contributors Monument"
 STRINGS.RECIPE_DESC.KYNO_CONTRIBUTORSSTATUE = "A lasting tribute to those who made a difference."
 
@@ -2569,3 +2862,6 @@ STRINGS.RECIPE_DESC.KYNO_SPATULA = "Cook faster and with efficiency."
 
 STRINGS.NAMES.KYNO_SPATULA_GOLD = "Gilded Spatula"
 STRINGS.RECIPE_DESC.KYNO_SPATULA_GOLD = "A chef needs to be always on the run."
+
+STRINGS.NAMES.KYNO_SPATULA_OBSIDIAN = "Ardent Spatula"
+STRINGS.RECIPE_DESC.KYNO_SPATULA_OBSIDIAN = "Forged in the volcano, perfected in the kitchen."

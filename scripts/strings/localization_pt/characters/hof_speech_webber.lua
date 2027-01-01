@@ -721,6 +721,7 @@ WEBBER.DESCRIBE.KYNO_GHOST_PIRATE = "Como se piratas normais já não fossem ass
 WEBBER.DESCRIBE.KYNO_BUCKET_EMPTY = "Costumávamos pegar baldes de água todos os dias, em casa."
 WEBBER.DESCRIBE.KYNO_BUCKET_METAL = "Costumávamos pegar baldes de água todos os dias, em casa."
 WEBBER.DESCRIBE.KYNO_BUCKET_WATER = "Podíamos brincar de respingar nela!"
+WEBBER.DESCRIBE.KYNO_BUCKET_BAMBOO = "Tem cheirinho de floresta!"
 
 WEBBER.DESCRIBE.KYNO_MILK_BEEFALO = "Um copo de leite."
 WEBBER.DESCRIBE.KYNO_MILK_KOALEFANT = "Um copo de leite."
@@ -813,6 +814,7 @@ WEBBER.DESCRIBE.KYNO_MEADOWISLAND_SANDHILL = "Queria ter um balde e uma pá."
 WEBBER.DESCRIBE.KYNO_MEADOWISLAND_MERMFISHER = "Metade humano, metade animal. Muito estranho."
 
 WEBBER.DESCRIBE.KYNO_SAMMYHAT = "Oba! Pegamos o chapéu do Sammy por pouco!"
+WEBBER.DESCRIBE.KYNO_PIPTONHAT = "Oba! Pegamos o chapéu do Pipton por pouco!"
 
 WEBBER.DESCRIBE.KINGFISHER = "Para um pássaro tão pequeno, ele tem um bico enorme."
 
@@ -1238,6 +1240,8 @@ WEBBER.DESCRIBE.KYNO_HOFBIRTHDAY_POPCORN = "Ela estoura na nossa boca! Divertido
 WEBBER.DESCRIBE.KYNO_HOFBIRTHDAY_HAT = "A gente adora chapéus de festa!"
 WEBBER.DESCRIBE.KYNO_HOFBIRTHDAY_SAMMYHAT = "Só para o Sammy!"
 WEBBER.DESCRIBE.KYNO_HOFBIRTHDAY_PARTITIOHAT = "Só para o Partitio!"
+WEBBER.DESCRIBE.KYNO_HOFBIRTHDAY_PIPTONHAT = "Só para o Pipton!"
+WEBBER.DESCRIBE.KYNO_HOFBIRTHDAY_MARCUSHAT = "Só para o Marcus!"
 
 WEBBER.DESCRIBE.KYNO_FISHREGISTRYHAT = "A gente pode aprender tudo sobre peixes com isso!"
 
@@ -1300,6 +1304,17 @@ WEBBER.DESCRIBE.KYNO_CAVETUBER_BLOOMING = "Parece maduro pra você?"
 WEBBER.DESCRIBE.KYNO_CAVETUBER_BLOOMING_COOKED = "Lembra batata frita?"
 
 WEBBER.DESCRIBE.CAVETUBERTEA = "É gelado e até gostosinho!"
+
+WEBBER.DESCRIBE.KYNO_ARDENTTUBERTREE =
+{
+	GENERIC = "É quentinha como um abraço! Um abraço bem duro.",
+	BLOOMING = "A árvore quente fez flores para nós!",
+}
+
+WEBBER.DESCRIBE.KYNO_ARDENTTUBER = "Ele está corado!"
+WEBBER.DESCRIBE.KYNO_ARDENTTUBER_COOKED = "A gente devia assoprar primeiro."
+WEBBER.DESCRIBE.KYNO_ARDENTTUBER_BLOOMING = "Agora ele está corado e de flor!"
+WEBBER.DESCRIBE.KYNO_ARDENTTUBER_BLOOMING_COOKED = "Quentinho e florido!"
 
 WEBBER.DESCRIBE.KYNO_ELDERMANDRAKEHOUSE =
 {
@@ -1405,9 +1420,14 @@ WEBBER.DESCRIBE.CATFISHSTICK = "É um peixe inteiro no espeto!"
 
 WEBBER.DESCRIBE.OPALPRECIOUSLOLLIPOP = "Ooh! É tão lindo! Espero que a gente consiga algo bom!"
 
+WEBBER.DESCRIBE.KYNO_ARDENTPOWDER = "Faz cócegas e queima a nossa língua!"
+WEBBER.DESCRIBE.ARDENTCREAM = "Parece uma nuvem de pôr do sol!"
+WEBBER.DESCRIBE.ARDENTLOLLIPOP = "Ooh! É um vulcãozinho enrolado!"
+
 WEBBER.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "É tão brilhante e cintilante!"
 
 WEBBER.DESCRIBE.KYNO_CONTRIBUTORSSTATUE = "É tão bom ver pessoas sendo reconhecidas!"
 
 WEBBER.DESCRIBE.KYNO_SPATULA = "Nós dois podemos ajudar a virar as panquecas!"
 WEBBER.DESCRIBE.KYNO_SPATULA_GOLD = "Uau! É bonita demais para cozinhar com ela!"
+WEBBER.DESCRIBE.KYNO_SPATULA_OBSIDIAN = "É muito bonita, mas não devemos encostar na lâmina!"

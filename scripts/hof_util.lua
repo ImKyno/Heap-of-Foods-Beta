@@ -1,3 +1,19 @@
+function HofGetSeason()
+	return TheWorld.state.season
+end
+
+function HofIsSeason(season)
+	return HofGetSeason() == season
+end
+
+function HofIsIslandWorld()
+	return TheWorld ~= nil and (TheWorld:HasTag("island") or TheWorld:HasTag("volcano"))
+end
+
+function HofGetBuild(build)
+	return build
+end
+
 function SpawnLootForPicker(prefab, amount, picker, pos, inst)
 	for i = 1, amount do
 		local loot = SpawnPrefab(prefab)

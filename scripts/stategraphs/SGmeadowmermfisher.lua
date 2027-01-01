@@ -147,7 +147,7 @@ local states =
 		tags = {"canrotate", "fishing", "catchfish", "busy", "noelectrocute"},
 		onenter = function(inst, build)
 			inst.AnimState:PlayAnimation("kyno_fishcatch")
-			inst.AnimState:OverrideSymbol("fish01", build, "fish01")
+			inst.AnimState:OverrideSymbol("fish01", build or "fish01", "fish01")
 		end,
 
 		timeline =

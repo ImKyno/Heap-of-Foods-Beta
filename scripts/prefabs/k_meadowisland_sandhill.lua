@@ -47,9 +47,9 @@ StartRegen = function(inst, regentime)
 	if inst.components.workable.workleft < #anims-1 then
 		regentime = regentime or (TUNING.KYNO_MEADOWISLAND_SAND_GROWTIME + math.random() * TUNING.KYNO_MEADOWISLAND_SAND_GROWTIME_VARIANCE)
 
-		if TheWorld.state.issummer then
+		if HofIsSeason("summer") then
 			regentime = regentime / 2
-		elseif TheWorld.state.isspring then
+		elseif HofIsSeason("spring") then
 			regentime = regentime * 2
 		end
 
@@ -138,7 +138,7 @@ local function LongUpdate(inst, dt)
 end
 
 local function OnWake(inst)
-	if TheWorld.state.isspring and TheWorld.state.israining then
+	if HofIsSeason("spring") and TheWorld.state.israining then
 		if math.random() < TUNING.KYNO_MEADOWISLAND_SAND_DEPLETE and inst.components.workable.workleft > 0 then
 			inst.components.workable.workleft = inst.components.workable.workleft - math.random(0, inst.components.workable.workleft)
 			

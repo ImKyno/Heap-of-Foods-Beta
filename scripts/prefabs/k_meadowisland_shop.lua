@@ -118,7 +118,7 @@ local function OnInit(inst)
 end
 
 local function OnSeasonChange(inst, season)
-	return TheWorld.state.season
+	return HofGetSeason()
 end
 
 local function SetHouseArt(inst, season)

@@ -721,6 +721,7 @@ WARLY.DESCRIBE.KYNO_GHOST_PIRATE = "Pode até ser um bom sujeito, mas não quero
 WARLY.DESCRIBE.KYNO_BUCKET_EMPTY = "Isso vai me ajudar."
 WARLY.DESCRIBE.KYNO_BUCKET_METAL = "Usei um desses para ordenhar minhas cabras."
 WARLY.DESCRIBE.KYNO_BUCKET_WATER = "Água fresca!"
+WARLY.DESCRIBE.KYNO_BUCKET_BAMBOO = "Ah, perfeito para um leite fresco à beira-mar."
 
 WARLY.DESCRIBE.KYNO_MILK_BEEFALO = "Posso transformar isso em queijo?"
 WARLY.DESCRIBE.KYNO_MILK_KOALEFANT = "Posso transformar isso em queijo?"
@@ -813,6 +814,7 @@ WARLY.DESCRIBE.KYNO_MEADOWISLAND_SANDHILL = "A areia formou um pequeno monte."
 WARLY.DESCRIBE.KYNO_MEADOWISLAND_MERMFISHER = "Você traz o mar consigo."
 
 WARLY.DESCRIBE.KYNO_SAMMYHAT = "Ainda é um pouco interessante."
+WARLY.DESCRIBE.KYNO_PIPTONHAT = "Ainda é um pouco interessante."
 
 WARLY.DESCRIBE.KINGFISHER = "O bico seria excelente para espetar comida."
 
@@ -1238,6 +1240,8 @@ WARLY.DESCRIBE.KYNO_HOFBIRTHDAY_POPCORN = "Ah, um petisco simples, mas delicioso
 WARLY.DESCRIBE.KYNO_HOFBIRTHDAY_HAT = "Um visual elegante para uma celebração especial!"
 WARLY.DESCRIBE.KYNO_HOFBIRTHDAY_SAMMYHAT = "Très unique! Um chapéu para o nosso doce Sammy!"
 WARLY.DESCRIBE.KYNO_HOFBIRTHDAY_PARTITIOHAT = "Très unique! Um chapéu para o nosso doce Partitio!"
+WARLY.DESCRIBE.KYNO_HOFBIRTHDAY_PIPTONHAT = "Très unique! Um chapéu para o nosso doce Pipton!"
+WARLY.DESCRIBE.KYNO_HOFBIRTHDAY_MARCUSHAT = "Très unique! Um chapéu para o nosso doce Marcus!"
 
 WARLY.DESCRIBE.KYNO_FISHREGISTRYHAT = "Entender os peixes é o primeiro passo para cozinhá-los bem."
 
@@ -1300,6 +1304,17 @@ WARLY.DESCRIBE.KYNO_CAVETUBER_BLOOMING = "O amadurecimento perfeito."
 WARLY.DESCRIBE.KYNO_CAVETUBER_BLOOMING_COOKED = "Algo que preparei rapidinho."
 
 WARLY.DESCRIBE.CAVETUBERTEA = "Uma infusão deliciosamente refrescante."
+
+WARLY.DESCRIBE.KYNO_ARDENTTUBERTREE =
+{
+	GENERIC = "Um ingrediente guardado por um vulcão. Irresistível!",
+	BLOOMING = "Oh la la, está na temporada!",
+}
+
+WARLY.DESCRIBE.KYNO_ARDENTTUBER = "Precisa amadurecer, ou vai queimar o paladar."
+WARLY.DESCRIBE.KYNO_ARDENTTUBER_COOKED = "Um toque de fumaça, um toque de perigo."
+WARLY.DESCRIBE.KYNO_ARDENTTUBER_BLOOMING = "No ponto perfeito! Que ardência linda."
+WARLY.DESCRIBE.KYNO_ARDENTTUBER_BLOOMING_COOKED = "Temperado pelo próprio vulcão. Délicieux!"
 
 WARLY.DESCRIBE.KYNO_ELDERMANDRAKEHOUSE =
 {
@@ -1405,9 +1420,14 @@ WARLY.DESCRIBE.CATFISHSTICK = "Simples, defumado e maravilhosamente rústico."
 
 WARLY.DESCRIBE.OPALPRECIOUSLOLLIPOP = "Um doce deslumbrante com uma surpresa escondida dentro."
 
+WARLY.DESCRIBE.KYNO_ARDENTPOWDER = "Um ingrediente ousado! Use com moderação."
+WARLY.DESCRIBE.ARDENTCREAM = "Magnífico! Quente, defumado e audacioso."
+WARLY.DESCRIBE.ARDENTLOLLIPOP = "Um doce flamejante com uma surpresa escondida dentro."
+
 WARLY.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "Magnífico! Embora eu suspeite que esse brilho seja mais do que mera decoração."
 
 WARLY.DESCRIBE.KYNO_CONTRIBUTORSSTATUE = "Um gesto adorável para aqueles que tanto ofereceram."
 
 WARLY.DESCRIBE.KYNO_SPATULA = "Um chef só é tão bom quanto suas ferramentas!"
 WARLY.DESCRIBE.KYNO_SPATULA_GOLD = "Magnifique! Um utensílio digno de um chef mestre!"
+WARLY.DESCRIBE.KYNO_SPATULA_OBSIDIAN = "Magnifique! Essa aqui deve selar a carne divinamente!"

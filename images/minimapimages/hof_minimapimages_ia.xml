@@ -1,0 +1,14 @@
+<Atlas>
+    <Texture filename="hof_minimapimages_ia.tex" />
+    <Elements>
+        <Element name="kyno_contributorsstatue_limestone.tex" u1="0.0009765625" v1="0.00390625" u2="0.1201171875" v2="0.49609375" />
+        <Element name="kyno_foodsack_gills.tex" u1="0.1259765625" v1="0.00390625" u2="0.2451171875" v2="0.49609375" />
+        <Element name="kyno_piggybank_obsidian.tex" u1="0.2509765625" v1="0.00390625" u2="0.3701171875" v2="0.49609375" />
+        <Element name="kyno_meadowisland_seller_pipton.tex" u1="0.3759765625" v1="0.00390625" u2="0.4951171875" v2="0.49609375" />
+        <Element name="kyno_deciduousforest_seller_marcus.tex" u1="0.5009765625" v1="0.00390625" u2="0.6201171875" v2="0.49609375" />
+        <Element name="kyno_deciduousforest_shop_tudor.tex" u1="0.6259765625" v1="0.00390625" u2="0.7451171875" v2="0.49609375" />
+        <Element name="kyno_cavetubertree_ardent.tex" u1="0.7509765625" v1="0.00390625" u2="0.8701171875" v2="0.49609375" />
+        <Element name="kyno_cavetubertree_stump_ardent.tex" u1="0.8759765625" v1="0.00390625" u2="0.9951171875" v2="0.49609375" />
+        <Element name="kyno_meadowisland_mermcart_pipton.tex" u1="0.0009765625" v1="0.50390625" u2="0.1201171875" v2="0.99609375" />
+    </Elements>
+</Atlas>

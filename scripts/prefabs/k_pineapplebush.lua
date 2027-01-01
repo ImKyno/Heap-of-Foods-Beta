@@ -21,7 +21,7 @@ local SEASON_BASEREGENTIME_TUNING_LOOKUP =
 }
 
 local function OnSeasonChange(inst, season)
-    local tuning = SEASON_BASEREGENTIME_TUNING_LOOKUP[season] or "KYNO_PINEAPPLEBUSH_GROWTIME"
+    local tuning = SEASON_BASEREGENTIME_TUNING_LOOKUP[HofGetSeason()] or "KYNO_PINEAPPLEBUSH_GROWTIME"
     inst.components.pickable.baseregentime = TUNING[tuning]
 end
 

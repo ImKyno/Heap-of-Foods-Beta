@@ -724,6 +724,7 @@ WORTOX.DESCRIBE.KYNO_GHOST_PIRATE = "A ghostly visage! Hyuyu!"
 WORTOX.DESCRIBE.KYNO_BUCKET_EMPTY = "Mortals use this to gather stuff."
 WORTOX.DESCRIBE.KYNO_BUCKET_METAL = "Mortals use this to gather stuff."
 WORTOX.DESCRIBE.KYNO_BUCKET_WATER = "A bucket of liquid life! Splishy splashy!"
+WORTOX.DESCRIBE.KYNO_BUCKET_BAMBOO = "A bucket of bamboo, to fill and to spill!"
 
 WORTOX.DESCRIBE.KYNO_MILK_BEEFALO = "Please, no thanks."
 WORTOX.DESCRIBE.KYNO_MILK_KOALEFANT = "Please, no thanks."
@@ -816,6 +817,7 @@ WORTOX.DESCRIBE.KYNO_MEADOWISLAND_SANDHILL = "Sandy and Junior."
 WORTOX.DESCRIBE.KYNO_MEADOWISLAND_MERMFISHER = "At least he's catching fish for me, Hyuyu!"
 
 WORTOX.DESCRIBE.KYNO_SAMMYHAT = "It smells like fish."
+WORTOX.DESCRIBE.KYNO_PIPTONHAT = "It smells like fish."
 
 WORTOX.DESCRIBE.KINGFISHER = "Big bill!"
 
@@ -1241,6 +1243,8 @@ WORTOX.DESCRIBE.KYNO_HOFBIRTHDAY_POPCORN = "Pop! A snack of celebratory crack!"
 WORTOX.DESCRIBE.KYNO_HOFBIRTHDAY_HAT = "Oh ho! A hat for festive mischief!"
 WORTOX.DESCRIBE.KYNO_HOFBIRTHDAY_SAMMYHAT = "Oh ho! A hat made for Sammy, unique and hammy!"
 WORTOX.DESCRIBE.KYNO_HOFBIRTHDAY_PARTITIOHAT = "Oh ho! A hat made for Partitio!"
+WORTOX.DESCRIBE.KYNO_HOFBIRTHDAY_PIPTONHAT = "Oh ho! A hat made for Pipton, unique and hammy!"
+WORTOX.DESCRIBE.KYNO_HOFBIRTHDAY_MARCUSHAT = "Oh ho! A hat made for Marcus!"
 
 WORTOX.DESCRIBE.KYNO_FISHREGISTRYHAT = "A thinking cap for fishy facts! Hyuyu!"
 
@@ -1303,6 +1307,17 @@ WORTOX.DESCRIBE.KYNO_CAVETUBER_BLOOMING = "A flowery tuber. Hyuyu!"
 WORTOX.DESCRIBE.KYNO_CAVETUBER_BLOOMING_COOKED = "It taste just like any other mortal food."
 
 WORTOX.DESCRIBE.CAVETUBERTEA = "A chilly sip. Hyuyu!"
+
+WORTOX.DESCRIBE.KYNO_ARDENTTUBERTREE =
+{
+	GENERIC = "A root from a place I'd call balmy! Hyuyu!",
+	BLOOMING = "A blazing bouquet on a burly tree!",
+}
+
+WORTOX.DESCRIBE.KYNO_ARDENTTUBER = "A hot potato! Here, catch! Hyuyu!"
+WORTOX.DESCRIBE.KYNO_ARDENTTUBER_COOKED = "Fried twice, once by fire, once by mountain!"
+WORTOX.DESCRIBE.KYNO_ARDENTTUBER_BLOOMING = "Flourishing and flaming, my favorite kind!"
+WORTOX.DESCRIBE.KYNO_ARDENTTUBER_BLOOMING_COOKED = "A flower fit for a fiery feast!"
 
 WORTOX.DESCRIBE.KYNO_ELDERMANDRAKEHOUSE =
 {
@@ -1408,9 +1423,14 @@ WORTOX.DESCRIBE.CATFISHSTICK = "A fishy feast on a stick! How delightfully grisl
 
 WORTOX.DESCRIBE.OPALPRECIOUSLOLLIPOP = "A shiny sweet with tricks up its sleeve!"
 
+WORTOX.DESCRIBE.KYNO_ARDENTPOWDER = "A pinch of home, sweet and scorching!"
+WORTOX.DESCRIBE.ARDENTCREAM = "A cloud straight from the underworld's kitchen!"
+WORTOX.DESCRIBE.ARDENTLOLLIPOP = "A fiery sweet with tricks up its sleeve!"
+
 WORTOX.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "A shiny little fruit that makes death lose its grip!"
 
 WORTOX.DESCRIBE.KYNO_CONTRIBUTORSSTATUE = "Good deeds make the sweetest echoes!"
 
 WORTOX.DESCRIBE.KYNO_SPATULA = "Flip it here, flip it there!"
 WORTOX.DESCRIBE.KYNO_SPATULA_GOLD = "A golden flipper, shiny and bright!"
+WORTOX.DESCRIBE.KYNO_SPATULA_OBSIDIAN = "Flip and flare, handle with care!"

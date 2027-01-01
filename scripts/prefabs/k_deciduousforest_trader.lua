@@ -176,7 +176,7 @@ local function RerollWares(inst)
 
 	-- Disabled until we get the fruit tree saplings to sell.
 	--[[
-	local seasonalwares = inst.WARES.SEASONAL[TheWorld.state.season]
+	local seasonalwares = inst.WARES.SEASONAL[HofGetSeason()]
 
 	if seasonalwares then
 		inst:AddWares(seasonalwares)
@@ -262,7 +262,7 @@ end
 local function OnWorldInit(inst)
 	-- Anniversary Event.
 	if IsSpecialEventActive(SPECIAL_EVENTS.HOFBIRTHDAY) then
-		inst.AnimState:OverrideSymbol("swap_hat", "hat_hofbirthday_partitio", "swap_hat")
+		inst.AnimState:OverrideSymbol("swap_hat", inst.birthdayhatbuild, "swap_hat")
 	end
 end
 
@@ -340,7 +340,7 @@ end
 
 local function OnGetItemFromPlayer(inst, giver, item)
 	local no_stock = not inst:HasStock() and not inst:CanTrade()
-	local hat = SpawnPrefab("kyno_hofbirthday_partitiohat")
+	local hat = SpawnPrefab(inst.birthdayhat)
 
 	if hat ~= nil then
 		if giver ~= nil and giver.components.inventory ~= nil then
@@ -426,6 +426,8 @@ local function fn()
 	inst:RemoveTag("_named")
 
 	inst.sounds = sounds
+	inst.birthdayhat = "kyno_hofbirthday_partitiohat"
+	inst.birthdayhatbuild = "hat_hofbirthday_partitio"
 	inst.WARES = WARES
 	inst.FORGETABLE_RECIPES = FORGETABLE_RECIPES
 

@@ -537,15 +537,17 @@ AddCharacterRecipe("kyno_fishermermhut_wurt", {Ingredient("boards", 4), Ingredie
 	{"STRUCTURES"}
 )
 
-AddCharacterRecipe("wurt_turf_tidalmarsh", {Ingredient("cutreeds", 1), Ingredient("ice", 2)}, TECH.NONE,
-	{
-		product             = "turf_tidalmarsh",
-		description         = "turf_tidalmarsh",
-		builder_tag         = "merm_builder",
-		numtogive           = 4,
-	},
-	{"DECOR"}
-)
+if not (TUNING.HOF_IS_IAM_ENABLED and TUNING.HOF_IS_IAC_ENABLED) then
+	AddCharacterRecipe("wurt_turf_tidalmarsh", {Ingredient("cutreeds", 1), Ingredient("ice", 2)}, TECH.NONE,
+		{
+			product             = "turf_tidalmarsh",
+			description         = "turf_tidalmarsh",
+			builder_tag         = "merm_builder",
+			numtogive           = 4,
+		},
+		{"DECOR"}
+	)
+end
 
 -- Holy shit... he's back.
 AddCharacterRecipe("kyno_book_gardening", {Ingredient("book_horticulture_upgraded", 1), Ingredient("fertilizer", 1), Ingredient("papyrus", 2)}, TECH.BOOKCRAFT_ONE,

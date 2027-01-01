@@ -7,6 +7,12 @@ local assets =
 	Asset("ATLAS_BUILD", "images/inventoryimages/hof_inventoryimages.xml", 256),
 }
 
+local ISLAND_ADVENTURES = TUNING.HOF_IS_IAM_ENABLED and TUNING.HOF_IS_IAC_ENABLED
+
+if ISLAND_ADVENTURES then
+	table.insert(assets, Asset("ANIM", "anim/kyno_bucket_bamboo.zip"))
+end
+
 local prefabs = 
 {
 	"kyno_bucket_empty",
@@ -114,7 +120,7 @@ local function OnUse(inst)
 	inst:Remove()
 end
 
-local function emptyfn()
+local function emptymain(build)
 	local inst = CreateEntity()
 
 	inst.entity:AddTransform()
@@ -128,7 +134,7 @@ local function emptyfn()
 	inst.AnimState:SetScale(.9, .9, .9)
 
 	inst.AnimState:SetBank("kyno_buckets")
-	inst.AnimState:SetBuild("kyno_buckets")
+	inst.AnimState:SetBuild(build or "kyno_buckets")
 	inst.AnimState:PlayAnimation("idle_empty")
 
 	inst:AddTag("bucket")
@@ -158,6 +164,15 @@ local function emptyfn()
 	MakeSmallPropagator(inst)
 
 	return inst
+end
+
+local function emptyfn()
+	return emptymain()
+end
+
+-- Same as the Bucket, but for the Island Adventures worlds.
+local function bamboofn()
+	return emptymain("kyno_bucket_bamboo")
 end
 
 local function metalfn()
@@ -262,6 +277,15 @@ local function waterfn()
 	return inst
 end
 
-return Prefab("kyno_bucket_empty", emptyfn, assets, prefabs),
-Prefab("kyno_bucket_metal", metalfn, assets, prefabs),
-Prefab("kyno_bucket_water", waterfn, assets, prefabs)
+local buckets =
+{
+	Prefab("kyno_bucket_empty", emptyfn, assets, prefabs),
+	Prefab("kyno_bucket_metal", metalfn, assets, prefabs),
+	Prefab("kyno_bucket_water", waterfn, assets, prefabs),
+}
+
+if ISLAND_ADVENTURES then
+	table.insert(buckets, Prefab("kyno_bucket_bamboo", bamboofn, assets, prefabs))
+end
+
+return unpack(buckets)

@@ -177,6 +177,28 @@ local hats =
 	},
 }
 
+if TUNING.HOF_IS_IAM_ENABLED and TUNING.HOF_IS_IAC_ENABLED then
+	-- Pipton's Unique Anniversary Hat
+	table.insert(hats,
+	{
+		name         = "kyno_hofbirthday_piptonhat",
+		bank         = "hofbirthday_piptonhat",
+		build        = "hat_hofbirthday_pipton",
+		imagename    = "kyno_hofbirthday_piptonhat",
+		nameoverride = false,
+	})
+
+	-- Marcus's Unique Anniversary Hat
+	table.insert(hats,
+	{
+		name         = "kyno_hofbirthday_marcushat",
+		bank         = "hofbirthday_marcushat",
+		build        = "hat_hofbirthday_marcus",
+		imagename    = "kyno_hofbirthday_marcushat",
+		nameoverride = false,
+	})
+end
+
 local prefabs = {}
 
 for i, v in ipairs(hats) do

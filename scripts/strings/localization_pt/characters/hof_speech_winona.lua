@@ -721,6 +721,7 @@ WINONA.DESCRIBE.KYNO_GHOST_PIRATE = "Ah. Podia ter dormido eternamente, mas reso
 WINONA.DESCRIBE.KYNO_BUCKET_EMPTY = "Com certeza, isso será útil!"
 WINONA.DESCRIBE.KYNO_BUCKET_METAL = "Um belo trabalho metalúrgico."
 WINONA.DESCRIBE.KYNO_BUCKET_WATER = "Boa pra resfriar máquinas — ou pessoas."
+WINONA.DESCRIBE.KYNO_BUCKET_BAMBOO = "Leve e não vaza. Bom material, bom trabalho."
 
 WINONA.DESCRIBE.KYNO_MILK_BEEFALO = "Uma sensação agradável ao descer."
 WINONA.DESCRIBE.KYNO_MILK_KOALEFANT = "Uma sensação agradável ao descer."
@@ -813,6 +814,7 @@ WINONA.DESCRIBE.KYNO_MEADOWISLAND_SANDHILL = "Se fosse maior, eu poderia fazer s
 WINONA.DESCRIBE.KYNO_MEADOWISLAND_MERMFISHER = "Ele não se importa em trabalhar para viver."
 
 WINONA.DESCRIBE.KYNO_SAMMYHAT = "Ah! Eu costumava ter um desses."
+WINONA.DESCRIBE.KYNO_PIPTONHAT = "Ah! Eu costumava ter um desses."
 
 WINONA.DESCRIBE.KINGFISHER = "Bico incrível, cara."
 
@@ -1238,6 +1240,8 @@ WINONA.DESCRIBE.KYNO_HOFBIRTHDAY_POPCORN = "Agora sim, combustível de festa de 
 WINONA.DESCRIBE.KYNO_HOFBIRTHDAY_HAT = "Hora de começar a festa!"
 WINONA.DESCRIBE.KYNO_HOFBIRTHDAY_SAMMYHAT = "Feito sob medida! Sammy faz mesmo parte da turma, hein?"
 WINONA.DESCRIBE.KYNO_HOFBIRTHDAY_PARTITIOHAT = "Feito sob medida! Partitio faz mesmo parte da turma, hein?"
+WINONA.DESCRIBE.KYNO_HOFBIRTHDAY_PIPTONHAT = "Feito sob medida! Pipton faz mesmo parte da turma, hein?"
+WINONA.DESCRIBE.KYNO_HOFBIRTHDAY_MARCUSHAT = "Feito sob medida! Marcus faz mesmo parte da turma, hein?"
 
 WINONA.DESCRIBE.KYNO_FISHREGISTRYHAT = "Bom pra aprender padrões. Peixe tem um monte deles."
 
@@ -1300,6 +1304,17 @@ WINONA.DESCRIBE.KYNO_CAVETUBER_BLOOMING = "Essa é a estação dos tubérculos."
 WINONA.DESCRIBE.KYNO_CAVETUBER_BLOOMING_COOKED = "Oh. Eu esperava umas fritas."
 
 WINONA.DESCRIBE.CAVETUBERTEA = "Nada mal pra um chá de caverna."
+
+WINONA.DESCRIBE.KYNO_ARDENTTUBERTREE =
+{
+	GENERIC = "Esse negócio é mais duro que tijolo de fornalha.",
+	BLOOMING = "Funciona melhor quente. Eu respeito.",
+}
+
+WINONA.DESCRIBE.KYNO_ARDENTTUBER = "Direto da sala das caldeiras."
+WINONA.DESCRIBE.KYNO_ARDENTTUBER_COOKED = "Superaquecido, mas dá para usar."
+WINONA.DESCRIBE.KYNO_ARDENTTUBER_BLOOMING = "Atingiu a produção máxima na estação seca."
+WINONA.DESCRIBE.KYNO_ARDENTTUBER_BLOOMING_COOKED = "Almoço quente, com enfeite."
 
 WINONA.DESCRIBE.KYNO_ELDERMANDRAKEHOUSE =
 {
@@ -1405,9 +1420,14 @@ WINONA.DESCRIBE.CATFISHSTICK = "Nada sofisticado, mas mata a fome."
 
 WINONA.DESCRIBE.OPALPRECIOUSLOLLIPOP = "Doce brilhante com resultados imprevisíveis. Parece bem apropriado."
 
+WINONA.DESCRIBE.KYNO_ARDENTPOWDER = "Parece que saiu direto da fornalha."
+WINONA.DESCRIBE.ARDENTCREAM = "Creme com a caldeira ainda ligada."
+WINONA.DESCRIBE.ARDENTLOLLIPOP = "Doce quente, resultado arriscado. Já tive turnos piores."
+
 WINONA.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "Esse é um tipo de maçã incomum."
 
 WINONA.DESCRIBE.KYNO_CONTRIBUTORSSTATUE = "Um pouco de reconhecimento faz toda a diferença."
 
 WINONA.DESCRIBE.KYNO_SPATULA = "Simples, resistente e faz o serviço."
 WINONA.DESCRIBE.KYNO_SPATULA_GOLD = "Agora sim, isso é um trabalho de primeira!"
+WINONA.DESCRIBE.KYNO_SPATULA_OBSIDIAN = "Lâmina de vidro num bom cabo. Já vi ideias piores."

@@ -153,8 +153,10 @@ end
 
 local function OnEquip(inst, owner)
 	if owner ~= nil then
-		owner.AnimState:OverrideSymbol("swap_body", "swap_foodsack", "backpack")
-		owner.AnimState:OverrideSymbol("swap_body", "swap_foodsack", "swap_body")
+		local build = HofGetBuild("swap_foodsack")
+
+		owner.AnimState:OverrideSymbol("swap_body", build, "backpack")
+		owner.AnimState:OverrideSymbol("swap_body", build, "swap_body")
 
 		if inst.components.container ~= nil then
 			inst.components.container:Open(owner)
@@ -233,7 +235,7 @@ local function fn()
 	MakeInventoryFloatable(inst, "small", 0.15)
 
 	inst.AnimState:SetBank("kyno_foodsack")
-	inst.AnimState:SetBuild("swap_foodsack")
+	inst.AnimState:SetBuild(HofGetBuild("swap_foodsack"))
 	inst.AnimState:PlayAnimation("anim")
 
 	inst:AddTag("backpack")

@@ -721,6 +721,7 @@ WOODIE.DESCRIBE.KYNO_GHOST_PIRATE = "Maybe he's friendly?"
 WOODIE.DESCRIBE.KYNO_BUCKET_EMPTY = "This can come in handy."
 WOODIE.DESCRIBE.KYNO_BUCKET_METAL = "This can come in handy."
 WOODIE.DESCRIBE.KYNO_BUCKET_WATER = "Good clean water, eh?"
+WOODIE.DESCRIBE.KYNO_BUCKET_BAMBOO = "Not as good as real wood, but it'll do, eh?"
 
 WOODIE.DESCRIBE.KYNO_MILK_BEEFALO = "Do you want some, Lucy?"
 WOODIE.DESCRIBE.KYNO_MILK_KOALEFANT = "Do you want some, Lucy?"
@@ -813,6 +814,7 @@ WOODIE.DESCRIBE.KYNO_MEADOWISLAND_SANDHILL = "It's a big pile of sand."
 WOODIE.DESCRIBE.KYNO_MEADOWISLAND_MERMFISHER = "I don't know aboot that guy."
 
 WOODIE.DESCRIBE.KYNO_SAMMYHAT = "Isn't this the cap of merchants and mailmen?"
+WOODIE.DESCRIBE.KYNO_PIPTONHAT = "Isn't this the cap of merchants and mailmen?"
 
 WOODIE.DESCRIBE.KINGFISHER = "Quite beak on that one, eh?"
 
@@ -1238,6 +1240,8 @@ WOODIE.DESCRIBE.KYNO_HOFBIRTHDAY_POPCORN = "Perfect for celebrating, eh?"
 WOODIE.DESCRIBE.KYNO_HOFBIRTHDAY_HAT = "Well, it sure looks festive, eh?"
 WOODIE.DESCRIBE.KYNO_HOFBIRTHDAY_SAMMYHAT = "That's kinda nice."
 WOODIE.DESCRIBE.KYNO_HOFBIRTHDAY_PARTITIOHAT = "That's kinda nice."
+WOODIE.DESCRIBE.KYNO_HOFBIRTHDAY_PIPTONHAT = "That's kinda nice."
+WOODIE.DESCRIBE.KYNO_HOFBIRTHDAY_MARCUSHAT = "That's kinda nice."
 
 WOODIE.DESCRIBE.KYNO_FISHREGISTRYHAT = "Helps me keep track of all the different kinds of fish."
 
@@ -1300,6 +1304,17 @@ WOODIE.DESCRIBE.KYNO_CAVETUBER_BLOOMING = "Well it's ripe now."
 WOODIE.DESCRIBE.KYNO_CAVETUBER_BLOOMING_COOKED = "Well that's fancy."
 
 WOODIE.DESCRIBE.CAVETUBERTEA = "Good fer coolin' off underground."
+
+WOODIE.DESCRIBE.KYNO_ARDENTTUBERTREE =
+{
+	GENERIC = "Lucy won't touch it. Says it's too hot.",
+	BLOOMING = "Never seen a tree enjoy a drought before.",
+}
+
+WOODIE.DESCRIBE.KYNO_ARDENTTUBER = "Hot potato, eh?"
+WOODIE.DESCRIBE.KYNO_ARDENTTUBER_COOKED = "Smells like a campfire."
+WOODIE.DESCRIBE.KYNO_ARDENTTUBER_BLOOMING = "Flowers in this heat? Tough little guy."
+WOODIE.DESCRIBE.KYNO_ARDENTTUBER_BLOOMING_COOKED = "Not bad for something from a volcano."
 
 WOODIE.DESCRIBE.KYNO_ELDERMANDRAKEHOUSE =
 {
@@ -1405,9 +1420,14 @@ WOODIE.DESCRIBE.CATFISHSTICK = "Poor fish. Least it's cooked proper."
 
 WOODIE.DESCRIBE.OPALPRECIOUSLOLLIPOP = "Looks fancy. Hope it doesn't do anything too weird."
 
+WOODIE.DESCRIBE.KYNO_ARDENTPOWDER = "Sugar shouldn't be this warm."
+WOODIE.DESCRIBE.ARDENTCREAM = "Looks like cream fresh off a campfire."
+WOODIE.DESCRIBE.ARDENTLOLLIPOP = "Hot candy. Hope it doesn't singe my beard."
+
 WOODIE.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "Never seen an apple quite like this one."
 
 WOODIE.DESCRIBE.KYNO_CONTRIBUTORSSTATUE = "Good folks leave their mark on the world."
 
 WOODIE.DESCRIBE.KYNO_SPATULA = "Now that's a handy kitchen tool, eh?"
 WOODIE.DESCRIBE.KYNO_SPATULA_GOLD = "A real beaut! Almost too fancy to use."
+WOODIE.DESCRIBE.KYNO_SPATULA_OBSIDIAN = "Flips flapjacks and keeps 'em warm, too!"

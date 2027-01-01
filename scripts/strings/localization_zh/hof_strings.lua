@@ -35,6 +35,7 @@ STRINGS.UI.CRAFTING.NEEDSDECIDUOUSSHOP_TWO = "去寻找那位古怪的商人来�
 STRINGS.UI.CRAFTING.NEEDSHOFBIRTHDAY = "更多料理周年庆期间限量供应！"
 
 STRINGS.UI.CRAFTING.NEEDSSHARKBOI = "Find a sea creature friendly enough to make this trade!"
+STRINGS.UI.CRAFTING.NEEDSTIGERSHARK = "Only the fiercest shark of these seas holds this secret!"
 STRINGS.UI.CRAFTING.NEEDSFISHINGPOND = "Fish enough times to discover more about this!"
 
 STRINGS.UI.CRAFTING.NEEDSCOOKINGRECIPE = "Master the art of cooking to unlock this recipe!"
@@ -889,9 +890,15 @@ STRINGS.FISHREGISTRY =
 	SEASON_WINTER = "冬季",
 	SEASON_SPRING = "春季",
 	SEASON_SUMMER = "夏季",
+	SEASON_MILD = "Mild Season",
+	SEASON_WET = "Hurricane Season",
+	SEASON_GREEN = "Monsoon Season",
+	SEASON_DRY = "Dry Season",
 
 	WORLD_FOREST = "森林",
 	WORLD_CAVE = "洞穴",
+	WORLD_ISLAND = "Islands",
+	WORLD_VOLCANO = "Volcano",
 
 	ROE_TIME = "鱼卵时间",
 	PRODUCT_TIME = "Product Time",
@@ -1702,6 +1709,9 @@ STRINGS.NAMES.KYNO_BUCKET_METAL = "结实的水桶"
 STRINGS.RECIPE_DESC.KYNO_BUCKET_METAL_M = "一个能够承受最艰巨任务的金属桶。"
 
 STRINGS.NAMES.KYNO_BUCKET_WATER = "水桶"
+
+STRINGS.NAMES.KYNO_BUCKET_BAMBOO = "Bamboo Bucket"
+STRINGS.RECIPE_DESC.KYNO_BUCKET_BAMBOO = "For storing liquids, island style."
 
 STRINGS.NAMES.KYNO_MILK_BEEFALO = "皮弗娄牛奶"
 STRINGS.NAMES.KYNO_MILK_KOALEFANT = "考拉象奶"
@@ -2516,6 +2526,7 @@ STRINGS.NAMES.KYNO_WX78_INVENTORYDRYER = "Collapsed Desiccant Unit"
 
 STRINGS.NAMES.KYNO_PIGGYBANK = "Piggy Bank"
 STRINGS.NAMES.KYNO_PIGGYBANK_UPGRADED = "Bottomless Piggy Bank"
+STRINGS.NAMES.KYNO_PIGGYBANK_OBSIDIAN = "Obsidian Piggy Bank"
 STRINGS.RECIPE_DESC.KYNO_PIGGYBANK = "A tiny home for your ever growing fortune."
 
 STRINGS.NAMES.MARSHMALLOWS = "Marshmallows"
@@ -2569,3 +2580,6 @@ STRINGS.RECIPE_DESC.KYNO_SPATULA = "Cook faster and with efficiency."
 
 STRINGS.NAMES.KYNO_SPATULA_GOLD = "Gilded Spatula"
 STRINGS.RECIPE_DESC.KYNO_SPATULA_GOLD = "A chef needs to be always on the run."
+
+STRINGS.NAMES.KYNO_SPATULA_OBSIDIAN = "Obsidian Spatula"
+STRINGS.RECIPE_DESC.KYNO_SPATULA_OBSIDIAN = "Forged in the volcano, perfected in the kitchen."

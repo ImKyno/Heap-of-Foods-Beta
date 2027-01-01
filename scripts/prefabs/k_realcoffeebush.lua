@@ -23,21 +23,27 @@ local SEASON_BASEREGENTIME_TUNING_LOOKUP =
 }
 
 local function OnSeasonChange(inst, season)
-	local tuning = SEASON_BASEREGENTIME_TUNING_LOOKUP[season] or "KYNO_COFFEEBUSH_GROWTIME"
-	inst.components.pickable.baseregentime = TUNING[tuning]
+	local tuning = SEASON_BASEREGENTIME_TUNING_LOOKUP[HofGetSeason()] or "KYNO_COFFEEBUSH_GROWTIME"
+
+	if inst.components.pickable ~= nil then
+		inst.components.pickable.baseregentime = TUNING[tuning]
 	
-	if season == SEASONS.SUMMER then
-		if inst.components.pickable:IsBarren() or inst.components.pickable:CanBeFertilized() then
-			local delay = 5 + math.random() * 10
+		if HofIsSeason(SEASONS.SUMMER) then
+			if inst.components.pickable:IsBarren() or inst.components.pickable:CanBeFertilized() then
+				local delay = 5 + math.random() * 10
 			
-			inst:DoTaskInTime(delay, function()
-				if inst:IsValid() and inst.components.pickable ~= nil then
-					local fertilizer = SpawnPrefab("ash")
+				inst:DoTaskInTime(delay, function()
+					if inst:IsValid() and inst.components.pickable ~= nil then
+						local fertilizer = SpawnPrefab("ash")
 			
-					inst.components.pickable:Fertilize(fertilizer)
-					fertilizer:Remove()
-				end
-			end)
+						if fertilizer ~= nil then
+							inst.components.pickable:Fertilize(fertilizer)
+						
+							fertilizer:Remove()
+						end
+					end
+				end)
+			end
 		end
 		
 		inst.components.pickable.cycles_left = inst.components.pickable.max_cycles
@@ -54,7 +60,7 @@ local function OnMakeEmpty(inst)
 end
 
 local function OnMakeBarren(inst)
-	if TheWorld.state.issummer then
+	if HofIsSeason("summer") then
 		inst.components.pickable.cycles_left = inst.components.pickable.max_cycles
 		inst.components.pickable:MakeEmpty()
 		return
@@ -65,11 +71,11 @@ local function OnMakeBarren(inst)
 		inst.AnimState:PushAnimation("idle_dead", false)
 	else
 		inst.AnimState:PlayAnimation("idle_dead")
-    end
+	end
 end
 
 local function PickAnim(inst)
-	if inst.components.pickable then
+	if inst.components.pickable ~= nil then
 		if inst.components.pickable:CanBePicked() then
 			local percent = 0
 			
@@ -127,9 +133,11 @@ local function PickBerries(inst)
 end
 
 local function OnPicked(inst, picker)
-	if TheWorld.state.issummer then
-		inst.components.pickable:MakeEmpty()
-		inst.components.pickable.cycles_left = inst.components.pickable.max_cycles
+	if HofIsSeason("summer") then
+		if inst.components.pickable ~= nil then
+			inst.components.pickable:MakeEmpty()
+			inst.components.pickable.cycles_left = inst.components.pickable.max_cycles
+		end
 	end
 
 	PickBerries(inst)
@@ -168,7 +176,10 @@ end
 
 local function OnTransplant(inst)
 	inst.AnimState:PushAnimation("idle_dead")
-	inst.components.pickable:MakeBarren()
+
+	if inst.components.pickable ~= nil then
+		inst.components.pickable:MakeBarren()
+	end
 end
 
 local function SetLunarThrallProtection(inst, protected)
@@ -182,8 +193,8 @@ local function SetLunarThrallProtection(inst, protected)
 end
 
 local function GetStatus(inst, viewer)
-	return (inst.components.pickable:IsBarren() and "WITHERED")
-	or (not inst.components.pickable:CanBePicked() and "PICKED")
+	return (inst.components.pickable ~= nil and inst.components.pickable:IsBarren() and "WITHERED")
+	or (inst.components.pickable ~= nil and not inst.components.pickable:CanBePicked() and "PICKED")
 	or "GENERIC"
 end
 
@@ -231,7 +242,7 @@ local function OnLoad(inst, data)
 end
 
 local function OnPreLoad(inst, data)
-    WorldSettings_Pickable_PreLoad(inst, data, TUNING.KYNO_COFFEEBUSH_GROWTIME)
+	WorldSettings_Pickable_PreLoad(inst, data, TUNING.KYNO_COFFEEBUSH_GROWTIME)
 
 	if data and data.was_herd then
 		if TheWorld.components.lunarthrall_plantspawner then
@@ -242,10 +253,10 @@ end
 
 local function fn()
 	local inst = CreateEntity()
-    
+	
 	inst.entity:AddTransform()
-    inst.entity:AddAnimState()
-    inst.entity:AddSoundEmitter()
+	inst.entity:AddAnimState()
+	inst.entity:AddSoundEmitter()
 	inst.entity:AddNetwork()
 
 	local minimap = inst.entity:AddMiniMapEntity()
@@ -269,9 +280,9 @@ local function fn()
 	
 	inst.entity:SetPristine()
 
-    if not TheWorld.ismastersim then
-        return inst
-    end
+	if not TheWorld.ismastersim then
+		return inst
+	end
 
 	inst.SetLunarThrallProtection = SetLunarThrallProtection
 
@@ -289,19 +300,19 @@ local function fn()
 	inst.components.inspectable.getstatus = GetStatus
 	
 	inst:AddComponent("hauntable")
-    inst.components.hauntable:SetHauntValue(TUNING.HAUNT_TINY)
+	inst.components.hauntable:SetHauntValue(TUNING.HAUNT_TINY)
 
-    inst:AddComponent("pickable")
-    inst.components.pickable.picksound = "dontstarve/wilson/harvest_sticks"
+	inst:AddComponent("pickable")
+	inst.components.pickable.picksound = "dontstarve/wilson/harvest_sticks"
 	WorldSettings_Pickable_RegenTime(inst, TUNING.KYNO_COFFEEBUSH_GROWTIME, true)
-    inst.components.pickable:SetUp("kyno_coffeebeans", TUNING.KYNO_COFFEEBUSH_GROWTIME)
+	inst.components.pickable:SetUp("kyno_coffeebeans", TUNING.KYNO_COFFEEBUSH_GROWTIME)
 	inst.components.pickable.max_cycles = TUNING.KYNO_COFFEEBUSH_CYCLES + math.random(2)
 	inst.components.pickable.cycles_left = inst.components.pickable.max_cycles
-    inst.components.pickable.onpickedfn = OnPicked
-    inst.components.pickable.makeemptyfn = OnMakeEmpty
-    inst.components.pickable.makebarrenfn = OnMakeBarren
-    inst.components.pickable.makefullfn = OnMakeFull
-    inst.components.pickable.ontransplantfn = OnTransplant
+	inst.components.pickable.onpickedfn = OnPicked
+	inst.components.pickable.makeemptyfn = OnMakeEmpty
+	inst.components.pickable.makebarrenfn = OnMakeBarren
+	inst.components.pickable.makefullfn = OnMakeFull
+	inst.components.pickable.ontransplantfn = OnTransplant
 	
 	inst:AddComponent("workable")
 	inst.components.workable:SetWorkAction(ACTIONS.DIG)

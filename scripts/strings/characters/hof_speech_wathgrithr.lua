@@ -721,6 +721,7 @@ WATHGRITHR.DESCRIBE.KYNO_GHOST_PIRATE = "To Hel, spirit!"
 WATHGRITHR.DESCRIBE.KYNO_BUCKET_EMPTY = "A majestic tool for gathering!"
 WATHGRITHR.DESCRIBE.KYNO_BUCKET_METAL = "A majestic tool for gathering!"
 WATHGRITHR.DESCRIBE.KYNO_BUCKET_WATER = "Bah! I prefer the blood of mine enemies!"
+WATHGRITHR.DESCRIBE.KYNO_BUCKET_BAMBOO = "A vessel fit for a voyage across the seas!"
 
 WATHGRITHR.DESCRIBE.KYNO_MILK_BEEFALO = "This is powerful milk."
 WATHGRITHR.DESCRIBE.KYNO_MILK_KOALEFANT = "This is powerful milk."
@@ -813,6 +814,7 @@ WATHGRITHR.DESCRIBE.KYNO_MEADOWISLAND_SANDHILL = "I will not make a mountain out
 WATHGRITHR.DESCRIBE.KYNO_MEADOWISLAND_MERMFISHER = "I quarrel not with fisherfolk, so long as they do not take up arms."
 
 WATHGRITHR.DESCRIBE.KYNO_SAMMYHAT = "It wouldn't help during a battle."
+WATHGRITHR.DESCRIBE.KYNO_PIPTONHAT = "It wouldn't help during a battle."
 
 WATHGRITHR.DESCRIBE.KINGFISHER = "Possesser of the mightiest of beaks!"
 
@@ -1238,6 +1240,8 @@ WATHGRITHR.DESCRIBE.KYNO_HOFBIRTHDAY_POPCORN = "Corn that bursts into battle wit
 WATHGRITHR.DESCRIBE.KYNO_HOFBIRTHDAY_HAT = "This hat carries no warrior's honor... but I shall wear it proudly!"
 WATHGRITHR.DESCRIBE.KYNO_HOFBIRTHDAY_SAMMYHAT = "A warrior's helm!"
 WATHGRITHR.DESCRIBE.KYNO_HOFBIRTHDAY_PARTITIOHAT = "A warrior's helm!"
+WATHGRITHR.DESCRIBE.KYNO_HOFBIRTHDAY_PIPTONHAT = "A warrior's helm!"
+WATHGRITHR.DESCRIBE.KYNO_HOFBIRTHDAY_MARCUSHAT = "A warrior's helm!"
 
 WATHGRITHR.DESCRIBE.KYNO_FISHREGISTRYHAT = "A thinking hat for those who face the creatures of the sea!"
 
@@ -1300,6 +1304,17 @@ WATHGRITHR.DESCRIBE.KYNO_CAVETUBER_BLOOMING = "'Tis ripe non-meat."
 WATHGRITHR.DESCRIBE.KYNO_CAVETUBER_BLOOMING_COOKED = "I care not if it is cooked."
 
 WATHGRITHR.DESCRIBE.CAVETUBERTEA = "A frosty draught from the depths!"
+
+WATHGRITHR.DESCRIBE.KYNO_ARDENTTUBERTREE =
+{
+	GENERIC = "A tree raised by the fire giants themselves!",
+	BLOOMING = "It wears the flame as a crown!",
+}
+
+WATHGRITHR.DESCRIBE.KYNO_ARDENTTUBER = "A root with the temper of Surtr!"
+WATHGRITHR.DESCRIBE.KYNO_ARDENTTUBER_COOKED = "The fire has tamed it, if barely."
+WATHGRITHR.DESCRIBE.KYNO_ARDENTTUBER_BLOOMING = "It has blossomed through trial by fire!"
+WATHGRITHR.DESCRIBE.KYNO_ARDENTTUBER_BLOOMING_COOKED = "No meat, yet it burns like victory!"
 
 WATHGRITHR.DESCRIBE.KYNO_ELDERMANDRAKEHOUSE =
 {
@@ -1405,9 +1420,14 @@ WATHGRITHR.DESCRIBE.CATFISHSTICK = "A hearty catch, roasted over the flames!"
 
 WATHGRITHR.DESCRIBE.OPALPRECIOUSLOLLIPOP = "A mysterious sweet! What boon shall the gods bestow upon me?"
 
+WATHGRITHR.DESCRIBE.KYNO_ARDENTPOWDER = "Embers of Muspelheim, ground into sugar!"
+WATHGRITHR.DESCRIBE.ARDENTCREAM = "A topping forged in the fires of the mountain!"
+WATHGRITHR.DESCRIBE.ARDENTLOLLIPOP = "A burning sweet! What boon shall it grant me?"
+
 WATHGRITHR.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "A fruit blessed by the gods!"
 
 WATHGRITHR.DESCRIBE.KYNO_CONTRIBUTORSSTATUE = "Their deeds shall echo through the ages!"
 
 WATHGRITHR.DESCRIBE.KYNO_SPATULA = "A strange weapon for battling breakfast!"
 WATHGRITHR.DESCRIBE.KYNO_SPATULA_GOLD = "A golden weapon for the grandest of feasts!"
+WATHGRITHR.DESCRIBE.KYNO_SPATULA_OBSIDIAN = "Forged in the fires of the mountain, for the feast!"

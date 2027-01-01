@@ -8,6 +8,12 @@ local assets =
 	Asset("ATLAS_BUILD", "images/inventoryimages/hof_inventoryimages.xml", 256),
 }
 
+local ISLAND_ADVENTURES = TUNING.HOF_IS_IAM_ENABLED and TUNING.HOF_IS_IAC_ENABLED
+
+if ISLAND_ADVENTURES then
+	table.insert(assets, Asset("ANIM", "anim/kyno_itemslicer_obsidian.zip"))
+end
+
 local function OnSetModifyUseConsumption(uses, action, doer, target, item)
 	if doer ~= nil and doer.prefab == "warly" then -- I only want Warly to do this, not using his tags.
 		return uses * TUNING.KYNO_ITEMSLICER_USES_MULT
@@ -84,11 +90,11 @@ local function fn()
 	return inst
 end
 
-local function goldfn()
+local function goldmain(build)
 	local inst = main()
 
 	inst.AnimState:SetBank("kyno_itemslicer_gold")
-	inst.AnimState:SetBuild("kyno_itemslicer_gold")
+	inst.AnimState:SetBuild(build or "kyno_itemslicer_gold")
 	inst.AnimState:PlayAnimation("idle_gold")
 
 	inst:AddTag("professionalslicer")
@@ -100,5 +106,31 @@ local function goldfn()
 	return inst
 end
 
-return Prefab("kyno_itemslicer", fn, assets),
-Prefab("kyno_itemslicer_gold", goldfn, assets)
+local function goldfn()
+	return goldmain()
+end
+
+-- Same as the Grand Cleaver, but for the IA worlds.
+local function obsidianfn()
+	local inst = goldmain("kyno_itemslicer_obsidian")
+
+	if not TheWorld.ismastersim then
+		return inst
+	end
+
+	inst.components.inspectable.nameoverride = "KYNO_ITEMSLICER_GOLD"
+
+	return inst
+end
+
+local prefabs =
+{
+	Prefab("kyno_itemslicer", fn, assets),
+	Prefab("kyno_itemslicer_gold", goldfn, assets),
+}
+
+if ISLAND_ADVENTURES then
+	table.insert(prefabs, Prefab("kyno_itemslicer_obsidian", obsidianfn, assets))
+end
+
+return unpack(prefabs)

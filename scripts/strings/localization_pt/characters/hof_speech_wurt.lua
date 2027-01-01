@@ -723,6 +723,7 @@ WURT.DESCRIBE.KYNO_GHOST_PIRATE = "Ele tá flutuando!!!"
 WURT.DESCRIBE.KYNO_BUCKET_EMPTY = "Coloque coisas dentro, florp."
 WURT.DESCRIBE.KYNO_BUCKET_METAL = "Coloque coisas dentro, florp."
 WURT.DESCRIBE.KYNO_BUCKET_WATER = "Glurp! Fresquinha e boa!"
+WURT.DESCRIBE.KYNO_BUCKET_BAMBOO = "É feito de planta da ilha, florp!"
 
 WURT.DESCRIBE.KYNO_MILK_BEEFALO = "Saboroso, florp."
 WURT.DESCRIBE.KYNO_MILK_KOALEFANT = "Saboroso, florp."
@@ -815,6 +816,7 @@ WURT.DESCRIBE.KYNO_MEADOWISLAND_SANDHILL = "Monte de areia, florp."
 WURT.DESCRIBE.KYNO_MEADOWISLAND_MERMFISHER = "Novo amigo!"
 
 WURT.DESCRIBE.KYNO_SAMMYHAT = "Chapéu legal do amigo!"
+WURT.DESCRIBE.KYNO_PIPTONHAT = "Chapéu legal do amigo!"
 
 WURT.DESCRIBE.KINGFISHER = "Tem um bico grande, florp."
 
@@ -1240,6 +1242,8 @@ WURT.DESCRIBE.KYNO_HOFBIRTHDAY_POPCORN = "Milho faz pop! Comida engraçada, flor
 WURT.DESCRIBE.KYNO_HOFBIRTHDAY_HAT = "Chapéu de aniversário pra mim? Florp!"
 WURT.DESCRIBE.KYNO_HOFBIRTHDAY_SAMMYHAT = "Só Sammy usa isso? Sortudo, florp!"
 WURT.DESCRIBE.KYNO_HOFBIRTHDAY_PARTITIOHAT = "Por que porquinho ruim ganha chapéu chique?"
+WURT.DESCRIBE.KYNO_HOFBIRTHDAY_PIPTONHAT = "Só Pipton usa isso? Sortudo, florp!"
+WURT.DESCRIBE.KYNO_HOFBIRTHDAY_MARCUSHAT = "Por que porquinho ruim ganha chapéu chique?"
 
 WURT.DESCRIBE.KYNO_FISHREGISTRYHAT = "Chapéu ajuda a aprender sobre peixes-amigos! Florp!"
 
@@ -1302,6 +1306,17 @@ WURT.DESCRIBE.KYNO_CAVETUBER_BLOOMING = "Parece pronto! flort."
 WURT.DESCRIBE.KYNO_CAVETUBER_BLOOMING_COOKED = "Yum!"
 
 WURT.DESCRIBE.CAVETUBERTEA = "Bebida gelada de raiz, florp!"
+
+WURT.DESCRIBE.KYNO_ARDENTTUBERTREE =
+{
+	GENERIC = "Árvore quente, florp! Garra dói!",
+	BLOOMING = "Árvore quente ficou bonita!",
+}
+
+WURT.DESCRIBE.KYNO_ARDENTTUBER = "Raiz queima língua, glurt!"
+WURT.DESCRIBE.KYNO_ARDENTTUBER_COOKED = "Ainda queima língua, florp."
+WURT.DESCRIBE.KYNO_ARDENTTUBER_BLOOMING = "Raiz quente bonita!"
+WURT.DESCRIBE.KYNO_ARDENTTUBER_BLOOMING_COOKED = "Nham! Lanche de flor quente!"
 
 WURT.DESCRIBE.KYNO_ELDERMANDRAKEHOUSE =
 {
@@ -1407,9 +1422,14 @@ WURT.DESCRIBE.CATFISHSTICK = "Nãooo! Por que machucar o peixe?!"
 
 WURT.DESCRIBE.OPALPRECIOUSLOLLIPOP = "Doce lindo e brilhante! O que acontece quando eu como?"
 
+WURT.DESCRIBE.KYNO_ARDENTPOWDER = "É açúcar que arde, florp!"
+WURT.DESCRIBE.ARDENTCREAM = "Creme quente demais para escamas!"
+WURT.DESCRIBE.ARDENTLOLLIPOP = "Doce que queima! O que acontece quando eu como?"
+
 WURT.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "Ooo! Fruta brilhante!"
 
 WURT.DESCRIBE.KYNO_CONTRIBUTORSSTATUE = "Boas pessoas! Eles fizeram tantas coisas boas, florp!"
 
 WURT.DESCRIBE.KYNO_SPATULA = "Ajuda cozinhar mais rápido, florp."
 WURT.DESCRIBE.KYNO_SPATULA_GOLD = "Ooo! Virador de comida brilhante, florp!"
+WURT.DESCRIBE.KYNO_SPATULA_OBSIDIAN = "Virador de comida que brilha! Quente, florp!"

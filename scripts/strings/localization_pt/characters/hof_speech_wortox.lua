@@ -724,6 +724,7 @@ WORTOX.DESCRIBE.KYNO_GHOST_PIRATE = "Um rosto fantasmagórico! Hyuyu!"
 WORTOX.DESCRIBE.KYNO_BUCKET_EMPTY = "Mortais usam isso para coletar coisas."
 WORTOX.DESCRIBE.KYNO_BUCKET_METAL = "Mortais usam isso para coletar coisas."
 WORTOX.DESCRIBE.KYNO_BUCKET_WATER = "Um balde de vida líquida! Splishy splashy!"
+WORTOX.DESCRIBE.KYNO_BUCKET_BAMBOO = "Um balde de bambu, para encher e derramar!"
 
 WORTOX.DESCRIBE.KYNO_MILK_BEEFALO = "Por favor, não obrigado."
 WORTOX.DESCRIBE.KYNO_MILK_KOALEFANT = "Por favor, não obrigado."
@@ -816,6 +817,7 @@ WORTOX.DESCRIBE.KYNO_MEADOWISLAND_SANDHILL = "Arenoso e júnior."
 WORTOX.DESCRIBE.KYNO_MEADOWISLAND_MERMFISHER = "Pelo menos ele está pegando peixes para mim, Hyuyu!"
 
 WORTOX.DESCRIBE.KYNO_SAMMYHAT = "Cheira a peixe."
+WORTOX.DESCRIBE.KYNO_PIPTONHAT = "Cheira a peixe."
 
 WORTOX.DESCRIBE.KINGFISHER = "Bico grande!"
 
@@ -1241,6 +1243,8 @@ WORTOX.DESCRIBE.KYNO_HOFBIRTHDAY_POPCORN = "Pop! Um lanchinho de estalo comemora
 WORTOX.DESCRIBE.KYNO_HOFBIRTHDAY_HAT = "Hoho! Um chapéu para travessuras festivas!"
 WORTOX.DESCRIBE.KYNO_HOFBIRTHDAY_SAMMYHAT = "Ho ho! Um chapéu só do Sammy, tão especial quanto ele!"
 WORTOX.DESCRIBE.KYNO_HOFBIRTHDAY_PARTITIOHAT = "Ho ho! Um chapéu só do Partitio, tão especial quanto ele!"
+WORTOX.DESCRIBE.KYNO_HOFBIRTHDAY_PIPTONHAT = "Ho ho! Um chapéu só do Pipton, tão especial quanto ele!"
+WORTOX.DESCRIBE.KYNO_HOFBIRTHDAY_MARCUSHAT = "Ho ho! Um chapéu só do Marcus, tão especial quanto ele!"
 
 WORTOX.DESCRIBE.KYNO_FISHREGISTRYHAT = "Um chapéu pensante cheio de fatos peixosos!"
 
@@ -1303,6 +1307,17 @@ WORTOX.DESCRIBE.KYNO_CAVETUBER_BLOOMING = "Um tubérculo florido. Hyuyu!"
 WORTOX.DESCRIBE.KYNO_CAVETUBER_BLOOMING_COOKED = "Tem gosto igual a qualquer comida mortal."
 
 WORTOX.DESCRIBE.CAVETUBERTEA = "Um gole geladinho. Hyuyu!"
+
+WORTOX.DESCRIBE.KYNO_ARDENTTUBERTREE =
+{
+	GENERIC = "Uma raiz de um lugar que eu chamaria de fresquinho! Hyuyu!",
+	BLOOMING = "Um buquê em brasa numa árvore parruda!",
+}
+
+WORTOX.DESCRIBE.KYNO_ARDENTTUBER = "Batata quente! Toma, pega! Hyuyu!"
+WORTOX.DESCRIBE.KYNO_ARDENTTUBER_COOKED = "Frito duas vezes, pelo fogo e pela montanha!"
+WORTOX.DESCRIBE.KYNO_ARDENTTUBER_BLOOMING = "Florescente e flamejante, do jeito que eu gosto!"
+WORTOX.DESCRIBE.KYNO_ARDENTTUBER_BLOOMING_COOKED = "Uma flor feita para um banquete de fogo!"
 
 WORTOX.DESCRIBE.KYNO_ELDERMANDRAKEHOUSE =
 {
@@ -1408,9 +1423,14 @@ WORTOX.DESCRIBE.CATFISHSTICK = "Um banquete de peixe no espeto! Que coisa delici
 
 WORTOX.DESCRIBE.OPALPRECIOUSLOLLIPOP = "Um doce brilhante com surpresas na manga!"
 
+WORTOX.DESCRIBE.KYNO_ARDENTPOWDER = "Uma pitada de casa, doce e escaldante!"
+WORTOX.DESCRIBE.ARDENTCREAM = "Uma nuvem direto da cozinha do submundo!"
+WORTOX.DESCRIBE.ARDENTLOLLIPOP = "Um doce ardente com surpresas na manga!"
+
 WORTOX.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "Uma frutinha brilhante que faz a morte perder o controle!"
 
 WORTOX.DESCRIBE.KYNO_CONTRIBUTORSSTATUE = "Boas ações deixam ecos doces!"
 
 WORTOX.DESCRIBE.KYNO_SPATULA = "Vira pra cá, vira pra lá!"
 WORTOX.DESCRIBE.KYNO_SPATULA_GOLD = "Uma espátula dourada, brilhante e reluzente!"
+WORTOX.DESCRIBE.KYNO_SPATULA_OBSIDIAN = "Vira e flameja, que cuidado haja!"

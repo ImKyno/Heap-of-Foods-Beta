@@ -721,6 +721,7 @@ WAXWELL.DESCRIBE.KYNO_GHOST_PIRATE = "I'll not be meeting the same fate!"
 WAXWELL.DESCRIBE.KYNO_BUCKET_EMPTY = "Well... even kings needs that, I think."
 WAXWELL.DESCRIBE.KYNO_BUCKET_METAL = "Well... even kings needs that, I think."
 WAXWELL.DESCRIBE.KYNO_BUCKET_WATER = "At least it's not filthy pond water."
+WAXWELL.DESCRIBE.KYNO_BUCKET_BAMBOO = "I've been reduced to carrying grass buckets."
 
 WAXWELL.DESCRIBE.KYNO_MILK_BEEFALO = "A source for nutrients."
 WAXWELL.DESCRIBE.KYNO_MILK_KOALEFANT = "A source for nutrients."
@@ -813,6 +814,7 @@ WAXWELL.DESCRIBE.KYNO_MEADOWISLAND_SANDHILL = "A little mound of yellow sand."
 WAXWELL.DESCRIBE.KYNO_MEADOWISLAND_MERMFISHER = "I have no quarrel with him."
 
 WAXWELL.DESCRIBE.KYNO_SAMMYHAT = "Not fit for a fine gentleman."
+WAXWELL.DESCRIBE.KYNO_PIPTONHAT = "Not fit for a fine gentleman."
 
 WAXWELL.DESCRIBE.KINGFISHER = "A rather generous mandible."
 
@@ -1238,6 +1240,8 @@ WAXWELL.DESCRIBE.KYNO_HOFBIRTHDAY_POPCORN = "A surprisingly enjoyable treat for 
 WAXWELL.DESCRIBE.KYNO_HOFBIRTHDAY_HAT = "Must I really wear this? Ugh..."
 WAXWELL.DESCRIBE.KYNO_HOFBIRTHDAY_SAMMYHAT = "Ah, so the little creature thinks he's special?"
 WAXWELL.DESCRIBE.KYNO_HOFBIRTHDAY_PARTITIOHAT = "Ah, so the little creature thinks he's special?"
+WAXWELL.DESCRIBE.KYNO_HOFBIRTHDAY_PIPTONHAT = "Ah, so the little creature thinks he's special?"
+WAXWELL.DESCRIBE.KYNO_HOFBIRTHDAY_MARCUSHAT = "Ah, so the little creature thinks he's special?"
 
 WAXWELL.DESCRIBE.KYNO_FISHREGISTRYHAT = "Knowledge is power. Even when it concerns fish."
 
@@ -1300,6 +1304,17 @@ WAXWELL.DESCRIBE.KYNO_CAVETUBER_BLOOMING = "At least it's edible."
 WAXWELL.DESCRIBE.KYNO_CAVETUBER_BLOOMING_COOKED = "Looks... edible?"
 
 WAXWELL.DESCRIBE.CAVETUBERTEA = "At least it's served cold."
+
+WAXWELL.DESCRIBE.KYNO_ARDENTTUBERTREE =
+{
+	GENERIC = "Of course something grows here just to spite me.",
+	BLOOMING = "Showing off in front of a volcano. Bold.",
+}
+
+WAXWELL.DESCRIBE.KYNO_ARDENTTUBER = "Unripe, and already scalding."
+WAXWELL.DESCRIBE.KYNO_ARDENTTUBER_COOKED = "Marginally less offensive."
+WAXWELL.DESCRIBE.KYNO_ARDENTTUBER_BLOOMING = "Ripe at last. My gloves are singed."
+WAXWELL.DESCRIBE.KYNO_ARDENTTUBER_BLOOMING_COOKED = "Almost worthy of a proper plate."
 
 WAXWELL.DESCRIBE.KYNO_ELDERMANDRAKEHOUSE =
 {
@@ -1405,9 +1420,14 @@ WAXWELL.DESCRIBE.CATFISHSTICK = "A rather rustic way to prepare a catfish."
 
 WAXWELL.DESCRIBE.OPALPRECIOUSLOLLIPOP = "A confection of questionable magical properties."
 
+WAXWELL.DESCRIBE.KYNO_ARDENTPOWDER = "Refined fire. I approve of the presentation."
+WAXWELL.DESCRIBE.ARDENTCREAM = "Hellish, yet surprisingly elegant."
+WAXWELL.DESCRIBE.ARDENTLOLLIPOP = "A wager in candy form. I do hate losing."
+
 WAXWELL.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "Power like this always comes with a price."
 
 WAXWELL.DESCRIBE.KYNO_CONTRIBUTORSSTATUE = "Recognition is a luxury few truly earn."
 
 WAXWELL.DESCRIBE.KYNO_SPATULA = "A rather mundane kitchen utensil."
 WAXWELL.DESCRIBE.KYNO_SPATULA_GOLD = "Finally, a kitchen utensil with some class."
+WAXWELL.DESCRIBE.KYNO_SPATULA_OBSIDIAN = "It has a certain dark elegance. I approve."

@@ -723,6 +723,7 @@ WURT.DESCRIBE.KYNO_GHOST_PIRATE = "He's floating!!!"
 WURT.DESCRIBE.KYNO_BUCKET_EMPTY = "Place thingies inside, florp."
 WURT.DESCRIBE.KYNO_BUCKET_METAL = "Place things inside, florp."
 WURT.DESCRIBE.KYNO_BUCKET_WATER = "Glurp! Fresh and nice!"
+WURT.DESCRIBE.KYNO_BUCKET_BAMBOO = "Is made of island plants, florp!"
 
 WURT.DESCRIBE.KYNO_MILK_BEEFALO = "Tasty, florp."
 WURT.DESCRIBE.KYNO_MILK_KOALEFANT = "Tasty, florp."
@@ -815,6 +816,7 @@ WURT.DESCRIBE.KYNO_MEADOWISLAND_SANDHILL = "Hill o' sand, florp."
 WURT.DESCRIBE.KYNO_MEADOWISLAND_MERMFISHER = "New friend!"
 
 WURT.DESCRIBE.KYNO_SAMMYHAT = "Cool hat from friend!"
+WURT.DESCRIBE.KYNO_PIPTONHAT = "Cool hat from friend!"
 
 WURT.DESCRIBE.KINGFISHER = "It has a large beak, florp."
 
@@ -1240,6 +1242,8 @@ WURT.DESCRIBE.KYNO_HOFBIRTHDAY_POPCORN = "Corn go pop! Funny food, florp!"
 WURT.DESCRIBE.KYNO_HOFBIRTHDAY_HAT = "Birthday hat for me? Florpt!"
 WURT.DESCRIBE.KYNO_HOFBIRTHDAY_SAMMYHAT = "Only Sammy wear this? Lucky florp!"
 WURT.DESCRIBE.KYNO_HOFBIRTHDAY_PARTITIOHAT = "Why does bad piggy gets fancy hat?"
+WURT.DESCRIBE.KYNO_HOFBIRTHDAY_PIPTONHAT = "Only Pipton wear this? Lucky florp!"
+WURT.DESCRIBE.KYNO_HOFBIRTHDAY_MARCUSHAT = "Why does bad piggy gets fancy hat?"
 
 WURT.DESCRIBE.KYNO_FISHREGISTRYHAT = "Hat helps learn about fish-friends! florp!"
 
@@ -1302,6 +1306,17 @@ WURT.DESCRIBE.KYNO_CAVETUBER_BLOOMING = "Seems ready! flort."
 WURT.DESCRIBE.KYNO_CAVETUBER_BLOOMING_COOKED = "Yum!"
 
 WURT.DESCRIBE.CAVETUBERTEA = "Cold root drink, florp!"
+
+WURT.DESCRIBE.KYNO_ARDENTTUBERTREE =
+{
+	GENERIC = "Hot tree, florp! Claws hurt!",
+	BLOOMING = "Hot tree got pretty!",
+}
+
+WURT.DESCRIBE.KYNO_ARDENTTUBER = "Root burns tongue, glurt!"
+WURT.DESCRIBE.KYNO_ARDENTTUBER_COOKED = "Still burns tongue, florp."
+WURT.DESCRIBE.KYNO_ARDENTTUBER_BLOOMING = "Pretty hot root!"
+WURT.DESCRIBE.KYNO_ARDENTTUBER_BLOOMING_COOKED = "Yum! Hot flower snack!"
 
 WURT.DESCRIBE.KYNO_ELDERMANDRAKEHOUSE =
 {
@@ -1407,9 +1422,14 @@ WURT.DESCRIBE.CATFISHSTICK = "Nooo! Why hurt fish?!"
 
 WURT.DESCRIBE.OPALPRECIOUSLOLLIPOP = "Pretty shiny candy! What happen when eat?"
 
+WURT.DESCRIBE.KYNO_ARDENTPOWDER = "Is spicy sugar, florp!"
+WURT.DESCRIBE.ARDENTCREAM = "Cream too hot for scales!"
+WURT.DESCRIBE.ARDENTLOLLIPOP = "Burny candy! What happen when eat?"
+
 WURT.DESCRIBE.KYNO_OPALPRECIOUSAPPLE = "Ooo! Sparkly fruit!"
 
 WURT.DESCRIBE.KYNO_CONTRIBUTORSSTATUE = "Nice people! They did so much good, florp!"
 
 WURT.DESCRIBE.KYNO_SPATULA = "Helps cook faster, florp."
 WURT.DESCRIBE.KYNO_SPATULA_GOLD = "Ooo! Shiny food flipper, florp."
+WURT.DESCRIBE.KYNO_SPATULA_OBSIDIAN = "Glowy food flipper! Hot, florp!"

@@ -1,0 +1,7 @@
+<Atlas>
+    <Texture filename="hof_customizationimages_ia.tex" />
+    <Elements>
+        <Element name="worldgen_ardenttubertrees.tex" u1="0.001953125" v1="0.00390625" u2="0.498046875" v2="0.99609375" />
+        <Element name="ardenttubertrees_setting.tex" u1="0.501953125" v1="0.00390625" u2="0.990234375" v2="0.98046875" />
+    </Elements>
+</Atlas>

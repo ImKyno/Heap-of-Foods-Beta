@@ -50,7 +50,7 @@ local function fn()
     MakeObstaclePhysics(inst, .4)
 	
     inst.AnimState:SetBank("quagmire_mealingstone")
-    inst.AnimState:SetBuild("quagmire_mealingstone")
+    inst.AnimState:SetBuild(HofGetBuild("quagmire_mealingstone"))
     inst.AnimState:PlayAnimation("idle")
     
 	inst:AddTag("structure")
@@ -89,5 +89,9 @@ local function fn()
     return inst
 end
 
+local function placerfn(inst)
+	inst.AnimState:SetBuild(HofGetBuild("quagmire_mealingstone"))
+end
+
 return Prefab("kyno_mealgrinder", fn, assets),
-MakePlacer("kyno_mealgrinder_placer", "quagmire_mealingstone", "quagmire_mealingstone", "idle")
+MakePlacer("kyno_mealgrinder_placer", "quagmire_mealingstone", "quagmire_mealingstone", "idle", false, nil, nil, nil, nil, nil, placerfn)

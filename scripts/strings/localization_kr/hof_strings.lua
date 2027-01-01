@@ -49,6 +49,7 @@ STRINGS.UI.CRAFTING.RECIPEACTION.DECIDUOUSSHOP = "물물교환"
 STRINGS.UI.SPECIAL_EVENT_NAMES.HOFBIRTHDAY = "풍요로운 음식 기념일"
 
 STRINGS.UI.CRAFTING.NEEDSSHARKBOI = "Find a sea creature friendly enough to make this trade!"
+STRINGS.UI.CRAFTING.NEEDSTIGERSHARK = "Only the fiercest shark of these seas holds this secret!"
 STRINGS.UI.CRAFTING.NEEDSFISHINGPOND = "Fish enough times to discover more about this!"
 
 STRINGS.UI.FOOD_TYPES.PREPAREDSOUL = "영혼"
@@ -892,9 +893,15 @@ STRINGS.FISHREGISTRY =
 	SEASON_WINTER = "겨울",
 	SEASON_SPRING = "봄",
 	SEASON_SUMMER = "여름",
+	SEASON_MILD = "Mild Season",
+	SEASON_WET = "Hurricane Season",
+	SEASON_GREEN = "Monsoon Season",
+	SEASON_DRY = "Dry Season",
 
 	WORLD_FOREST = "지상",
 	WORLD_CAVE = "동굴",
+	WORLD_ISLAND = "Islands",
+	WORLD_VOLCANO = "Volcano",
 
 	ROE_TIME = "알 부화 시간",
 	PRODUCT_TIME = "Product Time",
@@ -1705,6 +1712,9 @@ STRINGS.NAMES.KYNO_BUCKET_METAL = "튼튼한 양동이"
 STRINGS.RECIPE_DESC.KYNO_BUCKET_METAL_M = "가장 힘든 작업도 견뎌낼 수 있는 금속 양동이입니다."
 
 STRINGS.NAMES.KYNO_BUCKET_WATER = "물 양동이"
+
+STRINGS.NAMES.KYNO_BUCKET_BAMBOO = "Bamboo Bucket"
+STRINGS.RECIPE_DESC.KYNO_BUCKET_BAMBOO = "For storing liquids, island style."
 
 STRINGS.NAMES.KYNO_MILK_BEEFALO = "비팔로 우유"
 STRINGS.NAMES.KYNO_MILK_KOALEFANT = "코알라펀트 우유"
@@ -2519,6 +2529,7 @@ STRINGS.NAMES.KYNO_WX78_INVENTORYDRYER = "Collapsed Desiccant Unit"
 
 STRINGS.NAMES.KYNO_PIGGYBANK = "Piggy Bank"
 STRINGS.NAMES.KYNO_PIGGYBANK_UPGRADED = "Bottomless Piggy Bank"
+STRINGS.NAMES.KYNO_PIGGYBANK_OBSIDIAN = "Obsidian Piggy Bank"
 STRINGS.RECIPE_DESC.KYNO_PIGGYBANK = "A tiny home for your ever growing fortune."
 
 STRINGS.NAMES.MARSHMALLOWS = "Marshmallows"
@@ -2572,3 +2583,6 @@ STRINGS.RECIPE_DESC.KYNO_SPATULA = "Cook faster and with efficiency."
 
 STRINGS.NAMES.KYNO_SPATULA_GOLD = "Gilded Spatula"
 STRINGS.RECIPE_DESC.KYNO_SPATULA_GOLD = "A chef needs to be always on the run."
+
+STRINGS.NAMES.KYNO_SPATULA_OBSIDIAN = "Obsidian Spatula"
+STRINGS.RECIPE_DESC.KYNO_SPATULA_OBSIDIAN = "Forged in the volcano, perfected in the kitchen."
